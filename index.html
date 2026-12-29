@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ReZeroDB Database Preservation Audit (13 Tables · Cutoff Jun 2026)</title>
+<style>
+  :root {
+    --bg: #0a0d13;
+    --surface: #111621;
+    --surface-2: #171e2d;
+    --surface-3: #1e273a;
+    --border: #253147;
+    --text: #e7edf8;
+    --muted: #92a1ba;
+    --preserved: #22c55e;
+    --preserved-bg: rgba(34, 197, 94, 0.14);
+    --partial: #f59e0b;
+    --partial-bg: rgba(245, 158, 11, 0.15);
+    --sparse: #f97316;
+    --sparse-bg: rgba(249, 115, 22, 0.16);
+    --meta: #3b82f6;
+    --meta-bg: rgba(59, 130, 246, 0.15);
+    --empty: #ef4444;
+    --empty-bg: rgba(239, 68, 68, 0.15);
+    --unscraped: #64748b;
+    --unscraped-bg: rgba(100, 116, 139, 0.18);
+    --post: #a855f7;
+    --post-bg: rgba(168, 85, 247, 0.16);
+    --accent: #60a5fa;
+    --radius: 12px;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top right, #162038 0%, var(--bg) 42%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  code, .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .container {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 22px;
+  }
+  header h1 {
+    margin: 0 0 6px;
+    font-size: 1.75rem;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.93rem;
+    max-width: 820px;
+  }
+  .meta-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .meta-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.79rem;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .meta-pill strong { color: var(--text); }
+
+  /* KPI Grid */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 13px;
+    margin-bottom: 20px;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px 17px;
+    box-shadow: var(--shadow);
+  }
+  .kpi .label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .kpi .value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .kpi .sub {
+    margin-top: 6px;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  .kpi.ok .value { color: var(--preserved); }
+  .kpi.warn .value { color: var(--partial); }
+  .kpi.orange .value { color: var(--sparse); }
+  .kpi.bad .value { color: var(--empty); }
+  .kpi.post .value { color: var(--post); }
+  .kpi.blue .value { color: var(--meta); }
+
+  /* Toolbar */
+  .toolbar {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .pill-label {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  button.pill {
+    background: var(--surface-2);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.14s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  button.pill:hover { border-color: #4a5e82; color: var(--text); }
+  button.pill.active { background: #233658; border-color: var(--accent); color: #fff; }
+  .search-wrap input {
+    width: 280px;
+    max-width: 100%;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    padding: 8px 12px;
+    font-size: 0.86rem;
+    outline: none;
+  }
+  .search-wrap input:focus { border-color: var(--accent); }
+
+  .dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .dot.preserved { background: var(--preserved); }
+  .dot.partial { background: var(--partial); }
+  .dot.severely_sparse { background: var(--sparse); }
+  .dot.metadata_only { background: var(--meta); }
+  .dot.empty_schema { background: var(--empty); }
+  .dot.unscraped { background: var(--unscraped); }
+  .dot.post_cutoff { background: var(--post); }
+
+  /* Main Split Grid */
+  .main-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 430px;
+    gap: 18px;
+    align-items: start;
+    margin-bottom: 22px;
+  }
+  @media (max-width: 1120px) {
+    .main-grid { grid-template-columns: 1fr; }
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+  }
+  .panel h2 {
+    margin: 0 0 12px;
+    font-size: 1.03rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .panel h2 small {
+    font-size: 0.77rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  /* Table Cards */
+  .group-section { margin-bottom: 20px; }
+  .group-section:last-child { margin-bottom: 0; }
+  .group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px dashed rgba(146, 161, 186, 0.22);
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+  }
+  .group-title { font-size: 0.9rem; font-weight: 600; }
+  .group-sub { font-size: 0.76rem; color: var(--muted); }
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+    gap: 10px;
+  }
+  .t-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 13px;
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .t-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+  }
+  .t-card.selected {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
+  }
+  .t-card.preserved { border-color: rgba(34, 197, 94, 0.45); background: linear-gradient(180deg, var(--preserved-bg), var(--surface-2)); }
+  .t-card.partial { border-color: rgba(245, 158, 11, 0.5); background: linear-gradient(180deg, var(--partial-bg), var(--surface-2)); }
+  .t-card.severely_sparse { border-color: rgba(249, 115, 22, 0.55); background: linear-gradient(180deg, var(--sparse-bg), var(--surface-2)); }
+  .t-card.metadata_only { border-color: rgba(59, 130, 246, 0.48); background: linear-gradient(180deg, var(--meta-bg), var(--surface-2)); }
+  .t-card.empty_schema { border-color: rgba(239, 68, 68, 0.5); background: linear-gradient(180deg, var(--empty-bg), var(--surface-2)); }
+  .t-card.unscraped { border-color: rgba(100, 116, 139, 0.5); background: linear-gradient(180deg, var(--unscraped-bg), var(--surface-2)); }
+  .t-card.post_cutoff { border-color: rgba(168, 85, 247, 0.5); background: linear-gradient(180deg, var(--post-bg), var(--surface-2)); }
+
+  .t-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .t-name {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.79rem;
+    font-weight: 700;
+    color: var(--text);
+    word-break: break-word;
+  }
+  .t-count {
+    font-size: 0.92rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .t-label { font-size: 0.8rem; color: var(--muted); }
+  .t-bar {
+    height: 6px;
+    background: var(--surface-3);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .t-bar-fill { height: 100%; border-radius: 999px; }
+  .t-foot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.71rem;
+    color: var(--muted);
+  }
+
+  /* Inspector */
+  .inspector { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.73rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    border: 1px solid transparent;
+  }
+  .badge.preserved { background: var(--preserved-bg); color: #86efac; border-color: rgba(34,197,94,0.45); }
+  .badge.partial { background: var(--partial-bg); color: #fde68a; border-color: rgba(245,158,11,0.45); }
+  .badge.severely_sparse { background: var(--sparse-bg); color: #fdba74; border-color: rgba(249,115,22,0.5); }
+  .badge.metadata_only { background: var(--meta-bg); color: #bfdbfe; border-color: rgba(59,130,246,0.45); }
+  .badge.empty_schema { background: var(--empty-bg); color: #fecaca; border-color: rgba(239,68,68,0.45); }
+  .badge.unscraped { background: var(--unscraped-bg); color: #cbd5e1; border-color: rgba(100,116,139,0.5); }
+  .badge.post_cutoff { background: var(--post-bg); color: #e9d5ff; border-color: rgba(168,85,247,0.45); }
+
+  .insp-title { margin: 0 0 4px; font-size: 1.08rem; }
+  .insp-sub { font-size: 0.8rem; color: var(--muted); margin-bottom: 10px; }
+  .insp-desc { font-size: 0.83rem; color: #dbe4f4; margin-bottom: 12px; }
+  .insp-kv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .insp-kv {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 10px;
+  }
+  .insp-kv .k { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .insp-kv .v { font-size: 0.85rem; font-weight: 600; margin-top: 2px; word-break: break-word; }
+  .insp-gaps {
+    background: rgba(239, 68, 68, 0.08);
+    border-left: 3px solid var(--empty);
+    padding: 8px 10px;
+    border-radius: 0 6px 6px 0;
+    font-size: 0.79rem;
+    margin-bottom: 12px;
+  }
+  .insp-gaps div { margin-bottom: 3px; }
+  .insp-h {
+    font-size: 0.73rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin: 12px 0 6px;
+  }
+  .field-list {
+    max-height: 280px;
+    overflow-y: auto;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+  }
+  .field-row { margin-bottom: 8px; }
+  .field-row:last-child { margin-bottom: 0; }
+  .field-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.73rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+  .sample-list {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 0.76rem;
+  }
+  .sample-item {
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(37, 49, 71, 0.7);
+  }
+  .sample-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .sample-item .s-id { color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.71rem; }
+  .sample-item .s-title { font-weight: 600; color: var(--text); }
+  .sample-item .s-det { color: var(--muted); font-size: 0.72rem; word-break: break-word; }
+
+  /* Sub Analytics Grid */
+  .analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+  @media (max-width: 600px) {
+    .analytics-grid { grid-template-columns: 1fr; }
+  }
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+  }
+  thead th {
+    background: var(--surface-2);
+    color: var(--muted);
+    text-align: left;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    user-select: none;
+  }
+  tbody td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(37, 49, 71, 0.6);
+    vertical-align: top;
+  }
+  tbody tr:hover { background: rgba(96, 165, 250, 0.07); cursor: pointer; }
+  .bar-inline {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .bar-inline .t-bar { flex: 1; min-width: 65px; }
+  .heat-cell {
+    display: inline-block;
+    min-width: 34px;
+    text-align: center;
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.76rem;
+    font-weight: 600;
+  }
+
+  .note-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .note-box strong { color: var(--text); }
+  .note-box ul { margin: 8px 0 0; padding-left: 20px; }
+  .note-box li { margin-bottom: 4px; }
+  .empty-state { padding: 20px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>ReZeroDB Database Preservation Audit</h1>
+      <p>Full Strapi/Pinia schema &amp; record-level audit of your local database backup (<code>rezerodb_raw_data.json</code> + <code>ss_raw_data.json</code>) for restoring the lost ReZeroDB catalog — showing all 13 captured tables, 5 empty schema relations, unscraped sections, and the Jun–Dec 2026 pre-shutdown gap.</p>
+    </div>
+    <div class="meta-pills">
+      <div class="meta-pill">Main Dump: <strong>2026-06-25</strong></div>
+      <div class="meta-pill">SS Dump: <strong>2026-06-22</strong></div>
+      <div class="meta-pill">Latest SS: <strong id="hdr-ss"></strong></div>
+      <div class="meta-pill">TOC Cache: <strong>2026-08-13</strong></div>
+    </div>
+  </header>
+
+  <section class="kpi-grid" id="kpi-grid"></section>
+
+  <section class="toolbar">
+    <div class="pill-group" id="group-filters">
+      <span class="pill-label">View:</span>
+    </div>
+    <div class="search-wrap">
+      <input id="search-input" type="search" placeholder="Filter tables, fields, gaps…" />
+    </div>
+  </section>
+
+  <div class="main-grid">
+    <div class="panel">
+      <h2>
+        <span>Database Table &amp; Gap Map</span>
+        <small id="map-counter"></small>
+      </h2>
+      <div id="map-root"></div>
+    </div>
+
+    <aside class="panel inspector">
+      <h2>
+        <span>Table Inspector</span>
+        <small id="insp-id">Select a table</small>
+      </h2>
+      <div id="insp-body"></div>
+    </aside>
+  </div>
+
+  <div class="analytics-grid">
+    <section class="panel">
+      <h2>
+        <span>Arc-by-Arc Record Density Matrix</span>
+        <small><code>rzArcs</code> (Arc 0 – Arc 10)</small>
+      </h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Arc</th>
+              <th>Title</th>
+              <th>LN Vols</th>
+              <th>WN Ch</th>
+              <th>SS</th>
+              <th>SS ReadAfter</th>
+              <th>Anime Eps</th>
+            </tr>
+          </thead>
+          <tbody id="arc-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>
+        <span>WN Translation Sources (<code>wn_translations</code>)</span>
+        <small>708 / 783 chapters (90.4%)</small>
+      </h2>
+      <div id="tl-breakdown"></div>
+    </section>
+  </div>
+
+  <section class="panel" style="margin-bottom:22px;">
+    <h2>
+      <span>Preserved Relational Foreign Keys</span>
+      <small id="rel-summary"></small>
+    </h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Parent Table</th>
+            <th>Relation Field</th>
+            <th>Target Table</th>
+            <th>Edges Preserved</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody id="rel-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" style="margin-bottom:22px;">
+    <h2>
+      <span>Complete Table-by-Table Audit Summary</span>
+      <small>Click column headers to sort · Click any row to inspect</small>
+    </h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="name">Table / Section</th>
+            <th data-sort="label">Purpose</th>
+            <th data-sort="records">Records</th>
+            <th data-sort="dateRange">Coverage / Cutoff</th>
+            <th data-sort="completenessScore">Score</th>
+            <th data-sort="status">Status</th>
+            <th>Source / Gap Note</th>
+          </tr>
+        </thead>
+        <tbody id="audit-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="note-box">
+    <strong>Community Handoff &amp; Audit Basis Notes</strong>
+    <ul>
+      <li><strong>No live backend comparison possible:</strong> Because <code>rezerodb.com</code> shut down in December 2026, exact server-side row counts for tables never fetched by your scraper (like the full <code>ss_translations</code> table or standalone Cut Content pages) cannot be verified. However, the Strapi JSON preserves every foreign-key slot, so <code>0%</code> empty tables vs. <code>90–100%</code> populated tables are measured directly from your dump.</li>
+      <li><strong>Core structural value:</strong> Your backup preserves <strong>2,454 core records</strong> (excluding 405 cover metadata rows) and original Strapi UUIDs linking Arcs, LN volumes, WN chapters, 708 WN translation links, Side Stories, Series, Characters, Anime episodes, and LN mistranslations.</li>
+      <li><strong>Priority recovery targets if rebuilding:</strong> (1) <code>ss_translations</code> links for the 349/357 side stories missing URLs; (2) <code>ss_compilations</code>, <code>wn_volume_compilations</code>, <code>wn_arc_compilation</code>, <code>ln_translations</code>, <code>ln_exclusive_tls</code>; (3) the Jun–Dec 2026 delta (and Apr–Dec 2026 for side stories); (4) hosted cover binaries (<code>/uploads/...</code>).</li>
+      <li><strong>Offline &amp; self-contained:</strong> Zero external CDN requests. Generated <span id="gen-time"></span>.</li>
+    </ul>
+  </section>
+</div>
+
+<script id="db-audit-data" type="application/json">{"generatedAt": "2026-12-28 20:27", "cutoffMain": "2026-06-25", "cutoffSSCapture": "2026-06-22", "cutoffSSLatest": "2026-03-25", "cutoffWNLatest": "2026-06-24", "cutoffAnimeLatest": "2026-06-17", "cutoffTOC": "2026-08-13", "summary": {"capturedTableCount": 13, "emptySchemaCount": 5, "unscrapedCount": 5, "deltaCount": 4, "totalRecordsCaptured": 2859, "coreRecordsNoMedia": 2454, "totalRelationEdges": 6418, "ssTranslationCaptured": 8, "ssTotal": 357, "ssTranslationPct": 2.2, "wnTranslationPct": 90.4, "mediaCovers": 405, "tocArc10Entries": 27}, "capturedTables": [{"id": "rzArcs", "group": "captured", "name": "rzArcs", "label": "Story Arcs", "records": 11, "sourceFile": "rezerodb_raw_data.json", "dateRange": "Arc 0 – Arc 10", "status": "preserved", "completenessScore": 96, "summary": "All 11 story arcs (Prequels through Arc 10) with UUIDs, EN/JP titles, and relational links to LN vols, WN chapters, side stories, and anime episodes.", "gaps": ["wn_arc_compilation (0/11) and wn_volume_compilations (0/11) are empty.", "Arc 0 has no ArcTitleJP or WN chapters (expected — prequels)."], "fields": [{"field": "ArcNumber", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ArcTitle", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "createdAt", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ln_volumes", "filled": 11, "total": 11, "pct": 100.0, "isRelation": true, "links": 51}, {"field": "publishedAt", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "rz_side_stories", "filled": 11, "total": 11, "pct": 100.0, "isRelation": true, "links": 342}, {"field": "updatedAt", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 11, "total": 11, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ArcTitleJP", "filled": 10, "total": 11, "pct": 90.9, "isRelation": false, "links": null}, {"field": "web_novel_chapters", "filled": 10, "total": 11, "pct": 90.9, "isRelation": true, "links": 768}, {"field": "ss_read_after", "filled": 9, "total": 11, "pct": 81.8, "isRelation": true, "links": 349}, {"field": "anime_episodes", "filled": 7, "total": 11, "pct": 63.6, "isRelation": true, "links": 79}, {"field": "ln_readafter", "filled": 6, "total": 11, "pct": 54.5, "isRelation": true, "links": 16}, {"field": "wn_arc_compilation", "filled": 0, "total": 11, "pct": 0.0, "isRelation": true, "links": 0}, {"field": "wn_volume_compilations", "filled": 0, "total": 11, "pct": 0.0, "isRelation": true, "links": 0}], "samples": [{"id": "Arc 0", "title": "Prequels", "detail": "JP: — · LN 6 · WN 0 · SS 104"}, {"id": "Arc 1", "title": "A Tumultuous First Day", "detail": "JP: 『怒涛の一日目』 · LN 1 · WN 24 · SS 6"}, {"id": "Arc 2", "title": "The Chaotic Week", "detail": "JP: 『激動の一週間』 · LN 2 · WN 52 · SS 62"}, {"id": "Arc 3", "title": "Return to the Royal Capital", "detail": "JP: 『再来の王都』 · LN 6 · WN 90 · SS 15"}, {"id": "Arc 4", "title": "Everlasting Contract", "detail": "JP: 『永遠の契約』 · LN 6 · WN 149 · SS 63"}]}, {"id": "rzLightNovelVolumes", "group": "captured", "name": "rzLightNovelVolumes", "label": "Print Novel Volumes", "records": 67, "sourceFile": "rezerodb_raw_data.json (+ ss_raw_data.json)", "dateRange": "2014-01-24 – 2026-06-25", "status": "preserved", "completenessScore": 88, "summary": "67 volumes: LN 1–45, EX 1–6, Tanpenshuu 1–13, Shouhenshuu 1–3. Core metadata (titles, pub dates, readOrder, wikiLinks, collections, covers) is 100% preserved.", "gaps": ["description only populated on 4/67 volumes (LN 1–4).", "lnChapters missing on 12/67 (LN 45, EX 6, TPS 1–10); character_count missing on 5/67 (LN 45, TPS 13, SH 1–3).", "ln_translations (0/67), ln_exclusive_tls (0/67), wn_volume_compilations (0/67) are empty.", "Tanpenshuu Vol. 5 en_official_tl_available is stale (Yen Press released 2026-06-09)."], "fields": [{"field": "createdAt", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "lnCover", "filled": 67, "total": 67, "pct": 100.0, "isRelation": true, "links": 67}, {"field": "publicationDate", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "publishedAt", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "readOrder", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "rz_collection", "filled": 67, "total": 67, "pct": 100.0, "isRelation": true, "links": 67}, {"field": "slug", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "updatedAt", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "volumeNumber", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "volumeTitleEN", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "volumeTitleJP", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "volumeTitleRomaji", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "wikiLink", "filled": 67, "total": 67, "pct": 100.0, "isRelation": false, "links": null}, {"field": "character_count", "filled": 62, "total": 67, "pct": 92.5, "isRelation": false, "links": null}, {"field": "associated_rz_side_stories", "filled": 61, "total": 67, "pct": 91.0, "isRelation": true, "links": 169}, {"field": "lnChapters", "filled": 55, "total": 67, "pct": 82.1, "isRelation": false, "links": null}, {"field": "rz_arc", "filled": 51, "total": 67, "pct": 76.1, "isRelation": true, "links": 51}, {"field": "web_novel_chapters", "filled": 45, "total": 67, "pct": 67.2, "isRelation": true, "links": 768}, {"field": "ss_readafter", "filled": 44, "total": 67, "pct": 65.7, "isRelation": true, "links": 318}, {"field": "en_official_tl_available", "filled": 38, "total": 67, "pct": 56.7, "isRelation": false, "links": null}, {"field": "ln_mistranslations", "filled": 29, "total": 67, "pct": 43.3, "isRelation": true, "links": 94}, {"field": "anime_episodes", "filled": 23, "total": 67, "pct": 34.3, "isRelation": true, "links": 83}, {"field": "rz_side_stories", "filled": 21, "total": 67, "pct": 31.3, "isRelation": true, "links": 204}, {"field": "read_after_ln_volume", "filled": 20, "total": 67, "pct": 29.9, "isRelation": true, "links": 20}, {"field": "readafter_arc", "filled": 16, "total": 67, "pct": 23.9, "isRelation": true, "links": 16}, {"field": "volumes_to_read_after", "filled": 13, "total": 67, "pct": 19.4, "isRelation": true, "links": 20}, {"field": "description", "filled": 4, "total": 67, "pct": 6.0, "isRelation": false, "links": null}, {"field": "ln_exclusive_tls", "filled": 0, "total": 67, "pct": 0.0, "isRelation": true, "links": 0}, {"field": "ln_translations", "filled": 0, "total": 67, "pct": 0.0, "isRelation": true, "links": 0}, {"field": "wn_volume_compilations", "filled": 0, "total": 67, "pct": 0.0, "isRelation": true, "links": 0}], "samples": [{"id": "2014-01-24", "title": "Re:Zero Light Novel Volume 1", "detail": "Chars: 135097 · ReadOrder: 1 · EN: True"}, {"id": "2014-02-25", "title": "Re:Zero Light Novel Volume 2", "detail": "Chars: 153707 · ReadOrder: 2 · EN: True"}, {"id": "2025-12-24", "title": "Re:Zero Light Novel Volume 43", "detail": "Chars: 159374 · ReadOrder: 43 · EN: None"}, {"id": "2026-03-25", "title": "Re:Zero Light Novel Volume 44", "detail": "Chars: 161837 · ReadOrder: 44 · EN: None"}, {"id": "2026-06-25", "title": "Re:Zero Light Novel Volume 45", "detail": "Chars: — · ReadOrder: 45 · EN: None"}]}, {"id": "rzWebNovelChapters", "group": "captured", "name": "rzWebNovelChapters", "label": "Web Novel Chapters", "records": 783, "sourceFile": "rezerodb_raw_data.json", "dateRange": "2012-04-20 – 2026-06-24", "status": "preserved", "completenessScore": 95, "summary": "768 main-arc chapters (Arc 1 – Arc 10 Ch. 24) + 15 WN IF/EX chapters. 100% have narou_uid, narou_link, timestamps, JP titles, and character counts.", "gaps": ["chapterTitleEN missing on 119/783 chapters (Arc 2: 33, Arc 3: 86).", "wn_volume_compilations is empty (0/783).", "ss_translations only linked on 5/783 (IF chapters).", "Missing Arc 10 chapters released after 2026-06-24 (note: toc_cache.json adds up to Ch. 26 on 2026-08-13)."], "fields": [{"field": "chapterShortName", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "chapterTitleJP", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "character_count", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "narou_link", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "narou_uid", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "publication_timestamp", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "rz_collections", "filled": 783, "total": 783, "pct": 100.0, "isRelation": true, "links": 783}, {"field": "uuid", "filled": 783, "total": 783, "pct": 100.0, "isRelation": false, "links": null}, {"field": "chapterOrder", "filled": 770, "total": 783, "pct": 98.3, "isRelation": false, "links": null}, {"field": "ln_volume", "filled": 768, "total": 783, "pct": 98.1, "isRelation": true, "links": 768}, {"field": "rz_arc", "filled": 768, "total": 783, "pct": 98.1, "isRelation": true, "links": 768}, {"field": "wn_translations", "filled": 708, "total": 783, "pct": 90.4, "isRelation": true, "links": 708}, {"field": "chapterTitleEN", "filled": 664, "total": 783, "pct": 84.8, "isRelation": false, "links": null}, {"field": "tl_in_process", "filled": 53, "total": 783, "pct": 6.8, "isRelation": false, "links": null}, {"field": "ss_translations", "filled": 5, "total": 783, "pct": 0.6, "isRelation": true, "links": 5}, {"field": "wn_volume_compilations", "filled": 0, "total": 783, "pct": 0.0, "isRelation": true, "links": 0}], "samples": [{"id": "2012-04-20", "title": "Prologue: The Residual Heat of the Beginning", "detail": "Narou UID: 1 · Chars: 1275 · TL: 1"}, {"id": "2012-04-20", "title": "Chapter 1: Unusable Ridged 10", "detail": "Narou UID: 2 · Chars: 3655 · TL: 1"}, {"id": "2026-05-23", "title": "Chapter 22: Groundwork and Rejection", "detail": "Narou UID: 781 · Chars: 16211 · TL: 1"}, {"id": "2026-05-24", "title": "Chapter 23: Search for the Best Course of Action", "detail": "Narou UID: 782 · Chars: 13022 · TL: 1"}, {"id": "2026-06-24", "title": "Chapter 24: The Best Person", "detail": "Narou UID: 783 · Chars: 12814 · TL: 1"}]}, {"id": "wn_translations", "group": "captured", "name": "wn_translations", "label": "WN Translation Links", "records": 708, "sourceFile": "rezerodb_raw_data.json (embedded)", "dateRange": "Through 2026-06-24", "status": "preserved", "completenessScore": 90, "summary": "90.4% of WN chapters (708/783) have translation URLs, UUIDs, published dates, and translator attributions (led by WCT 435, SummaryAnon 153, Moonblue 26, SocialNetworkUser 24, Eminent 24).", "gaps": ["75/783 WN chapters have no wn_translations link (mostly un-translated/partial Arc 2–3 or newest chapters).", "Translator records contain translatorName strings only (no profile bios/links)."], "fields": [{"field": "publishedAt", "filled": 708, "total": 708, "pct": 100.0, "isRelation": false, "links": null}, {"field": "translationURL", "filled": 708, "total": 708, "pct": 100.0, "isRelation": false, "links": null}, {"field": "translators", "filled": 708, "total": 708, "pct": 100.0, "isRelation": true, "links": 708}, {"field": "uuid", "filled": 708, "total": 708, "pct": 100.0, "isRelation": false, "links": null}], "samples": [{"id": "Translator", "title": "https://witchculttranslation.com/2021/05/19/arc-1-chapter-22-starting-life…", "detail": "Published: 2024-08-31"}, {"id": "Translator", "title": "https://witchculttranslation.com/2021/05/19/arc-1-chapter-11-a-struggle-to…", "detail": "Published: 2024-08-31"}, {"id": "Translator", "title": "https://eminenttranslations.com/rezero/arc-2-the-tumultuous-week/chapter-1…", "detail": "Published: 2024-08-31"}, {"id": "Translator", "title": "https://eminenttranslations.com/arc-2-chapter-3-i-cant-be-a-bride/", "detail": "Published: 2024-08-31"}, {"id": "Translator", "title": "https://witchculttranslation.com/2021/05/19/arc-1-chapter-21-the-power-of-…", "detail": "Published: 2024-08-31"}]}, {"id": "rzSideStories", "group": "captured", "name": "rzSideStories", "label": "Side Story Catalog", "records": 357, "sourceFile": "ss_raw_data.json", "dateRange": "2012-07-14 – 2026-03-25", "status": "partial", "completenessScore": 74, "summary": "Catalog & reading order are ~96–100% preserved (titles, dates, wiki links, 1,888 character links, 136 series, arc/LN read-after pointers), BUT prose & translation links are mostly absent.", "gaps": ["CRITICAL: ss_translations only populated on 8/357 stories (2.2%) — 349 missing translation links.", "ssDescription (10/357), chrono_notes (8/357), misc_notes (1/357), official_tl_available (2/357) are sparse.", "ss_compilations is empty (0/357).", "Latest record date is 2026-03-25 — missing ~9 months of Apr–Dec 2026 side stories."], "fields": [{"field": "datePublished", "filled": 357, "total": 357, "pct": 100.0, "isRelation": false, "links": null}, {"field": "rz_ss_series_name", "filled": 357, "total": 357, "pct": 100.0, "isRelation": true, "links": 357}, {"field": "slug", "filled": 357, "total": 357, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ssTitleEN", "filled": 357, "total": 357, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 357, "total": 357, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ssTitleJP", "filled": 355, "total": 357, "pct": 99.4, "isRelation": false, "links": null}, {"field": "ssTitleRomaji", "filled": 355, "total": 357, "pct": 99.4, "isRelation": false, "links": null}, {"field": "readafter_arc", "filled": 349, "total": 357, "pct": 97.8, "isRelation": true, "links": 349}, {"field": "wikiLink", "filled": 347, "total": 357, "pct": 97.2, "isRelation": false, "links": null}, {"field": "rz_characters", "filled": 344, "total": 357, "pct": 96.4, "isRelation": true, "links": 1888}, {"field": "rz_arc", "filled": 342, "total": 357, "pct": 95.8, "isRelation": true, "links": 342}, {"field": "ssCover", "filled": 339, "total": 357, "pct": 95.0, "isRelation": true, "links": 339}, {"field": "readafter_ln", "filled": 318, "total": 357, "pct": 89.1, "isRelation": true, "links": 318}, {"field": "tags", "filled": 238, "total": 357, "pct": 66.7, "isRelation": true, "links": 311}, {"field": "ln_volume", "filled": 204, "total": 357, "pct": 57.1, "isRelation": true, "links": 204}, {"field": "associated_ln_volumes", "filled": 169, "total": 357, "pct": 47.3, "isRelation": true, "links": 169}, {"field": "tl_in_process", "filled": 32, "total": 357, "pct": 9.0, "isRelation": false, "links": null}, {"field": "ssDescription", "filled": 10, "total": 357, "pct": 2.8, "isRelation": false, "links": null}, {"field": "chrono_notes", "filled": 8, "total": 357, "pct": 2.2, "isRelation": false, "links": null}, {"field": "ss_translations", "filled": 8, "total": 357, "pct": 2.2, "isRelation": true, "links": 12}, {"field": "official_tl_available", "filled": 2, "total": 357, "pct": 0.6, "isRelation": false, "links": null}, {"field": "misc_notes", "filled": 1, "total": 357, "pct": 0.3, "isRelation": false, "links": null}, {"field": "ss_compilations", "filled": 0, "total": 357, "pct": 0.0, "isRelation": true, "links": 0}], "samples": [{"id": "2012-07-14", "title": "ReZero WN Extra Chapter: Withdrawal Symptoms", "detail": "Series: Widthdrawal Symptoms · Chars: 4"}, {"id": "2013-04-19", "title": "ReZero WN Extra Chapter: King", "detail": "Series: ReZero WN Extra Chapter: King · Chars: 5"}, {"id": "2026-03-25", "title": "Yae Tenzen's Crimson Sakura State of Affairs", "detail": "Series: Yae Tenzen's Crimson Sakura State of Af… · Chars: 2"}, {"id": "2026-03-25", "title": "Kararagi Shinigami Incident 6", "detail": "Series: Kararagi Shinigami Incident · Chars: 4"}, {"id": "2026-03-25", "title": "The Land of Nascent Wolves / The Magnificence of the Eminent Emperor of Vollachia", "detail": "Series: The Land of Nascent Wolves / The Magnif… · Chars: 6"}]}, {"id": "rz_ss_series_name", "group": "captured", "name": "rz_ss_series_name", "label": "Side Story Series", "records": 136, "sourceFile": "ss_raw_data.json (embedded)", "dateRange": "Through 2026-03-25", "status": "preserved", "completenessScore": 98, "summary": "All 136 side-story series groupings for the 357 captured side stories. 100% have EN titles & UUIDs; 97.1% have JP titles.", "gaps": ["4/136 series are missing seriesTitleJP."], "fields": [{"field": "seriesTitleEN", "filled": 136, "total": 136, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 136, "total": 136, "pct": 100.0, "isRelation": false, "links": null}, {"field": "seriesTitleJP", "filled": 132, "total": 136, "pct": 97.1, "isRelation": false, "links": null}], "samples": [{"id": "f1242e1c-bead-4b71-a405-fa130ca8d7de", "title": "King Selection First Contact", "detail": "KING SELECTION First Contact"}, {"id": "a8aaddf4-1d1f-479e-a110-fc387a787dd5", "title": "Another World / Reincarnation SS Paper", "detail": "異世界・転生ＳＳペーパー"}, {"id": "2c4280f7-4b1a-4e0e-8fd4-a8b9a8d750c4", "title": "Beatrice's Everyone is Bothersome, I Suppose", "detail": "ベアトリスのみんな困ったもんかしら"}, {"id": "d24258d6-8b33-45f5-82d9-c05be7216ec1", "title": "Crimson Afterglow", "detail": "紅蓮の残影"}, {"id": "ff3e0cb6-f987-4ea2-af28-eea94368e734", "title": "A Heroic Tale Starting from Zero", "detail": "ゼロから始まる英雄譚"}]}, {"id": "anime_episodes", "group": "captured", "name": "anime_episodes", "label": "Anime Episodes", "records": 79, "sourceFile": "rezerodb_raw_data.json (embedded)", "dateRange": "2016-04-03 – 2026-06-17", "status": "partial", "completenessScore": 84, "summary": "S1E01–S4E11 + 2 OVAs (79 episodes). 100% have episodeCode, EN/JP/Romaji titles, airDate, and wikiLink.", "gaps": ["ln_start/ln_end/wn_start/wn_end missing on 22/79 episodes (s01ova01, s01ova02, s03e08, s03e09, s03e10, s03e11…s04e11).", "adaptationNotes populated on 35/79 (44.3%).", "Missing any Season 4 episodes aired after 2026-06-17 (S4E11)."], "fields": [{"field": "airDate", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "createdAt", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "episodeCode", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "episodeRank", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "episodeTitleEN", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "episodeTitleJP", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "episodeTitleRomaji", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "publishedAt", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "slug", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "updatedAt", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "wikiLink", "filled": 79, "total": 79, "pct": 100.0, "isRelation": false, "links": null}, {"field": "ln_end", "filled": 57, "total": 79, "pct": 72.2, "isRelation": false, "links": null}, {"field": "ln_start", "filled": 57, "total": 79, "pct": 72.2, "isRelation": false, "links": null}, {"field": "wn_end", "filled": 57, "total": 79, "pct": 72.2, "isRelation": false, "links": null}, {"field": "wn_start", "filled": 57, "total": 79, "pct": 72.2, "isRelation": false, "links": null}, {"field": "adaptationNotes", "filled": 35, "total": 79, "pct": 44.3, "isRelation": false, "links": null}], "samples": [{"id": "s01e01", "title": "The End of the Beginning and the Beginning of the End", "detail": "Air: 2016-04-03 · WN: Prologue Start→Chapter 12 End"}, {"id": "s01e02", "title": "The Witch of Reunion", "detail": "Air: 2016-04-10 · WN: Chapter 13 Start→Chapter 18 Part 1"}, {"id": "s04e09", "title": "Ruins", "detail": "Air: 2026-06-03 · WN: —→—"}, {"id": "s04e10", "title": "Murder Becomes a Habit", "detail": "Air: 2026-06-10 · WN: —→—"}, {"id": "s04e11", "title": "Re: Life Starts in Another World From Zero", "detail": "Air: 2026-06-17 · WN: —→—"}]}, {"id": "ln_mistranslations", "group": "captured", "name": "ln_mistranslations", "label": "LN Mistranslations", "records": 94, "sourceFile": "rezerodb_raw_data.json (embedded)", "dateRange": "Across 29 LN volumes", "status": "preserved", "completenessScore": 90, "summary": "94 Yen Press mistranslation entries with 100% title, description, severity, rank, slug, and UUID.", "gaps": ["chapter filled on 22/94 (23.4%), non_tl_credits on 15/94 (16.0%), pageNumber on 9/94 (9.6%)."], "fields": [{"field": "createdAt", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "description", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "publishedAt", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "rank", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "severity", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "slug", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "title", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "updatedAt", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 94, "total": 94, "pct": 100.0, "isRelation": false, "links": null}, {"field": "chapter", "filled": 22, "total": 94, "pct": 23.4, "isRelation": false, "links": null}, {"field": "non_tl_credits", "filled": 15, "total": 94, "pct": 16.0, "isRelation": false, "links": null}, {"field": "pageNumber", "filled": 9, "total": 94, "pct": 9.6, "isRelation": false, "links": null}], "samples": [{"id": "Low", "title": "The translator doesn’t understand that “Is” and the possessive ‘s are two different things", "detail": "Ch: — · Pg: — · Though it’s basic Japanese, Yen Press have messed up another title in…"}, {"id": "Medium", "title": "Neglecting the holistic approach", "detail": "Ch: — · Pg: — · The key term 後追い星, which describes Al and the status he ended up beco…"}, {"id": "Medium", "title": "Completely skipping the Demon Beast’s Title in “A Heroic Epic Starting from Zero”", "detail": "Ch: — · Pg: — · Doesn’t this sound familiar? Another skipped title! This time for the…"}, {"id": "Low", "title": "Inferring the Wrong article kills MORE lore", "detail": "Ch: — · Pg: — · As many may know, Japanese lacks definite and indefinite articles the…"}, {"id": "High", "title": "Missing Sentences and Mistranslations at the end of Diplomacy by Bloodshed", "detail": "Ch: — · Pg: — · YenPress skipped the sentence:\n\n>この首輪は世界で唯一、『剣聖』の有する絶大な力の一端を啜ったということだ…"}]}, {"id": "rz_characters", "group": "captured", "name": "rz_characters", "label": "Character Stubs", "records": 187, "sourceFile": "ss_raw_data.json (embedded)", "dateRange": "Via rzSideStories", "status": "metadata_only", "completenessScore": 45, "summary": "187 character records referenced across 1,888 side-story appearances — UUID and EN name only.", "gaps": ["Stubs only: no JP names, bios, affiliations, portraits, or standalone character pages.", "Characters that never appeared in the 357 captured side stories are absent."], "fields": [{"field": "characterNameEN", "filled": 187, "total": 187, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 187, "total": 187, "pct": 100.0, "isRelation": false, "links": null}], "samples": [{"id": "2d14a075-8498-4828-ab2b-cf38d5a55171", "title": "Emilia", "detail": ""}, {"id": "07a36d91-55a2-44b3-9ffc-9765132fb28c", "title": "Priscilla Barielle", "detail": ""}, {"id": "e186efb4-5a02-431d-95eb-384773aeafb0", "title": "Anastasia Hoshin", "detail": ""}, {"id": "fbdd864f-865a-4667-8eb1-03fd5fdd112f", "title": "Julius Juukulius", "detail": ""}, {"id": "e7738324-305d-42b9-8a7b-fafc26f07b24", "title": "Crusch Karsten", "detail": ""}]}, {"id": "tags", "group": "captured", "name": "tags", "label": "Side Story Tags", "records": 13, "sourceFile": "ss_raw_data.json (embedded)", "dateRange": "Via rzSideStories", "status": "preserved", "completenessScore": 100, "summary": "13 taxonomy tags applied across 238/357 side stories (311 total tag links).", "gaps": ["119/357 side stories have no tag assigned."], "fields": [{"field": "tagName", "filled": 13, "total": 13, "pct": 100.0, "isRelation": false, "links": null}], "samples": [{"id": "Slice of Life", "title": "Slice of Life", "detail": ""}, {"id": "Non-Canon", "title": "Non-Canon", "detail": ""}, {"id": "Lore", "title": "Lore", "detail": ""}, {"id": "Expansion of Events", "title": "Expansion of Events", "detail": ""}, {"id": "Birthday Special", "title": "Birthday Special", "detail": ""}]}, {"id": "rz_collections", "group": "captured", "name": "rz_collections", "label": "Collections Lookup", "records": 7, "sourceFile": "rezerodb_raw_data.json (embedded)", "dateRange": "LN/EX/TPS/SH + WN/IF/EX", "status": "preserved", "completenessScore": 86, "summary": "7 collections: 4 print (LN, LNEX, LNTPS, LNSH — with CollectionName + officialLinks) and 3 web (WN, WNIF, WNEX — code only).", "gaps": ["WN collections (WN, WNIF, WNEX) only carry CollectionCode without full names/links.", "No Manga, Guidebook, Game, or Audio collections present."], "fields": [{"field": "CollectionCode", "filled": 7, "total": 7, "pct": 100.0, "isRelation": false, "links": null}, {"field": "CollectionName", "filled": 4, "total": 7, "pct": 57.1, "isRelation": false, "links": null}, {"field": "createdAt", "filled": 4, "total": 7, "pct": 57.1, "isRelation": false, "links": null}, {"field": "publishedAt", "filled": 4, "total": 7, "pct": 57.1, "isRelation": false, "links": null}, {"field": "updatedAt", "filled": 4, "total": 7, "pct": 57.1, "isRelation": false, "links": null}, {"field": "uuid", "filled": 4, "total": 7, "pct": 57.1, "isRelation": false, "links": null}, {"field": "officialLinks", "filled": 3, "total": 7, "pct": 42.9, "isRelation": false, "links": null}], "samples": [{"id": "LN", "title": "Light Novel Volumes", "detail": "7ce96d06-7fe0-41fa-bc0d-57c397acdf74"}, {"id": "LNTPS", "title": "Light Novel Tanpenshuu Volumes", "detail": "77b41da1-505b-47d0-aa39-6811fdc31e3c"}, {"id": "LNSH", "title": "Light Novel Shouhenshuu", "detail": "fd8eb931-ccff-478d-9a03-151a13d525a6"}, {"id": "LNEX", "title": "Light Novel Ex Volumes", "detail": "4f228630-8e8c-4697-823d-bd0b32d5cf8b"}, {"id": "WN", "title": "—", "detail": "—"}]}, {"id": "ss_translations", "group": "captured", "name": "ss_translations", "label": "SS Translation Links", "records": 12, "sourceFile": "ss_raw_data.json (embedded)", "dateRange": "8 IF stories only", "status": "severely_sparse", "completenessScore": 2, "summary": "SINGLE BIGGEST GAP: Only 12 translation links across 8/357 side stories (2.2%) were captured — all 8 are IF stories (Pride, Lust, Rem Apocrypha, Greed, Wrath, Gluttony, Mimagau, School).", "gaps": ["349 of 357 side stories (97.8%) are missing their translation links, translator credits, quality ratings, and notes.", "official_tl_available is 0/12 on the captured links."], "fields": [{"field": "translated_by", "filled": 12, "total": 12, "pct": 100.0, "isRelation": true, "links": 16}, {"field": "translationLink", "filled": 12, "total": 12, "pct": 100.0, "isRelation": false, "links": null}, {"field": "translationQuality", "filled": 12, "total": 12, "pct": 100.0, "isRelation": false, "links": null}, {"field": "translationType", "filled": 12, "total": 12, "pct": 100.0, "isRelation": false, "links": null}, {"field": "uuid", "filled": 12, "total": 12, "pct": 100.0, "isRelation": false, "links": null}, {"field": "tags_tls", "filled": 7, "total": 12, "pct": 58.3, "isRelation": true, "links": 7}, {"field": "translationNotes", "filled": 7, "total": 12, "pct": 58.3, "isRelation": false, "links": null}, {"field": "official_tl_available", "filled": 0, "total": 12, "pct": 0.0, "isRelation": false, "links": null}], "samples": [{"id": "2014-02-03", "title": "ReZeroEx: Rem IF (Apocrypha)", "detail": "5 link(s) — https://docs.google.com/document/d/1zQ7NRY5S_S5Oua3sHwNuiSVxmW27…"}, {"id": "2014-04-01", "title": "ReZeroEX: Butterfly Dream (Lust IF)", "detail": "1 link(s) — https://www.eminenttranslations.com/reader/rezero-side-content/i…"}, {"id": "2015-04-01", "title": "ReZeroEX: Re:Zero School! (School IF)", "detail": "1 link(s) — https://www.eminenttranslations.com/reader/rezero-side-content/i…"}, {"id": "2016-04-01", "title": "ReZeroEX: Repeating Life in Another World From Zero (Greed IF)", "detail": "1 link(s) — https://witchculttranslation.com/2019/02/11/kasaneru-if-re-repea…"}, {"id": "2017-04-01", "title": "ReZeroEX: Life in Another World Erring From Zero (Pride IF)", "detail": "1 link(s) — https://witchculttranslation.com/wp-content/uploads/2019/02/ayam…"}, {"id": "2018-04-01", "title": "ReZeroEX: Drowning Life in Another World From Zero (Wrath IF)", "detail": "1 link(s) — https://witchculttranslation.com/2018/08/23/rezero-if-oboreru/"}, {"id": "2019-04-01", "title": "ReZeroEX: Patching Together a Life in Another World From Zero (Gluttony IF)", "detail": "1 link(s) — https://witchculttranslation.com/2019/04/05/tsugihagu-if-re-patc…"}, {"id": "2022-04-01", "title": "ReZeroEX: Starting Mimagau Life from Zero (Mimagau IF)", "detail": "1 link(s) — https://www.eminenttranslations.com/reader/rezero-side-content/i…"}]}, {"id": "media_covers", "group": "captured", "name": "lnCover + ssCover", "label": "Cover Media Metadata", "records": 405, "sourceFile": "Both raw JSON files (embedded)", "dateRange": "67 LN + 338 SS", "status": "metadata_only", "completenessScore": 35, "summary": "405 Strapi media records (67 lnCover + 338 ssCover) preserving original filenames, dimensions, formats, and relative /uploads/... URLs.", "gaps": ["Metadata & dead relative URLs only — none of the 405 hosted image binaries were downloaded.", "19/357 side stories have no ssCover link (338 unique covers across 339 linked stories).", "Supplement: data/volume_metadata.json has external Wikia cover URLs for 64/67 volumes (no SH 1–3, no TA_14)."], "fields": [{"field": "formats", "filled": 405, "total": 405, "pct": 100.0, "isRelation": false, "links": null}, {"field": "source", "filled": 405, "total": 405, "pct": 100.0, "isRelation": false, "links": null}, {"field": "url", "filled": 405, "total": 405, "pct": 100.0, "isRelation": false, "links": null}, {"field": "createdAt", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "ext", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "hash", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "height", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "mime", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "name", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "provider", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "size", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "updatedAt", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "width", "filled": 67, "total": 405, "pct": 16.5, "isRelation": false, "links": null}, {"field": "alternativeText", "filled": 0, "total": 405, "pct": 0.0, "isRelation": false, "links": null}, {"field": "caption", "filled": 0, "total": 405, "pct": 0.0, "isRelation": false, "links": null}, {"field": "previewUrl", "filled": 0, "total": 405, "pct": 0.0, "isRelation": false, "links": null}, {"field": "provider_metadata", "filled": 0, "total": 405, "pct": 0.0, "isRelation": false, "links": null}], "samples": [{"id": "lnCover", "title": "Re_Zero_Volume_32_Cover.jpg", "detail": "/uploads/Re_Zero_Volume_32_Cover_4c198b4097.jpg"}, {"id": "lnCover", "title": "Re_Zero_Tanpenshuu_Volume_12_Cover.webp", "detail": "/uploads/Re_Zero_Tanpenshuu_Volume_12_Cover_0b11377ab7.webp"}, {"id": "ssCover", "title": "/uploads/Three_Idiots_Set_Out_Cheering_Squad_of_Love_d439dec741.jpg", "detail": "/uploads/Three_Idiots_Set_Out_Cheering_Squad_of_Love_d439dec741.jpg"}, {"id": "ssCover", "title": "/uploads/Re_Zero_Kararagi_Reaper_Incident_6_SS_Cover_34c762201f.webp", "detail": "/uploads/Re_Zero_Kararagi_Reaper_Incident_6_SS_Cover_34c762201f.webp"}, {"id": "ssCover", "title": "/uploads/Re_Zero_The_Magnificence_of_the_Eminent_Emperor_of_Vollachia…", "detail": "/uploads/Re_Zero_The_Magnificence_of_the_Eminent_Emperor_of_Vollachia_SS_C…"}]}], "emptySchemaTables": [{"id": "empty_ss_compilations", "group": "empty_schema", "name": "ss_compilations", "label": "SS Compilations", "records": 0, "sourceFile": "Schema FK on rzSideStories", "dateRange": "0 / 357 populated", "status": "empty_schema", "completenessScore": 0, "summary": "Foreign-key relation exists on every rzSideStories record, confirming ReZeroDB tracked side-story compilation downloads/links — none were populated in the Pinia state.", "gaps": ["0/357 links captured — completely missing from snapshot."], "fields": [], "samples": []}, {"id": "empty_wn_volume_compilations", "group": "empty_schema", "name": "wn_volume_compilations", "label": "WN Volume Compilations", "records": 0, "sourceFile": "Schema FK on Arcs / LN / WN", "dateRange": "0/11 arcs · 0/67 vols · 0/783 ch", "status": "empty_schema", "completenessScore": 0, "summary": "Foreign-key relation present on rzArcs, rzLightNovelVolumes, and rzWebNovelChapters for compiled WN volume EPUB/PDF releases.", "gaps": ["0 links captured across all three parent tables."], "fields": [], "samples": []}, {"id": "empty_wn_arc_compilation", "group": "empty_schema", "name": "wn_arc_compilation", "label": "WN Arc Compilations", "records": 0, "sourceFile": "Schema FK on rzArcs", "dateRange": "0 / 11 populated", "status": "empty_schema", "completenessScore": 0, "summary": "Foreign-key relation present on rzArcs for full-arc compiled WN downloads/pages.", "gaps": ["0/11 links captured."], "fields": [], "samples": []}, {"id": "empty_ln_translations", "group": "empty_schema", "name": "ln_translations", "label": "LN Translations", "records": 0, "sourceFile": "Schema FK on rzLightNovelVolumes", "dateRange": "0 / 67 populated", "status": "empty_schema", "completenessScore": 0, "summary": "Foreign-key relation on rzLightNovelVolumes linking volumes to light novel translation entries.", "gaps": ["0/67 links captured."], "fields": [], "samples": []}, {"id": "empty_ln_exclusive_tls", "group": "empty_schema", "name": "ln_exclusive_tls", "label": "LN-Exclusive Scene TLs", "records": 0, "sourceFile": "Schema FK on rzLightNovelVolumes", "dateRange": "0 / 67 populated", "status": "empty_schema", "completenessScore": 0, "summary": "Foreign-key relation on rzLightNovelVolumes tracking fan translations of LN-only scenes/differences vs. the Web Novel.", "gaps": ["0/67 links captured."], "fields": [], "samples": []}], "unscrapedSections": [{"id": "unscr_cut_content", "group": "unscraped", "name": "Cut Content / Adaptation Guides", "label": "Dedicated Cut Content Pages", "records": 0, "sourceFile": "Outside /web_novel & /side_stories", "dateRange": "Not scraped", "status": "unscraped", "completenessScore": 0, "summary": "Any dedicated cut-content / anime-vs-LN comparison pages on rezerodb.com were outside the two Pinia routes scraped. Only the 35 short adaptationNotes strings on anime_episodes survived.", "gaps": ["Full cut-content entries/prose not present in local JSON."], "fields": [], "samples": []}, {"id": "unscr_profiles", "group": "unscraped", "name": "Translator & Character Profiles", "label": "Full Profile Tables", "records": 0, "sourceFile": "Outside /web_novel & /side_stories", "dateRange": "Not scraped", "status": "unscraped", "completenessScore": 0, "summary": "Standalone translator directory pages (websites, bios, group links) and full character profiles (JP names, descriptions, images) were not captured — only names and UUIDs leaked through relations.", "gaps": ["Only translatorName strings & characterNameEN+uuid stubs survived."], "fields": [], "samples": []}, {"id": "unscr_other_media", "group": "unscraped", "name": "Manga / Guidebooks / Other Media", "label": "Separate Media Collections", "records": 0, "sourceFile": "Outside /web_novel & /side_stories", "dateRange": "Not scraped", "status": "unscraped", "completenessScore": 0, "summary": "None of Manga, Break Time shorts, Re:zeropedia, Art Works Re:BOX, or Games appear in rz_collections (which only holds LN/LNEX/LNTPS/LNSH/WN/WNIF/WNEX).", "gaps": ["If indexed on ReZeroDB under separate endpoints, 0 records are preserved."], "fields": [], "samples": []}, {"id": "unscr_uploads", "group": "unscraped", "name": "Hosted Media Binaries (/uploads/*)", "label": "405 Cover Image Files", "records": 0, "sourceFile": "rezerodb.com/uploads/...", "dateRange": "67 LN + 338 SS images", "status": "unscraped", "completenessScore": 0, "summary": "Strapi image binaries referenced by lnCover and ssCover relative paths were never downloaded before shutdown. External Wikia cover URLs remain for 64/67 print volumes in data/volume_metadata.json.", "gaps": ["All 405 hosted Strapi image files are lost unless mirrored elsewhere."], "fields": [], "samples": []}, {"id": "unscr_prose", "group": "unscraped", "name": "Detail-Page Prose Fields", "label": "Descriptions & Notes", "records": 0, "sourceFile": "Sparse in scraped Pinia stores", "dateRange": "1–10% filled", "status": "unscraped", "completenessScore": 4, "summary": "Rich prose fields are nearly empty across the dump: rzLightNovelVolumes.description (4/67), rzSideStories.ssDescription (10/357), chrono_notes (8/357), misc_notes (1/357).", "gaps": ["Individual detail pages may have loaded richer text than the list Pinia stores."], "fields": [], "samples": []}], "postCutoffDeltas": [{"id": "delta_ss", "group": "post_cutoff", "name": "Side Stories Delta", "label": "Mar 26 – Dec 2026 (~9 mo)", "records": 0, "sourceFile": "Missing after 2026-03-25", "dateRange": "2026-03-26 – Dec 2026", "status": "post_cutoff", "completenessScore": 0, "summary": "ss_raw_data.json was captured on 2026-06-22, and its newest side story datePublished is 2026-03-25. Missing ~9 months of newly indexed side stories including LN Vol. 45/46/47 store bonuses and Apr–Dec 2026 magazine shorts.", "gaps": ["Needs reconstruction from Wiki / Comic Alive / fan release logs."], "fields": [], "samples": []}, {"id": "delta_wn", "group": "post_cutoff", "name": "Web Novel Delta", "label": "Arc 10 after Ch. 24 (~6 mo)", "records": 0, "sourceFile": "Missing after 2026-06-24", "dateRange": "2026-06-25 – Dec 2026", "status": "post_cutoff", "completenessScore": 0, "summary": "rezerodb_raw_data.json ends at Arc 10 Chapter 24 (2026-06-24). Note: your separate data/toc_cache.json (2026-08-13) adds 2 more Arc 10 entries up to \"Chapter 26: A Word of Congratulations\".", "gaps": ["Missing Narou UIDs, timestamps, char counts, and translation links after Ch. 24."], "fields": [], "samples": []}, {"id": "delta_ln", "group": "post_cutoff", "name": "Light Novel Delta", "label": "LN 46–47, TPS 14, EN Updates", "records": 0, "sourceFile": "Missing after 2026-06-25", "dateRange": "2026-06-26 – Dec 2026", "status": "post_cutoff", "completenessScore": 0, "summary": "Missing 3 post-cutoff Japanese print records: LN Vol. 46 (2026-09-25), LN Vol. 47 (2026-12-25), and Tanpenshuu Vol. 14 (2026-07-24; ISBN stub TA_14 already exists in volume_metadata.json). Also stale EN flags for TPS 5 (2026-06-09), LN 29 (2026-07-14), LN 30 (2026-12-08), and post-release fields on LN 45.", "gaps": ["3 JP volume records + LN 45 char_count/lnChapters/assoc_SS + EN flags."], "fields": [], "samples": []}, {"id": "delta_anime", "group": "post_cutoff", "name": "Anime Episodes Delta", "label": "S4 after E11 + Map Ranges", "records": 0, "sourceFile": "Missing after 2026-06-17", "dateRange": "2026-06-18 – Dec 2026", "status": "post_cutoff", "completenessScore": 0, "summary": "anime_episodes stops at S4E11 (2026-06-17). Any later Season 4 episodes are missing, and S3E08–16 + S4E01–11 + OVAs already lacked ln_start/wn_start chapter ranges.", "gaps": ["S4E12+ (if aired before Dec 2026) + 22 missing WN/LN range mappings."], "fields": [], "samples": []}], "relations": [{"from": "rzArcs", "rel": "ln_volumes", "to": "rzLightNovelVolumes", "edges": 51, "note": "All 51 arc-assigned main LN/EX vols"}, {"from": "rzArcs", "rel": "web_novel_chapters", "to": "rzWebNovelChapters", "edges": 768, "note": "768 main-arc WN chapters (15 IF/EX have no arc)"}, {"from": "rzArcs", "rel": "rz_side_stories", "to": "rzSideStories", "edges": 342, "note": "342/357 side stories mapped to an arc"}, {"from": "rzArcs", "rel": "ss_read_after", "to": "rzSideStories", "edges": 349, "note": "349/357 side story read-order arc pointers"}, {"from": "rzArcs", "rel": "anime_episodes", "to": "anime_episodes", "edges": 79, "note": "All 79 S1–S4E11 + 2 OVA episodes"}, {"from": "rzLightNovelVolumes", "rel": "web_novel_chapters", "to": "rzWebNovelChapters", "edges": 768, "note": "WN-to-LN compilation mapping (45 main vols)"}, {"from": "rzLightNovelVolumes", "rel": "rz_side_stories", "to": "rzSideStories", "edges": 204, "note": "Constituent stories in EX/TPS/SH volumes"}, {"from": "rzLightNovelVolumes", "rel": "associated_rz_side_stories", "to": "rzSideStories", "edges": 169, "note": "Bonus/related SS across 61/67 volumes"}, {"from": "rzLightNovelVolumes", "rel": "ss_readafter", "to": "rzSideStories", "edges": 318, "note": "318/357 side story read-after-LN pointers"}, {"from": "rzLightNovelVolumes", "rel": "ln_mistranslations", "to": "ln_mistranslations", "edges": 94, "note": "94 Yen Press mistranslation reports (29 vols)"}, {"from": "rzWebNovelChapters", "rel": "wn_translations", "to": "wn_translations", "edges": 708, "note": "90.4% of WN chapters have translation URLs"}, {"from": "rzSideStories", "rel": "rz_characters", "to": "rz_characters", "edges": 1888, "note": "1,888 character appearances (344/357 SS)"}, {"from": "rzSideStories", "rel": "rz_ss_series_name", "to": "rz_ss_series_name", "edges": 357, "note": "357/357 grouped into 136 series"}, {"from": "rzSideStories", "rel": "tags", "to": "tags", "edges": 311, "note": "311 tag assignments (238/357 SS)"}, {"from": "rzSideStories", "rel": "ss_translations", "to": "ss_translations", "edges": 12, "note": "CRITICAL GAP: only 8/357 SS (12 links)"}], "arcMatrix": [{"arcNumber": 0, "arcTitle": "Prequels", "arcTitleJP": "", "lnVols": 6, "wnChaps": 0, "sideStories": 104, "ssReadAfter": 0, "animeEps": 1}, {"arcNumber": 1, "arcTitle": "A Tumultuous First Day", "arcTitleJP": "『怒涛の一日目』", "lnVols": 1, "wnChaps": 24, "sideStories": 6, "ssReadAfter": 6, "animeEps": 3}, {"arcNumber": 2, "arcTitle": "The Chaotic Week", "arcTitleJP": "『激動の一週間』", "lnVols": 2, "wnChaps": 52, "sideStories": 62, "ssReadAfter": 57, "animeEps": 9}, {"arcNumber": 3, "arcTitle": "Return to the Royal Capital", "arcTitleJP": "『再来の王都』", "lnVols": 6, "wnChaps": 90, "sideStories": 15, "ssReadAfter": 69, "animeEps": 15}, {"arcNumber": 4, "arcTitle": "Everlasting Contract", "arcTitleJP": "『永遠の契約』", "lnVols": 6, "wnChaps": 149, "sideStories": 63, "ssReadAfter": 79, "animeEps": 24}, {"arcNumber": 5, "arcTitle": "Stars What Make History", "arcTitleJP": "『歴史を刻む星々』", "lnVols": 5, "wnChaps": 84, "sideStories": 19, "ssReadAfter": 30, "animeEps": 16}, {"arcNumber": 6, "arcTitle": "Hall of Memories", "arcTitleJP": "『記憶の回廊』", "lnVols": 5, "wnChaps": 90, "sideStories": 17, "ssReadAfter": 19, "animeEps": 11}, {"arcNumber": 7, "arcTitle": "The Land of Wolves", "arcTitleJP": "『狼の国』", "lnVols": 8, "wnChaps": 116, "sideStories": 40, "ssReadAfter": 51, "animeEps": 0}, {"arcNumber": 8, "arcTitle": "Vincent Vollachia", "arcTitleJP": "『ヴィンセント・ヴォラキア』", "lnVols": 5, "wnChaps": 76, "sideStories": 3, "ssReadAfter": 29, "animeEps": 0}, {"arcNumber": 9, "arcTitle": "Light of a Nameless Star", "arcTitleJP": "『名も無き星の光』", "lnVols": 5, "wnChaps": 62, "sideStories": 11, "ssReadAfter": 9, "animeEps": 0}, {"arcNumber": 10, "arcTitle": "The Land of the Lion Kings", "arcTitleJP": "『獅子王の国』", "lnVols": 2, "wnChaps": 25, "sideStories": 2, "ssReadAfter": 0, "animeEps": 0}], "wnTranslators": [{"name": "WitchCultTranslations", "count": 435}, {"name": "SummaryAnon", "count": 153}, {"name": "Moonblue Translations (EMTL)", "count": 26}, {"name": "SocialNetworkUser", "count": 24}, {"name": "Eminent", "count": 24}, {"name": "TacoTranslations (EMTL)", "count": 13}, {"name": "kaguroJP", "count": 12}, {"name": "Remonwater", "count": 10}, {"name": "TranslationChicken", "count": 8}, {"name": "Mahubrobin", "count": 3}], "wnDomains": [{"name": "witchculttranslation.com", "count": 622}, {"name": "sites.google.com", "count": 26}, {"name": "eminenttranslations.com", "count": 21}, {"name": "docs.google.com", "count": 13}, {"name": "kagurojp.wordpress.com", "count": 12}, {"name": "translationchicken.com", "count": 8}, {"name": "www.eminenttranslations.com", "count": 3}, {"name": "mega.nz", "count": 2}, {"name": "remonwater.wordpress.com", "count": 1}]}</script>
+<script>
+(function() {
+  const DATA = JSON.parse(document.getElementById("db-audit-data").textContent);
+
+  const ALL_TABLES = [
+    ...DATA.capturedTables,
+    ...DATA.emptySchemaTables,
+    ...DATA.unscrapedSections,
+    ...DATA.postCutoffDeltas,
+  ];
+
+  const STATUS_META = {
+    preserved:       { label: "Preserved",           color: "var(--preserved)" },
+    partial:         { label: "Partial (Key Gaps)",  color: "var(--partial)" },
+    severely_sparse: { label: "Critical Gap (2.2%)", color: "var(--sparse)" },
+    metadata_only:   { label: "Stub / Metadata",     color: "var(--meta)" },
+    empty_schema:    { label: "Empty Schema (0%)",   color: "var(--empty)" },
+    unscraped:       { label: "Unscraped Section",   color: "var(--unscraped)" },
+    post_cutoff:     { label: "Jun–Dec 2026 Delta",  color: "var(--post)" },
+  };
+
+  const GROUPS = [
+    { key: "captured",     title: "Captured Strapi Tables (13 Tables)", sub: "Present in rezerodb_raw_data.json & ss_raw_data.json" },
+    { key: "empty_schema", title: "Empty Schema Relations (0% Populated)", sub: "Foreign keys exist in your JSON, confirming tables existed on ReZeroDB" },
+    { key: "unscraped",    title: "Unscraped Site Sections & Assets", sub: "Outside /web_novel and /side_stories Pinia states" },
+    { key: "post_cutoff",  title: "Pre-Shutdown Delta (Jun–Dec 2026)", sub: "Releases & updates between your snapshot and December 2026 shutdown" },
+  ];
+
+  let activeGroup = "ALL";
+  let searchQuery = "";
+  let selectedId = "rzSideStories";
+  let sortKey = "records";
+  let sortAsc = false;
+
+  const esc = (s) => String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+
+  // Header
+  document.getElementById("hdr-ss").textContent = DATA.cutoffSSLatest;
+  document.getElementById("gen-time").textContent = DATA.generatedAt;
+
+  // KPI cards
+  const s = DATA.summary;
+  const kpis = [
+    { cls: "ok",     label: "Total Preserved Records", value: s.totalRecordsCaptured.toLocaleString(), sub: `${s.coreRecordsNoMedia.toLocaleString()} non-media + ${s.mediaCovers} cover metadata rows` },
+    { cls: "ok",     label: "Captured Strapi Tables",  value: `${s.capturedTableCount}`, sub: `${s.totalRelationEdges.toLocaleString()} cross-table FK links intact` },
+    { cls: "blue",   label: "WN Translation Links",    value: `${s.wnTranslationPct}%`, sub: `708 / 783 WN chapters with URLs & translators` },
+    { cls: "orange", label: "#1 Gap: ss_translations", value: `${s.ssTranslationPct}%`, sub: `Only ${s.ssTranslationCaptured} / ${s.ssTotal} side stories (IF only)` },
+    { cls: "bad",    label: "Empty Schema Tables",     value: `${s.emptySchemaCount}`, sub: `0% links: compilations & LN translation FKs` },
+    { cls: "post",   label: "Pre-Shutdown Delta",      value: `6–9 mo`, sub: `SS gap since ${DATA.cutoffSSLatest} · WN/LN since ${DATA.cutoffMain}` },
+  ];
+  document.getElementById("kpi-grid").innerHTML = kpis.map(k => `
+    <div class="kpi ${k.cls}">
+      <div class="label">${esc(k.label)}</div>
+      <div class="value">${esc(k.value)}</div>
+      <div class="sub">${esc(k.sub)}</div>
+    </div>
+  `).join("");
+
+  // Filter Pills
+  const filterDefs = [
+    ["ALL", `All (${ALL_TABLES.length})`],
+    ["captured", `Captured (${s.capturedTableCount})`],
+    ["empty_schema", `Empty Schema (${s.emptySchemaCount})`],
+    ["unscraped", `Unscraped (${s.unscrapedCount})`],
+    ["post_cutoff", `Jun–Dec 2026 Delta (${s.deltaCount})`],
+  ];
+  function renderFilters() {
+    const el = document.getElementById("group-filters");
+    el.innerHTML = `<span class="pill-label">View:</span>` + filterDefs.map(([k, lbl]) => `
+      <button class="pill ${activeGroup === k ? "active" : ""}" data-g="${k}">${esc(lbl)}</button>
+    `).join("");
+    el.querySelectorAll("button").forEach(b => {
+      b.addEventListener("click", () => {
+        activeGroup = b.dataset.g;
+        renderFilters();
+        renderMap();
+        renderSummaryTable();
+      });
+    });
+  }
+
+  function matches(t) {
+    if (activeGroup !== "ALL" && t.group !== activeGroup) return false;
+    if (searchQuery) {
+      const hay = [
+        t.name, t.label, t.sourceFile, t.dateRange, t.summary,
+        ...(t.gaps || []),
+        ...(t.fields || []).map(f => f.field),
+      ].join(" ").toLowerCase();
+      if (!hay.includes(searchQuery)) return false;
+    }
+    return true;
+  }
+
+  function barColor(pct) {
+    if (pct >= 90) return "var(--preserved)";
+    if (pct >= 50) return "var(--meta)";
+    if (pct > 0) return "var(--partial)";
+    return "var(--empty)";
+  }
+
+  function selectTable(id) {
+    selectedId = id;
+    const t = ALL_TABLES.find(x => x.id === id);
+    document.querySelectorAll(".t-card.selected").forEach(el => el.classList.remove("selected"));
+    document.querySelectorAll(`.t-card[data-id="${CSS.escape(id)}"]`).forEach(el => el.classList.add("selected"));
+
+    const inspId = document.getElementById("insp-id");
+    const body = document.getElementById("insp-body");
+    if (!t) {
+      inspId.textContent = "No selection";
+      body.innerHTML = `<div class="empty-state">Select a table card or row to inspect its fields and gaps.</div>`;
+      return;
+    }
+    inspId.textContent = t.name;
+    const st = STATUS_META[t.status] || { label: t.status, color: "var(--muted)" };
+
+    const gapsHtml = (t.gaps || []).length
+      ? `<div class="insp-gaps">${t.gaps.map(g => `<div>• ${esc(g)}</div>`).join("")}</div>`
+      : "";
+
+    const fieldsHtml = (t.fields || []).length
+      ? `<div class="insp-h">Attribute Field Fill (${t.fields.length} fields)</div>
+         <div class="field-list">${t.fields.map(f => `
+           <div class="field-row">
+             <div class="field-top">
+               <span>${esc(f.field)}${f.isRelation ? " ↗" : ""}</span>
+               <span style="color:${f.pct === 0 ? "var(--empty)" : "var(--muted)"}">${f.filled}/${f.total} (${f.pct}%)${f.links != null && f.links > 0 ? ` · ${f.links} links` : ""}</span>
+             </div>
+             <div class="t-bar"><div class="t-bar-fill" style="width:${f.pct}%;background:${barColor(f.pct)}"></div></div>
+           </div>
+         `).join("")}</div>`
+      : "";
+
+    const samplesHtml = (t.samples || []).length
+      ? `<div class="insp-h">Sample Records (${t.samples.length})</div>
+         <div class="sample-list">${t.samples.map(sm => `
+           <div class="sample-item">
+             <div class="s-id">${esc(sm.id)}</div>
+             <div class="s-title">${esc(sm.title)}</div>
+             ${sm.detail ? `<div class="s-det">${esc(sm.detail)}</div>` : ""}
+           </div>
+         `).join("")}</div>`
+      : "";
+
+    body.innerHTML = `
+      <span class="badge ${esc(t.status)}"><span class="dot ${esc(t.status)}"></span>${esc(st.label)}</span>
+      <h3 class="insp-title mono">${esc(t.name)}</h3>
+      <div class="insp-sub">${esc(t.label)}</div>
+      <div class="insp-desc">${esc(t.summary)}</div>
+
+      <div class="insp-kv-grid">
+        <div class="insp-kv"><div class="k">Records</div><div class="v mono">${t.records.toLocaleString()}</div></div>
+        <div class="insp-kv"><div class="k">Completeness</div><div class="v">${t.completenessScore}%</div></div>
+        <div class="insp-kv"><div class="k">Coverage</div><div class="v mono" style="font-size:0.78rem">${esc(t.dateRange)}</div></div>
+        <div class="insp-kv"><div class="k">Source</div><div class="v mono" style="font-size:0.74rem">${esc(t.sourceFile)}</div></div>
+      </div>
+
+      ${gapsHtml}
+      ${fieldsHtml}
+      ${samplesHtml}
+    `;
+  }
+
+  function renderMap() {
+    const root = document.getElementById("map-root");
+    let shown = 0;
+    const chunks = [];
+    for (const g of GROUPS) {
+      const list = ALL_TABLES.filter(t => t.group === g.key && matches(t));
+      if (!list.length) continue;
+      shown += list.length;
+      const cards = list.map(t => {
+        const st = STATUS_META[t.status] || { label: t.status, color: "var(--muted)" };
+        return `
+          <div class="t-card ${esc(t.status)} ${selectedId === t.id ? "selected" : ""}" data-id="${esc(t.id)}">
+            <div class="t-card-top">
+              <div class="t-name">${esc(t.name)}</div>
+              <div class="t-count" style="color:${st.color}">${t.records.toLocaleString()}</div>
+            </div>
+            <div class="t-label">${esc(t.label)}</div>
+            <div class="t-bar"><div class="t-bar-fill" style="width:${t.completenessScore}%;background:${st.color}"></div></div>
+            <div class="t-foot">
+              <span>${esc(st.label)}</span>
+              <span>${t.completenessScore}%</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+      chunks.push(`
+        <div class="group-section">
+          <div class="group-header">
+            <div class="group-title">${esc(g.title)}</div>
+            <div class="group-sub">${esc(g.sub)}</div>
+          </div>
+          <div class="card-grid">${cards}</div>
+        </div>
+      `);
+    }
+    root.innerHTML = chunks.length ? chunks.join("") : `<div class="empty-state">No tables match your filter.</div>`;
+    root.querySelectorAll(".t-card").forEach(el => {
+      el.addEventListener("click", () => selectTable(el.dataset.id));
+    });
+    document.getElementById("map-counter").textContent = `Showing ${shown} of ${ALL_TABLES.length} items · Click to inspect`;
+  }
+
+  // Arc-by-Arc Matrix
+  function heatBg(val, max) {
+    if (!val) return "background:rgba(100,116,139,0.12);color:var(--muted)";
+    const ratio = Math.min(1, val / max);
+    const alpha = (0.14 + ratio * 0.42).toFixed(2);
+    return `background:rgba(34,197,94,${alpha});color:#dcfce7`;
+  }
+  const maxLN = Math.max(...DATA.arcMatrix.map(x => x.lnVols), 1);
+  const maxWN = Math.max(...DATA.arcMatrix.map(x => x.wnChaps), 1);
+  const maxSS = Math.max(...DATA.arcMatrix.map(x => x.sideStories), 1);
+  const maxEP = Math.max(...DATA.arcMatrix.map(x => x.animeEps), 1);
+  document.getElementById("arc-tbody").innerHTML = DATA.arcMatrix.map(a => `
+    <tr>
+      <td class="mono"><strong>Arc ${a.arcNumber}</strong></td>
+      <td>${esc(a.arcTitle)}</td>
+      <td><span class="heat-cell" style="${heatBg(a.lnVols, maxLN)}">${a.lnVols}</span></td>
+      <td><span class="heat-cell" style="${heatBg(a.wnChaps, maxWN)}">${a.wnChaps}</span></td>
+      <td><span class="heat-cell" style="${heatBg(a.sideStories, maxSS)}">${a.sideStories}</span></td>
+      <td><span class="heat-cell" style="${heatBg(a.ssReadAfter, maxSS)}">${a.ssReadAfter}</span></td>
+      <td><span class="heat-cell" style="${heatBg(a.animeEps, maxEP)}">${a.animeEps}</span></td>
+    </tr>
+  `).join("");
+
+  // WN Translation breakdown
+  const maxTr = Math.max(...DATA.wnTranslators.map(x => x.count), 1);
+  const maxDm = Math.max(...DATA.wnDomains.map(x => x.count), 1);
+  document.getElementById("tl-breakdown").innerHTML = `
+    <div style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);margin-bottom:8px;">Top Translators</div>
+    ${DATA.wnTranslators.slice(0, 7).map(t => `
+      <div class="field-row">
+        <div class="field-top"><span>${esc(t.name)}</span><span class="mono">${t.count}</span></div>
+        <div class="t-bar"><div class="t-bar-fill" style="width:${(t.count / maxTr * 100).toFixed(1)}%;background:var(--meta)"></div></div>
+      </div>
+    `).join("")}
+    <div style="font-size:0.74rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);margin:14px 0 8px;">Link Domains</div>
+    ${DATA.wnDomains.slice(0, 7).map(d => `
+      <div class="field-row">
+        <div class="field-top"><span>${esc(d.name)}</span><span class="mono">${d.count}</span></div>
+        <div class="t-bar"><div class="t-bar-fill" style="width:${(d.count / maxDm * 100).toFixed(1)}%;background:var(--preserved)"></div></div>
+      </div>
+    `).join("")}
+  `;
+
+  // Relations table
+  document.getElementById("rel-summary").textContent = `${DATA.relations.length} foreign-key edge sets · ${s.totalRelationEdges.toLocaleString()} total links`;
+  document.getElementById("rel-tbody").innerHTML = DATA.relations.map(r => `
+    <tr>
+      <td class="mono">${esc(r.from)}</td>
+      <td class="mono" style="color:var(--accent)">${esc(r.rel)}</td>
+      <td class="mono">${esc(r.to)}</td>
+      <td class="mono" style="font-weight:700;color:${r.edges < 20 ? "var(--sparse)" : "var(--preserved)"}">${r.edges.toLocaleString()}</td>
+      <td style="color:var(--muted)">${esc(r.note)}</td>
+    </tr>
+  `).join("");
+
+  // Complete Audit Table
+  function renderSummaryTable() {
+    const rows = ALL_TABLES.filter(matches).slice().sort((a, b) => {
+      let va = a[sortKey], vb = b[sortKey];
+      if (typeof va === "number" && typeof vb === "number") return sortAsc ? va - vb : vb - va;
+      return sortAsc ? String(va).localeCompare(String(vb)) : String(vb).localeCompare(String(va));
+    });
+    const tb = document.getElementById("audit-tbody");
+    if (!rows.length) {
+      tb.innerHTML = `<tr><td colspan="7" class="empty-state">No rows match the current filter.</td></tr>`;
+      return;
+    }
+    tb.innerHTML = rows.map(t => {
+      const st = STATUS_META[t.status] || { label: t.status, color: "var(--muted)" };
+      return `
+        <tr data-id="${esc(t.id)}">
+          <td class="mono"><strong>${esc(t.name)}</strong></td>
+          <td>${esc(t.label)}</td>
+          <td class="mono"><strong>${t.records.toLocaleString()}</strong></td>
+          <td class="mono" style="font-size:0.75rem">${esc(t.dateRange)}</td>
+          <td>
+            <div class="bar-inline">
+              <div class="t-bar"><div class="t-bar-fill" style="width:${t.completenessScore}%;background:${st.color}"></div></div>
+              <span class="mono" style="min-width:34px;text-align:right">${t.completenessScore}%</span>
+            </div>
+          </td>
+          <td><span class="dot ${esc(t.status)}" style="margin-right:6px"></span>${esc(st.label)}</td>
+          <td style="color:var(--muted);font-size:0.76rem">${esc((t.gaps && t.gaps[0]) || t.sourceFile)}</td>
+        </tr>
+      `;
+    }).join("");
+    tb.querySelectorAll("tr[data-id]").forEach(tr => {
+      tr.addEventListener("click", () => {
+        selectTable(tr.dataset.id);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  }
+
+  document.querySelectorAll("th[data-sort]").forEach(th => {
+    th.addEventListener("click", () => {
+      const k = th.dataset.sort;
+      if (sortKey === k) sortAsc = !sortAsc;
+      else { sortKey = k; sortAsc = k === "name" || k === "label"; }
+      renderSummaryTable();
+    });
+  });
+
+  document.getElementById("search-input").addEventListener("input", (e) => {
+    searchQuery = e.target.value.trim().toLowerCase();
+    renderMap();
+    renderSummaryTable();
+  });
+
+  renderFilters();
+  renderMap();
+  renderSummaryTable();
+  selectTable(selectedId);
+})();
+</script>
+</body>
+</html>

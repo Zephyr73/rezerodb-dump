@@ -1,0 +1,3827 @@
+{
+  "EX_1": {
+    "volume_number": 1,
+    "volume_title": "Re:Zero Ex Light Novel Volume 1 - The Dream the Lion King Saw",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "Anastasia_s_Most_Important_Travelogue",
+        "title_en": "Anastasia's Most Important Travelogue",
+        "title_jp": "アナスタシアの最優紀行",
+        "title_romaji": "Anasutashia no sai Yū kikō",
+        "date_published": "2015-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Extra__Days_Without_her_Follower",
+        "title_en": "Stories of the Great Crusch-sama Extra: Days Without her Follower",
+        "title_jp": "クルシュ様偉人伝番外、従者不在の日々",
+        "title_romaji": "Kurushu-sama ijin-den bangai, jūsha fuzai no hibi",
+        "date_published": "2015-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Valkyrie_of_the_Karsten_Duchy_Part_2",
+        "title_en": "The Valkyrie of the Karsten Duchy Part 2",
+        "title_jp": "カルステン公爵領の戦乙女 後編",
+        "title_romaji": "Karusuten Kōshakuryō no Sen'otome Kōhen",
+        "date_published": "2015-03-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Valkyrie_of_the_Karsten_Duchy_Part_1",
+        "title_en": "The Valkyrie of the Karsten Duchy Part 1",
+        "title_jp": "カルステン公爵領の戦乙女 前編",
+        "title_romaji": "Karusuten Kōshakuryō no Sen'otome Zenpen",
+        "date_published": "2015-02-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "EX_2": {
+    "volume_number": 2,
+    "volume_title": "Re:Zero Ex Light Novel Volume 2 - Sword Demon Love Song",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "Librarian_Beatrice_s_Log_Page_Two",
+        "title_en": "Librarian Beatrice's Log Page Two",
+        "title_jp": "司書ベアトリスの業務日誌・二枚目",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・nimaime",
+        "date_published": "2015-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Nyan_Sunny_Day",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Nyan Sunny Day",
+        "title_jp": "大精霊パックのにゃんにゃんにゃん日和",
+        "title_romaji": "Dai seirei Pakku no nyan nyan nyan hiyori",
+        "date_published": "2015-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "EX_3": {
+    "volume_number": 3,
+    "volume_title": "Re:Zero Ex Light Novel Volume 3 - Sword Demon Love Story",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "Sword_Demon_Love_Story__The_Bride_s_Father",
+        "title_en": "Sword Demon Love Story: The Bride's Father",
+        "title_jp": "剣鬼恋譚――花嫁の父親編",
+        "title_romaji": "Kenki Rentan Hanayome no Chichioya",
+        "date_published": "2018-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Earth_Dragon_Capital_Flanders",
+        "title_en": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "title_jp": "剣鬼恋譚――地竜の都、フランダース編",
+        "title_romaji": "Kenki Rentan Ji Tatsunomiyako, Furandāsu-hen",
+        "date_published": "2018-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__The_Other_Side_of_the_Honeymoon",
+        "title_en": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "title_jp": "剣鬼恋譚――新婚旅行の裏側編",
+        "title_romaji": "Kenki Rentan Shinkon Ryokō no Uragawa Hen",
+        "date_published": "2018-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_1",
+        "title_en": "Sword Demon Love Story: Wedding Day Part 1",
+        "title_jp": "剣鬼恋譚『婚礼の日《前編》』",
+        "title_romaji": "Kenki Rentan Konrei no Hi Zenpen",
+        "date_published": "2016-04-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_1",
+        "title_en": "Sword Demon Love Story: Their Later Tale Part 1",
+        "title_jp": "剣鬼恋譚 その後の二人《前編》",
+        "title_romaji": "Kenki Rentan Sonogo no Futari Zenpen",
+        "date_published": "2016-01-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_2",
+        "title_en": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 2",
+        "title_jp": "剣鬼恋譚『ピックタットの銀華乱舞 《後編》』",
+        "title_romaji": "Kenki Rentan Pikkutatto no Ginka Ranbu Kōhen",
+        "date_published": "2017-03-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_2",
+        "title_en": "Sword Demon Love Story: Their Later Tale Part 2",
+        "title_jp": "剣鬼恋譚 その後の二人《後編》",
+        "title_romaji": "Kenki Rentan Sonogo no Futari Kōhen",
+        "date_published": "2016-02-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_1",
+        "title_en": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 1",
+        "title_jp": "剣鬼恋譚『ピックタットの銀華乱舞 《前編》』",
+        "title_romaji": "Kenki Rentan Pikkutatto no Ginka Ranbu Zenpen",
+        "date_published": "2017-02-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_2",
+        "title_en": "Sword Demon Love Story: Wedding Day Part 2",
+        "title_jp": "剣鬼恋譚『婚礼の日《後編》』",
+        "title_romaji": "Kenki Rentan Konrei no Hi Kōhen",
+        "date_published": "2016-05-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "EX_4": {
+    "volume_number": 4,
+    "volume_title": "Re:Zero Ex Light Novel Volume 4 - The Travelogue of the Finest",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_2",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 2",
+        "title_jp": "水門都市残留組、プリステラ復興日誌／2冊目",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi/2 satsume",
+        "date_published": "2019-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose_",
+        "title_en": "Beatrice's Everyone is Bothersome, I Suppose!",
+        "title_jp": "ベアトリスのみんな困ったもんかしら!",
+        "title_romaji": "Beatorisu no minna komatta mon kashira!",
+        "date_published": "2019-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_II",
+        "title_en": "Julius Juukulius's Promise-Keeping Notebook II",
+        "title_jp": "ユリウス・ユークリウスの有言実行備忘録 II",
+        "title_romaji": "Yuriusu yūkuriusu no yūgenjikkō bibōroku II",
+        "date_published": "2019-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_2",
+        "title_en": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 2",
+        "title_jp": "王選前日譚、流血の帝国外交（中編）",
+        "title_romaji": "Ō-sen zenjitsutan, ryūketsu no teikoku gaikō Chūhen",
+        "date_published": "2015-09-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__The_Silver_Flower_Dance_of_the_Sword_Saint_and_the_Lightning_Part_2",
+        "title_en": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 2",
+        "title_jp": "王選前日譚、剣聖と雷光の銀華乱舞 後編",
+        "title_romaji": "Ousen Zenjitsutan, Kensei to Raikou no Ginka Ranbu Kōhen",
+        "date_published": "2015-12-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__The_Silver_Flower_Dance_of_the_Sword_Saint_and_the_Lightning_Part_1",
+        "title_en": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 1",
+        "title_jp": "王選前日譚、剣聖と雷光の銀華乱舞 前編",
+        "title_romaji": "Ousen Zenjitsutan, Kensei to Raikou no Ginka Ranbu Zenpen",
+        "date_published": "2015-11-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_3",
+        "title_en": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 3",
+        "title_jp": "王選前日譚、流血の帝国外交（後編）",
+        "title_romaji": "Ō-sen zenjitsutan, ryūketsu no teikoku gaikō Kōhen",
+        "date_published": "2015-10-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_1",
+        "title_en": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 1",
+        "title_jp": "王選前日譚、流血の帝国外交（前編）",
+        "title_romaji": "Ō-sen zenjitsutan, ryūketsu no teikoku gaikō Zenpen",
+        "date_published": "2015-08-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "EX_5": {
+    "volume_number": 5,
+    "volume_title": "Re:Zero Ex Light Novel Volume 5 - The Tale of the Scarlet Princess",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Arakiya",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Arakiya",
+        "title_jp": "狼の国／弱者死すべし慈悲はないZERO アラキア",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ZERO Arakia",
+        "date_published": "2021-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Vincent",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Vincent",
+        "title_jp": "狼の国／弱者死すべし慈悲はないZERO ヴィンセント",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ZERO Vinsento",
+        "date_published": "2021-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Priscilla",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Priscilla",
+        "title_jp": "狼の国／弱者死すべし慈悲はないZERO プリシラ",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ZERO Purishira",
+        "date_published": "2021-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Crimson_Afterglow_Part_2",
+        "title_en": "Crimson Afterglow Part 2",
+        "title_jp": "紅蓮の残影（中編）",
+        "title_romaji": "Guren no Zanei Chūhen",
+        "date_published": "2019-10-26",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_2",
+        "title_en": "The Sword Wolf of the Scintillating Flame Part 2",
+        "title_jp": "赫炎の剣狼（中編）",
+        "title_romaji": "Kakuen no Kenrō Chūhen",
+        "date_published": "2020-12-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_3",
+        "title_en": "The Sword Wolf of the Scintillating Flame Part 3",
+        "title_jp": "赫炎の剣狼（後編）",
+        "title_romaji": "Kakuen no Kenrō Kōhen",
+        "date_published": "2021-04-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_2_5",
+        "title_en": "The Sword Wolf of the Scintillating Flame Part 2.5",
+        "title_jp": "赫炎の剣狼（中編2）",
+        "title_romaji": "Kakuen no Kenrō Chūhen 2",
+        "date_published": "2021-03-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_1",
+        "title_en": "The Sword Wolf of the Scintillating Flame Part 1",
+        "title_jp": "赫炎の剣狼（前編）",
+        "title_romaji": "Kakuen no Kenrō Zenpen",
+        "date_published": "2020-10-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Crimson_Afterglow_Part_1",
+        "title_en": "Crimson Afterglow Part 1",
+        "title_jp": "紅蓮の残影（前編）",
+        "title_romaji": "Guren no Zanei Zenpen",
+        "date_published": "2019-09-27",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Crimson_Afterglow_Part_3",
+        "title_en": "Crimson Afterglow Part 3",
+        "title_jp": "紅蓮の残影（後編）",
+        "title_romaji": "Guren no Zanei Kōhen",
+        "date_published": "2019-12-26",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      }
+    ]
+  },
+  "EX_6": {
+    "volume_number": 6,
+    "volume_title": "Re:Zero Ex Light Novel Volume 6 - Sword Demon Battle Ballad",
+    "volume_type": "EX",
+    "stories": [
+      {
+        "slug": "Sword_Demon_Battle_Ballad__The_Eight_Arms_s_End",
+        "title_en": "Sword Demon Battle Ballad: Finale of the Eight Arms",
+        "title_jp": "剣鬼恋譚――『八つ腕』の最期編",
+        "title_romaji": "Kenki Senka Yatsuude no Saigo-hen",
+        "date_published": "2024-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__The_One_To_Succeed_Astrea",
+        "title_en": "Sword Demon Battle Ballad: The One To Succeed Astrea",
+        "title_jp": "剣鬼恋譚――アストレアを継ぐもの編",
+        "title_romaji": "Kenki Senka Asutorea o Tsugu mono-hen",
+        "date_published": "2024-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__The_Flower_Field_of_That_Day",
+        "title_en": "Sword Demon Battle Ballad: The Flower Field of That Day",
+        "title_jp": "剣鬼恋譚――あの日の花畑編",
+        "title_romaji": "Kenki Senka Ano Hi no Hanabatake-hen",
+        "date_published": "2024-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_2",
+        "title_en": "Sword Demon Battle Ballad: Act 2",
+        "title_jp": "剣鬼戦歌――二幕",
+        "title_romaji": "Kenki Senka Nimaku",
+        "date_published": "2017-08-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_6",
+        "title_en": "Sword Demon Battle Ballad: Act 6",
+        "title_jp": "剣鬼戦歌――六幕",
+        "title_romaji": "Kenki Senka Rokumaku",
+        "date_published": "2017-12-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_5",
+        "title_en": "Sword Demon Battle Ballad: Act 5",
+        "title_jp": "剣鬼戦歌――五幕",
+        "title_romaji": "Kenki Senka Itsumaku",
+        "date_published": "2017-11-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_8",
+        "title_en": "Sword Demon Battle Ballad: Act 8",
+        "title_jp": "剣鬼戦歌――八幕",
+        "title_romaji": "Kenki Senka Hachimaku",
+        "date_published": "2018-02-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Curtain_s_Close",
+        "title_en": "Sword Demon Battle Ballad: Curtain's Close",
+        "title_jp": "剣鬼戦歌――終幕",
+        "title_romaji": "Kenki Senka Shūmaku",
+        "date_published": "2018-03-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_7",
+        "title_en": "Sword Demon Battle Ballad: Act 7",
+        "title_jp": "剣鬼戦歌――七幕",
+        "title_romaji": "Kenki Senka Nanamaku",
+        "date_published": "2018-01-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_4",
+        "title_en": "Sword Demon Battle Ballad: Act 4",
+        "title_jp": "剣鬼戦歌――四幕",
+        "title_romaji": "Kenki Senka Shimaku",
+        "date_published": "2017-10-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_3",
+        "title_en": "Sword Demon Battle Ballad: Act 3",
+        "title_jp": "剣鬼戦歌――三幕",
+        "title_romaji": "Kenki Senka Sanmaku",
+        "date_published": "2017-09-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Battle_Ballad__Act_1",
+        "title_en": "Sword Demon Battle Ballad: Act 1",
+        "title_jp": "剣鬼戦歌――一幕",
+        "title_romaji": "Kenki Senka Hitomaku",
+        "date_published": "2017-07-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "SH_1": {
+    "volume_number": 1,
+    "volume_title": "Re:Zero Shouhenshuu Volume 1",
+    "volume_type": "Shouhenshuu",
+    "stories": [
+      {
+        "slug": "Beatrice_and_Rem_s_Service_is_Tough",
+        "title_en": "Beatrice and Rem's Service is Tough",
+        "title_jp": "ベアトリスとレムのご奉仕は大変",
+        "title_romaji": "Beatorisu to Remu no gohoushi wa taihen",
+        "date_published": "2016-09-23",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Emilia_s_Capital_Touring_Chronicle",
+        "title_en": "Emilia's Capital Touring Chronicle",
+        "title_jp": "エミリアの王都観光記",
+        "title_romaji": "Emiria no Outo Kankōki",
+        "date_published": "2014-01-24",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Librarian_Beatrice_s_Log_Restart",
+        "title_en": "Librarian Beatrice's Log Restart",
+        "title_jp": "司書ベアトリスの業務日誌・再開",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・saikai",
+        "date_published": "2015-09-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Rem_s_Latte_Art",
+        "title_en": "Rem's Latte Art",
+        "title_jp": "レムのラテアート",
+        "title_romaji": "Remu no Rateāto",
+        "date_published": "2014-02-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Beatrice_and_Rem_s_Cleaning_is_Tough",
+        "title_en": "Beatrice and Rem's Cleaning is Tough",
+        "title_jp": "ベアトリスとレムのお掃除は大変",
+        "title_romaji": "Beatorisu to Remu no osouji wa taihen",
+        "date_published": "2016-06-24",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Best_Day_of_Rem_s_Life",
+        "title_en": "The Best Day of Rem's Life",
+        "title_jp": "レムの人生最良の日",
+        "title_romaji": "Remu no Jinsei Sairyō no hi",
+        "date_published": "2014-03-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Tricks",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Tricks",
+        "title_jp": "大精霊パックのにゃんにゃん悪巧み",
+        "title_romaji": "Dai seirei Pakku no nyan nyan warudakumi",
+        "date_published": "2016-03-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Emilia_and_Ram_s_Bumpy_Master-Servant_Relationship",
+        "title_en": "Emilia and Ram's Bumpy Master-Servant Relationship",
+        "title_jp": "エミリアとラムの主従凸凹",
+        "title_romaji": "Emiria to Ramu no shujū outotsu",
+        "date_published": "2016-06-24",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Sunny_Day",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Sunny Day",
+        "title_jp": "大精霊パックのにゃんにゃん日和",
+        "title_romaji": "Dai seirei Pakku no nyan nyan hiyori",
+        "date_published": "2015-09-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Ram_and_the_Night_Study_Group",
+        "title_en": "Ram and the Night Study Group",
+        "title_jp": "ラムと夜の勉強会",
+        "title_romaji": "Ramu to Yorunobenkyōkai",
+        "date_published": "2014-02-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Librarian_Beatrice_s_Log_Page_Three",
+        "title_en": "Librarian Beatrice's Log Page Three",
+        "title_jp": "司書ベアトリスの業務日誌・三枚目",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・sanmaime",
+        "date_published": "2016-03-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Emilia_s_Starry_Sky_Classroom",
+        "title_en": "Emilia's Starry Sky Classroom",
+        "title_jp": "エミリアの星空教室",
+        "title_romaji": "Emiria no Hoshizora Kyōshitsu",
+        "date_published": "2014-02-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Nyan_Sunny_Day",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Nyan Sunny Day",
+        "title_jp": "大精霊パックのにゃんにゃんにゃん日和",
+        "title_romaji": "Dai seirei Pakku no nyan nyan nyan hiyori",
+        "date_published": "2015-12-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Emilia_and_Ram_s_Very_Bumpy_Master-Servant_Relationship",
+        "title_en": "Emilia and Ram's Very Bumpy Master-Servant Relationship",
+        "title_jp": "エミリアとラムの主従凸凸凹凹",
+        "title_romaji": "Emiria to Ramu no shujū totsu outotsu kubo",
+        "date_published": "2016-09-23",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Ram_s_Flirting_Refusal",
+        "title_en": "Ram's Flirting Refusal",
+        "title_jp": "ラムのナンパお断り",
+        "title_romaji": "Ramu no Nanpa Okotowari",
+        "date_published": "2014-01-24",
+        "arc_number": 1,
+        "arc_title": "A Tumultuous First Day"
+      },
+      {
+        "slug": "Emilia_s_First_Date",
+        "title_en": "Emilia's First Date",
+        "title_jp": "エミリアの初デート",
+        "title_romaji": "Emiria no Hatsu Dēto",
+        "date_published": "2014-03-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Librarian_Beatrice_s_Log_Page_Two",
+        "title_en": "Librarian Beatrice's Log Page Two",
+        "title_jp": "司書ベアトリスの業務日誌・二枚目",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・nimaime",
+        "date_published": "2015-12-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Rem_s_Maiden_Heart_is_Super_Complex",
+        "title_en": "Rem's Maiden Heart is Super Complex",
+        "title_jp": "レムの乙女心は超複雑",
+        "title_romaji": "Remu no Otomegokoro ha Chō Fukuzatsu",
+        "date_published": "2014-10-24",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Ram_s_Older_Sister_Heart_is_Complicated",
+        "title_en": "Ram's Older Sister Heart is Complicated",
+        "title_jp": "ラムの姉心は複雑",
+        "title_romaji": "Ramu no Ane Kokoro Wa Fukuzatsu",
+        "date_published": "2014-03-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Rem_and_Subaru_Meet",
+        "title_en": "Rem and Subaru Meet",
+        "title_jp": "レム、スバルと出会う",
+        "title_romaji": "Remu, Subaru to Deau",
+        "date_published": "2014-01-24",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      }
+    ]
+  },
+  "SH_2": {
+    "volume_number": 2,
+    "volume_title": "Re:Zero Shouhenshuu Volume 2",
+    "volume_type": "Shouhenshuu",
+    "stories": [
+      {
+        "slug": "Another_World___Reincarnation_SS_Paper",
+        "title_en": "Another World / Reincarnation SS Paper",
+        "title_jp": "異世界・転生ＳＳペーパー",
+        "title_romaji": "Isekai・Tensei SS Pēpā",
+        "date_published": "2015-02-20",
+        "arc_number": 1,
+        "arc_title": "A Tumultuous First Day"
+      },
+      {
+        "slug": "Anastasia_s_Most_Important_Travelogue",
+        "title_en": "Anastasia's Most Important Travelogue",
+        "title_jp": "アナスタシアの最優紀行",
+        "title_romaji": "Anasutashia no sai Yū kikō",
+        "date_published": "2015-06-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Anastasia_s_Moving_Picture_Scroll",
+        "title_en": "Anastasia's Moving Picture Scroll",
+        "title_jp": "アナスタシアの引っ越し絵巻",
+        "title_romaji": "Anasutashia no hikkoshi emaki",
+        "date_published": "2014-10-24",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Anastasia_s_Kararagi_Merchant_Path",
+        "title_en": "Anastasia's Kararagi Merchant Path",
+        "title_jp": "アナスタシアのカララギ商人道",
+        "title_romaji": "Anasutashia no kararagi-shō jindō",
+        "date_published": "2015-03-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Felt-chan_s_Imprisonment_Life",
+        "title_en": "Felt-chan's Imprisonment Life",
+        "title_jp": "フェルトちゃんの監禁生活",
+        "title_romaji": "Feruto-chan no kankin seikatsu",
+        "date_published": "2014-02-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Felt-chan_s_Job",
+        "title_en": "Felt-chan's Job",
+        "title_jp": "フェルトちゃんのお仕事",
+        "title_romaji": "Feruto-chan no oshigoto",
+        "date_published": "2014-01-24",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Felt-chan_Gathers_Thugs",
+        "title_en": "Felt-chan Gathers Thugs",
+        "title_jp": "フェルトちゃん、チンピラを拾う",
+        "title_romaji": "Feruto-chan, chinpira o hirou",
+        "date_published": "2014-06-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Emilia_s_Blog_Practice",
+        "title_en": "Emilia's Blog Practice",
+        "title_jp": "エミリアのブログ練習用日記",
+        "title_romaji": "Emiria no Burogu Renshū-yō Nikki",
+        "date_published": "2015-07-19",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Prosperity_Record",
+        "title_en": "Anastasia's Prosperity Record",
+        "title_jp": "アナスタシアの細腕繁盛記",
+        "title_romaji": "Anasutashia no hosoude hanjō-ki",
+        "date_published": "2014-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Extra__Days_Without_her_Follower",
+        "title_en": "Stories of the Great Crusch-sama Extra: Days Without her Follower",
+        "title_jp": "クルシュ様偉人伝番外、従者不在の日々",
+        "title_romaji": "Kurushu-sama ijin-den bangai, jūsha fuzai no hibi",
+        "date_published": "2015-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Oath_Chapter",
+        "title_en": "Stories of the Great Crusch-sama Opening, Oath Chapter",
+        "title_jp": "クルシュ様偉人伝序幕、誓いの章☆",
+        "title_romaji": "Kurushu-sama ijin-den jomaku, chikai no shō",
+        "date_published": "2014-10-24",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Ferris__Sudden_Emergence",
+        "title_en": "Stories of the Great Crusch-sama Opening, Ferris' Sudden Emergence",
+        "title_jp": "クルシュ様偉人伝序幕、フェリス爆誕☆",
+        "title_romaji": "Kurushu-sama ijin-den jomaku, ferisu bakutan",
+        "date_published": "2014-12-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Felt-chan_Rises_to_the_Center_Stage",
+        "title_en": "Felt-chan Rises to the Center Stage",
+        "title_jp": "フェルトちゃん表舞台へ上がる",
+        "title_romaji": "Feruto-chan-hyō butai e agaru",
+        "date_published": "2014-03-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Felt-chan_Forms_a_Hooligan_Squad",
+        "title_en": "Felt-chan Forms a Hooligan Squad",
+        "title_jp": "フェルトちゃん、愚連隊の結成",
+        "title_romaji": "Feruto-chan, gurentai no kessei",
+        "date_published": "2015-03-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening",
+        "title_en": "Stories of the Great Crusch-sama Opening",
+        "title_jp": "クルシュ様偉人伝開幕☆",
+        "title_romaji": "Kurushu-sama ijin-den kaimaku",
+        "date_published": "2014-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Felt-chan_Saw",
+        "title_en": "Felt-chan Saw",
+        "title_jp": "フェルトちゃんは見た！",
+        "title_romaji": "Feruto-chan wa mita!",
+        "date_published": "2014-03-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Priscilla_s_Cheers_for_Me__Entertainment_Part",
+        "title_en": "Priscilla's Cheers for Me, Entertainment Part",
+        "title_jp": "プリシラの妾万歳、余興編",
+        "title_romaji": "Purishira no warawa banzai, yokyō-hen",
+        "date_published": "2014-06-25",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "The_Awkward_Duo",
+        "title_en": "The Awkward Duo",
+        "title_jp": "不器用な二人組",
+        "title_romaji": "Bukiyōna Futarigumi",
+        "date_published": "2014-10-23",
+        "arc_number": 1,
+        "arc_title": "A Tumultuous First Day"
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Blue_s_Studies",
+        "title_en": "Stories of the Great Crusch-sama Opening, Blue's Studies",
+        "title_jp": "クルシュ様偉人伝序幕、《青》のお勉強",
+        "title_romaji": "Kurushu-sama ijin-den jomaku,“ao” no o benkyō",
+        "date_published": "2015-03-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Anastasia_s_Rising_in_Life_Memorial_Day",
+        "title_en": "Anastasia's Rising in Life Memorial Day",
+        "title_jp": "アナスタシア立身記念日",
+        "title_romaji": "Anasutashia risshin kinenbi",
+        "date_published": "2014-12-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "SH_3": {
+    "volume_number": 3,
+    "volume_title": "Re:Zero Shouhenshuu Volume 3",
+    "volume_type": "Shouhenshuu",
+    "stories": [
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō",
+        "date_published": "2017-03-25",
+        "arc_number": 1,
+        "arc_title": "A Tumultuous First Day"
+      },
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_3",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 3",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL3",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 3",
+        "date_published": "2017-09-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Bond_of_Ice_Prequel__Frozen_Days",
+        "title_en": "Bond of Ice Prequel: Frozen Days",
+        "title_jp": "氷結の絆 前日譚/氷結な日々",
+        "title_romaji": "Hyōketsu no kizuna zenjitsutan/hyōketsuna nichinichi",
+        "date_published": "2019-09-20",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_2",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 2",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL2",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 2",
+        "date_published": "2017-06-24",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_II",
+        "title_en": "Frederica and Petra's Maid-san Days II",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズII",
+        "title_romaji": "Furederika to Petora no, meido-san deizu II",
+        "date_published": "2016-12-23",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_III",
+        "title_en": "Frederica and Petra's Maid-san Days III",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズIII",
+        "title_romaji": "Furederika to Petora no, meido-san deizu III",
+        "date_published": "2017-03-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days",
+        "title_en": "Frederica and Petra's Maid-san Days",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズ",
+        "title_romaji": "Furederika to Petora no, meido-san deizu",
+        "date_published": "2016-10-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Memory_Snow_Prequel__Liar_Days",
+        "title_en": "Memory Snow Prequel: Liar Days",
+        "title_jp": "Memory Snow 前日譚／Liar Days",
+        "title_romaji": "Memory Snow Zenjitsutan/Liar Days",
+        "date_published": "2018-09-14",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_4",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 4",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL4",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 4",
+        "date_published": "2017-12-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_and_Twisted_Love_Circumstances_ZERO",
+        "title_en": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances ZERO",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れのひねくれ恋事情ZERO",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no hinekure koi jijo zero",
+        "date_published": "2017-06-24",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Re_Starting_Life_in_an_Endless_Summer_from_Zero",
+        "title_en": "Re:Starting Life in an Endless Summer from Zero",
+        "title_jp": "『Ｒｅ：ゼロから始める常夏生活』",
+        "title_romaji": "Re:Zero Kara Hajimeru Tokonatsu Seikatsu",
+        "date_published": "2017-08-10",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__Earth_Dragon_Capital_Flanders",
+        "title_en": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "title_jp": "剣鬼恋譚――地竜の都、フランダース編",
+        "title_romaji": "Kenki Rentan Ji Tatsunomiyako, Furandāsu-hen",
+        "date_published": "2018-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party",
+        "title_en": "Witch's After Tea Party",
+        "title_jp": "魔女のアフターティーパーティー",
+        "title_romaji": "Majo no Afutātīpātī",
+        "date_published": "2017-12-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Emilia_Camp_s_Great_Evaluation_Meeting",
+        "title_en": "The Emilia Camp's Great Evaluation Meeting",
+        "title_jp": "エミリア陣営大反省会",
+        "title_romaji": "Emiria Jinei Dai Hanseikai",
+        "date_published": "2017-12-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Loving_World_Petra_Saw",
+        "title_en": "The Loving World Petra Saw",
+        "title_jp": "ペトラから見た恋心的世界",
+        "title_romaji": "Petora kara mita koigokoro-teki sekai",
+        "date_published": "2017-12-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "An_Ordinary_Day",
+        "title_en": "An Ordinary Day",
+        "title_jp": "なんてことのない一日",
+        "title_romaji": "Nante koto no nai tsuitachi",
+        "date_published": "2021-12-24",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Re_Zero_EX__I_Can_Hear_the_Festival_Music",
+        "title_en": "Re:Zero EX, I Can Hear the Festival Music",
+        "title_jp": "リゼロEX ～祭囃子が聞こえる～",
+        "title_romaji": "Re:Zero EX ~Matsuri Bayashi ga Kikoeru~",
+        "date_published": "2017-09-10",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party___Witches__Evaluation_Meeting",
+        "title_en": "Witch's After Tea Party / Witches' Evaluation Meeting",
+        "title_jp": "魔女のアフターティーパーティー／魔女たちの反省会",
+        "title_romaji": "Majo no Afutātīpātī/Majotachi no hanseikai",
+        "date_published": "2020-07-20",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Elior_Forest_Team__Waiting_for_the_Thaw",
+        "title_en": "Elior Forest Team, Waiting for the Thaw",
+        "title_jp": "エリオール大森林チーム、雪解けの季節を待って",
+        "title_romaji": "Erior dai shinrin chimu, yukidoke no kisetsu o matte",
+        "date_published": "2017-09-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_and_Twisted_Love_Circumstances",
+        "title_en": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れのひねくれ恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no hinekure koi jijo",
+        "date_published": "2017-03-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__The_Bride_s_Father",
+        "title_en": "Sword Demon Love Story: The Bride's Father",
+        "title_jp": "剣鬼恋譚――花嫁の父親編",
+        "title_romaji": "Kenki Rentan Hanayome no Chichioya",
+        "date_published": "2018-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_IV",
+        "title_en": "Frederica and Petra's Maid-san Days IV",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズIV",
+        "title_romaji": "Furederika to Petora no, meido-san deizu IV",
+        "date_published": "2017-06-24",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Complicated_Love_Circumstances_",
+        "title_en": "Garfiel & Ram's Very Complicated Love Circumstances ",
+        "title_jp": "ガーフィールとラムの、拗れ拗れの恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire no koi jijo",
+        "date_published": "2016-10-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_Love_Circumstances",
+        "title_en": "Garfiel & Ram's Very Very Complicated Love Circumstances",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れの恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no koi jijo",
+        "date_published": "2016-12-23",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Kremaldy_Forest_Team__Days_Forever_Lost",
+        "title_en": "Kremaldy Forest Team, Days Forever Lost",
+        "title_jp": "クレマルディの森チーム、二度とは帰らない日々",
+        "title_romaji": "Kuremarudi no mori chiimu, nidoto wa kaeranai hibi",
+        "date_published": "2017-09-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Demon_Love_Story__The_Other_Side_of_the_Honeymoon",
+        "title_en": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "title_jp": "剣鬼恋譚――新婚旅行の裏側編",
+        "title_romaji": "Kenki Rentan Shinkon Ryokō no Uragawa Hen",
+        "date_published": "2018-06-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "TA_1": {
+    "volume_number": 1,
+    "volume_title": "Re:Zero Tanpenshuu Volume 1",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Anastasia_s_Rising_in_Life_Memorial_Day",
+        "title_en": "Anastasia's Rising in Life Memorial Day",
+        "title_jp": "アナスタシア立身記念日",
+        "title_romaji": "Anasutashia risshin kinenbi",
+        "date_published": "2014-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Ferris__Sudden_Emergence",
+        "title_en": "Stories of the Great Crusch-sama Opening, Ferris' Sudden Emergence",
+        "title_jp": "クルシュ様偉人伝序幕、フェリス爆誕☆",
+        "title_romaji": "Kurushu-sama ijin-den jomaku, ferisu bakutan",
+        "date_published": "2014-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_2",
+        "title_en": "A Heroic Tale Starting from Zero Episode 2",
+        "title_jp": "ゼロから始まる英雄譚 第二話",
+        "title_romaji": "Zero kara Hajimaru Eiyūtan Dainiwa",
+        "date_published": "2014-05-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_3",
+        "title_en": "A Heroic Tale Starting from Zero Episode 3",
+        "title_jp": "ゼロから始まる英雄譚 第三話",
+        "title_romaji": "Zero kara Hajimaru Eiyūtan Daisanwa",
+        "date_published": "2014-06-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Head_Maid_s_Unrestful_Holiday",
+        "title_en": "The Head Maid's Unrestful Holiday",
+        "title_jp": "メイド長の心安まらない休日",
+        "title_romaji": "Meidochou no Kokoro Yasumaranai Kyuujitsu",
+        "date_published": "2014-08-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_1",
+        "title_en": "A Heroic Tale Starting from Zero Episode 1",
+        "title_jp": "ゼロから始まる英雄譚 第一話",
+        "title_romaji": "Zero kara Hajimaru Eiyūtan Daiichiwa",
+        "date_published": "2014-04-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Emilia_in_Wonderland",
+        "title_en": "Emilia in Wonderland",
+        "title_jp": "エミリア・イン・ワンダーランド",
+        "title_romaji": "Emiria・in・Wandārando",
+        "date_published": "2014-12-25",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Day_I_Gave_Up_on_Being_a_Following_Star",
+        "title_en": "The Day I Gave Up on Being a Following Star",
+        "title_jp": "後追い星をやめた日",
+        "title_romaji": "Atooi hoshi o yameta hi",
+        "date_published": "2014-12-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "TA_2": {
+    "volume_number": 2,
+    "volume_title": "Re:Zero Tanpenshuu Volume 2",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Emilia_and_Ram_s_Bumpy_Master-Servant_Relationship",
+        "title_en": "Emilia and Ram's Bumpy Master-Servant Relationship",
+        "title_jp": "エミリアとラムの主従凸凹",
+        "title_romaji": "Emiria to Ramu no shujū outotsu",
+        "date_published": "2016-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Beatrice_and_Rem_s_Cleaning_is_Tough",
+        "title_en": "Beatrice and Rem's Cleaning is Tough",
+        "title_jp": "ベアトリスとレムのお掃除は大変",
+        "title_romaji": "Beatorisu to Remu no osouji wa taihen",
+        "date_published": "2016-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "A_Love_Song_for_EMT",
+        "title_en": "A Love Song for EMT",
+        "title_jp": "EMTにラブソングを",
+        "title_romaji": "EMT ni Rabusongu wo",
+        "date_published": "2014-07-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Operation_Kokkuri",
+        "title_en": "Operation Kokkuri",
+        "title_jp": "オペレーション・KOKKURI",
+        "title_romaji": "Operēshon・KOKKURI",
+        "date_published": "2015-01-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Librarian_Beatrice_s_Reluctant_Promise",
+        "title_en": "Librarian Beatrice's Reluctant Promise",
+        "title_jp": "司書ベアトリスの不本意な約束",
+        "title_romaji": "Shisho Beatorisu no Fuhoni na Yakusoku",
+        "date_published": "2014-09-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Ram_is_Order",
+        "title_en": "Ram is Order",
+        "title_jp": "ラム・イズ・オーダー",
+        "title_romaji": "Ramu Izu Oodaa",
+        "date_published": "2014-10-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Some_Like_it_Cold",
+        "title_en": "Some Like it Cold",
+        "title_jp": "冷たいのがお好き",
+        "title_romaji": "Tsumetai no ga o suki",
+        "date_published": "2015-07-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Alcohol_Panic",
+        "title_en": "Alcohol Panic",
+        "title_jp": "アルコール・パニック",
+        "title_romaji": "Arukooru Panikku",
+        "date_published": "2014-11-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      }
+    ]
+  },
+  "TA_3": {
+    "volume_number": 3,
+    "volume_title": "Re:Zero Tanpenshuu Volume 3",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "The_Loving_World_Petra_Saw",
+        "title_en": "The Loving World Petra Saw",
+        "title_jp": "ペトラから見た恋心的世界",
+        "title_romaji": "Petora kara mita koigokoro-teki sekai",
+        "date_published": "2017-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Rem_s_Very_Ordinary_Happy_Day",
+        "title_en": "Rem's Very Ordinary Happy Day",
+        "title_jp": "レムの極々平凡で幸せな一日",
+        "title_romaji": "Remu no Gokugoku Heibon de Shiawase na Ichinichi",
+        "date_published": "2016-09-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Kararagi_Girl_Meets_Cats_Part_2",
+        "title_en": "Kararagi Girl Meets Cats Part 2",
+        "title_jp": "カララギガール・ミーツ・キャッツ 後編",
+        "title_romaji": "Kararagi Gāru Mītsu Kyattsu Kōhen",
+        "date_published": "2015-06-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sunlight_on_the_Water",
+        "title_en": "Sunlight on the Water",
+        "title_jp": "陽光、水面照らして――",
+        "title_romaji": "Youkou, Suimen Terashite",
+        "date_published": "2016-03-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_World_Petra_Saw",
+        "title_en": "The World Petra Saw",
+        "title_jp": "――ペトラの見た世界",
+        "title_romaji": "Petora no Mita Sekai",
+        "date_published": "2016-11-26",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "Kararagi_Girl_Meets_Cats_Part_1",
+        "title_en": "Kararagi Girl Meets Cats Part 1",
+        "title_jp": "カララギガール・ミーツ・キャッツ 前編",
+        "title_romaji": "Kararagi Gāru Mītsu Kyattsu Zenpen",
+        "date_published": "2015-05-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "My_Fair_Bad_Lady",
+        "title_en": "My Fair Bad Lady",
+        "title_jp": "マイ・フェア・バッドレディ",
+        "title_romaji": "Mai Fea Baddoreddi",
+        "date_published": "2014-12-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      }
+    ]
+  },
+  "TA_4": {
+    "volume_number": 4,
+    "volume_title": "Re:Zero Tanpenshuu Volume 4",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "A_Foolish_Teatime_in_April",
+        "title_en": "A Foolish Teatime in April",
+        "title_jp": "エイプリルでフールなティータイム",
+        "title_romaji": "Eipuriru de Fūruna Tītaimu",
+        "date_published": "2019-03-27",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_s_Royal_Selection_Life_from_Zero",
+        "title_en": "Felt-chan's Royal Selection Life from Zero",
+        "title_jp": "フェルトちゃん、ゼロから始める王選生活",
+        "title_romaji": "Feruto-chan, zero kara hajimeru ō-sen seikatsu",
+        "date_published": "2015-04-27",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Otto_s_Peddling_Record_of_Joy_and_Sorrow",
+        "title_en": "Otto's Peddling Record of Joy and Sorrow",
+        "title_jp": "オットーの、悲喜こもごも行商録",
+        "title_romaji": "Ottō no, hikikomogomo gyōshō-roku",
+        "date_published": "2017-06-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Life_from_Zero__The_Golden_Lion_and_the_Sword_Saint_Part_2",
+        "title_en": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 2",
+        "title_jp": "ゼロから始める王選生活 金獅子と剣聖《後編》",
+        "title_romaji": "Zero kara hajimeru ō-sen seikatsu Kinshishi to Kensei Kōhen",
+        "date_published": "2017-05-27",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Pride_and_Prejudice_and_Zombies_Part_1",
+        "title_en": "Pride and Prejudice and Zombies Part 1",
+        "title_jp": "高慢と偏屈とゾンビ（前編）",
+        "title_romaji": "Kouman to Henkutsu to Zonbi Zenpen",
+        "date_published": "2018-12-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Royal_Selection_Life_from_Zero__The_Golden_Lion_and_the_Sword_Saint_Part_1",
+        "title_en": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 1",
+        "title_jp": "ゼロから始める王選生活 金獅子と剣聖《前編》",
+        "title_romaji": "Zero kara hajimeru ō-sen seikatsu Kinshishi to Kensei Zenpen",
+        "date_published": "2017-04-27",
+        "arc_number": 3,
+        "arc_title": "Return to the Royal Capital"
+      },
+      {
+        "slug": "Pride_and_Prejudice_and_Zombies_Part_2",
+        "title_en": "Pride and Prejudice and Zombies Part 2",
+        "title_jp": "高慢と偏屈とゾンビ（後編）",
+        "title_romaji": "Kouman to Henkutsu to Zonbi Kōhen",
+        "date_published": "2019-01-26",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_5": {
+    "volume_number": 5,
+    "volume_title": "Re:Zero Tanpenshuu Volume 5",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Kararagi_Girl___Cat_s_Eye_Part_1",
+        "title_en": "Kararagi Girl & Cat's Eye Part 1",
+        "title_jp": "カララギガール&キャッツアイ（前編）",
+        "title_romaji": "Kararagi Gāru & Kyattsuai Zenpen",
+        "date_published": "2019-05-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_2",
+        "title_en": "The Three Idiots Set Out! Earth Spider Episode Part 2",
+        "title_jp": "三馬鹿が行く！土蜘蛛編（中編）",
+        "title_romaji": "Sanbaka ga shuyaku! Tsuchigumo Hen Chūhen",
+        "date_published": "2018-05-26",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__The_Successor_of_Blue_Part_1",
+        "title_en": "Royal Selection Prequel: The Successor of Blue Part 1",
+        "title_jp": "王選前日譚『青の継承者』《前編》",
+        "title_romaji": "Ousen Zenjitsutan Ao no Keishousha Zenpen",
+        "date_published": "2016-06-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_3",
+        "title_en": "The Three Idiots Set Out! Earth Spider Episode Part 3",
+        "title_jp": "三馬鹿が行く！土蜘蛛編（後編）",
+        "title_romaji": "Sanbaka ga shuyaku! Tsuchigumo Hen Kōhen",
+        "date_published": "2018-06-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_1",
+        "title_en": "The Three Idiots Set Out! Earth Spider Episode Part 1",
+        "title_jp": "三馬鹿が行く！土蜘蛛編（前編）",
+        "title_romaji": "Sanbaka ga shuyaku! Tsuchigumo Hen Zenpen",
+        "date_published": "2018-04-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Kararagi_Girl___Cat_s_Eye_Part_2",
+        "title_en": "Kararagi Girl & Cat's Eye Part 2",
+        "title_jp": "カララギガール&キャッツアイ（後編）",
+        "title_romaji": "Kararagi Gāru & Kyattsuai Kōhen",
+        "date_published": "2019-06-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Royal_Selection_Prequel__The_Successor_of_Blue_Part_2",
+        "title_en": "Royal Selection Prequel: The Successor of Blue Part 2",
+        "title_jp": "王選前日譚『青の継承者』《後編》",
+        "title_romaji": "Ousen Zenjitsutan Ao no Keishousha Kōhen",
+        "date_published": "2016-07-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      }
+    ]
+  },
+  "TA_6": {
+    "volume_number": 6,
+    "volume_title": "Re:Zero Tanpenshuu Volume 6",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Witch_s_After_Tea_Party___Witches__Evaluation_Meeting",
+        "title_en": "Witch's After Tea Party / Witches' Evaluation Meeting",
+        "title_jp": "魔女のアフターティーパーティー／魔女たちの反省会",
+        "title_romaji": "Majo no Afutātīpātī/Majotachi no hanseikai",
+        "date_published": "2020-07-20",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_3",
+        "title_en": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 3",
+        "title_jp": "三馬鹿が行く！呪われた女神像編（後編）",
+        "title_romaji": "Sanbaka ga shuyaku! Norowareta joshinzō-hen Kōhen",
+        "date_published": "2019-04-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party___Requirements_to_be_a_Witch",
+        "title_en": "Witch's After Tea Party / Requirements to be a Witch",
+        "title_jp": "魔女のアフターティーパーティー／魔女の条件",
+        "title_romaji": "Majo no Afutātīpātī / Majo no Jouken",
+        "date_published": "2020-01-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_2",
+        "title_en": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 2",
+        "title_jp": "三馬鹿が行く！呪われた女神像編（中編）",
+        "title_romaji": "Sanbaka ga shuyaku! Norowareta joshinzō-hen Chūhen",
+        "date_published": "2019-03-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Oni_Sisters_of_the_Hidden_Village_Ex__Blessing_Day_Part_1",
+        "title_en": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 1",
+        "title_jp": "――隠れ里の鬼姉妹Ex 祝福の日《前編》",
+        "title_romaji": "Kakurezato no oni shimai Ex shukufuku no hi Zenpen",
+        "date_published": "2016-12-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Oni_Sisters_of_the_Hidden_Village_Ex__Blessing_Day_Part_2",
+        "title_en": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 2",
+        "title_jp": "――隠れ里の鬼姉妹Ex 祝福の日《後編》",
+        "title_romaji": "Kakurezato no oni shimai Ex shukufuku no hi Kōhen",
+        "date_published": "2017-01-27",
+        "arc_number": 2,
+        "arc_title": "The Chaotic Week"
+      },
+      {
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_1",
+        "title_en": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 1",
+        "title_jp": "三馬鹿が行く！呪われた女神像編（前編）",
+        "title_romaji": "Sanbaka ga shuyaku! Norowareta joshinzō-hen Zenpen",
+        "date_published": "2019-02-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_7": {
+    "volume_number": 7,
+    "volume_title": "Re:Zero Tanpenshuu Volume 7",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Lugunican_Papers_Part_1",
+        "title_en": "Lugunican Papers Part 1",
+        "title_jp": "Lugunican Papers（前編）",
+        "title_romaji": "Lugunican Papers Zenpen",
+        "date_published": "2021-05-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Lugunican_Papers_Extra",
+        "title_en": "Lugunican Papers Extra",
+        "title_jp": "Lugunican Papers Extra",
+        "title_romaji": "Lugunican Papers Extra",
+        "date_published": "2022-06-24",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Lugunican_Papers_Part_3",
+        "title_en": "Lugunican Papers Part 3",
+        "title_jp": "Lugunican Papers（後編）",
+        "title_romaji": "Lugunican Papers Kōhen",
+        "date_published": "2021-07-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Sword_Identity_Part_3",
+        "title_en": "Sword Identity Part 3",
+        "title_jp": "Sword Identity（後編）",
+        "title_romaji": "Sword Identity Kōhen",
+        "date_published": "2022-02-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Identity_Part_1",
+        "title_en": "Sword Identity Part 1",
+        "title_jp": "Sword Identity（前編）",
+        "title_romaji": "Sword Identity Zenpen",
+        "date_published": "2021-10-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Identity_Part_2",
+        "title_en": "Sword Identity Part 2",
+        "title_jp": "Sword Identity（中編）",
+        "title_romaji": "Sword Identity Chūhen",
+        "date_published": "2021-11-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Sword_Identity_Part_2_5",
+        "title_en": "Sword Identity Part 2.5",
+        "title_jp": "Sword Identity（中編2）",
+        "title_romaji": "Sword Identity Chūhen 2",
+        "date_published": "2021-12-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "The_Scarlet_League",
+        "title_en": "The Scarlet League",
+        "title_jp": "緋色連盟",
+        "title_romaji": "Hīro Renmei",
+        "date_published": "2022-03-26",
+        "arc_number": 6,
+        "arc_title": "Hall of Memories"
+      },
+      {
+        "slug": "Lugunican_Papers_Part_2",
+        "title_en": "Lugunican Papers Part 2",
+        "title_jp": "Lugunican Papers（中編）",
+        "title_romaji": "Lugunican Papers Chūhen",
+        "date_published": "2021-06-28",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_8": {
+    "volume_number": 8,
+    "volume_title": "Re:Zero Tanpenshuu Volume 8",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Poltergeist_Story_Extra",
+        "title_en": "Poltergeist Story Extra",
+        "title_jp": "Poltergeist Story Extra",
+        "title_romaji": "Poltergeist Story Extra",
+        "date_published": "2022-12-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_2",
+        "title_en": "Stand by me Pleiades Part 2",
+        "title_jp": "Stand by me Pleiades 2話",
+        "title_romaji": "Stand by me Pleiades 2 Wa",
+        "date_published": "2022-07-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Poltergeist_Story",
+        "title_en": "Poltergeist Story",
+        "title_jp": "Poltergeist Story",
+        "title_romaji": "Poltergeist Story",
+        "date_published": "2020-02-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_1",
+        "title_en": "Stand by me Pleiades Part 1",
+        "title_jp": "Stand by me Pleiades 1話",
+        "title_romaji": "Stand by me Pleiades 1 Wa",
+        "date_published": "2022-06-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Very_Very_Rough_Justice",
+        "title_en": "Very Very Rough Justice",
+        "title_jp": "Very Very Rough Justice",
+        "title_romaji": "Very Very Rough Justice",
+        "date_published": "2020-03-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_6",
+        "title_en": "Stand by me Pleiades Part 6",
+        "title_jp": "Stand by me Pleiades 6話",
+        "title_romaji": "Stand by me Pleiades 6 Wa",
+        "date_published": "2022-11-26",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_4",
+        "title_en": "Stand by me Pleiades Part 4",
+        "title_jp": "Stand by me Pleiades 4話",
+        "title_romaji": "Stand by me Pleiades 4 Wa",
+        "date_published": "2022-09-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_3",
+        "title_en": "Stand by me Pleiades Part 3",
+        "title_jp": "Stand by me Pleiades 3話",
+        "title_romaji": "Stand by me Pleiades 3 Wa",
+        "date_published": "2022-08-26",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Stand_by_me_Pleiades_Part_5",
+        "title_en": "Stand by me Pleiades Part 5",
+        "title_jp": "Stand by me Pleiades 5話",
+        "title_romaji": "Stand by me Pleiades 5 Wa",
+        "date_published": "2022-10-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      }
+    ]
+  },
+  "TA_9": {
+    "volume_number": 9,
+    "volume_title": "Re:Zero Tanpenshuu Volume 9",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Golden_Siblings_Extra",
+        "title_en": "Golden Siblings Extra",
+        "title_jp": "Golden Siblings Extra",
+        "title_romaji": "Golden Siblings Extra",
+        "date_published": "2023-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Lugunican_Hustle_Extra",
+        "title_en": "Lugunican Hustle Extra",
+        "title_jp": "Lugunican Hustle Extra",
+        "title_romaji": "Lugunican Hustle Extra",
+        "date_published": "2023-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Golden_Siblings_Part_2",
+        "title_en": "Golden Siblings Part 2",
+        "title_jp": "Golden Siblings（後編）",
+        "title_romaji": "Golden Siblings Kōhen",
+        "date_published": "2019-08-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Lugunican_Hustle_Part_1",
+        "title_en": "Lugunican Hustle Part 1",
+        "title_jp": "Lugunican Hustle（前編）",
+        "title_romaji": "Lugunican Hustle Zenpen",
+        "date_published": "2020-06-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Lugunican_Hustle_Part_2",
+        "title_en": "Lugunican Hustle Part 2",
+        "title_jp": "Lugunican Hustle（後編）",
+        "title_romaji": "Lugunican Hustle Kōhen",
+        "date_published": "2020-07-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Brotherhood_of_Pleiades_Part_2",
+        "title_en": "Brotherhood of Pleiades Part 2",
+        "title_jp": "Brotherhood of Pleiades 2話",
+        "title_romaji": "Brotherhood of Pleiades 2 Wa",
+        "date_published": "2023-06-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Brotherhood_of_Pleiades_Part_3",
+        "title_en": "Brotherhood of Pleiades Part 3",
+        "title_jp": "Brotherhood of Pleiades 3話",
+        "title_romaji": "Brotherhood of Pleiades 3 Wa",
+        "date_published": "2023-07-27",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Brotherhood_of_Pleiades_Part_4",
+        "title_en": "Brotherhood of Pleiades Part 4",
+        "title_jp": "Brotherhood of Pleiades 4話",
+        "title_romaji": "Brotherhood of Pleiades 4 Wa",
+        "date_published": "2023-08-25",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Brotherhood_of_Pleiades_Part_1",
+        "title_en": "Brotherhood of Pleiades Part 1",
+        "title_jp": "Brotherhood of Pleiades 1話",
+        "title_romaji": "Brotherhood of Pleiades 1 Wa",
+        "date_published": "2023-05-26",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Golden_Siblings_Part_1",
+        "title_en": "Golden Siblings Part 1",
+        "title_jp": "Golden Siblings（前編）",
+        "title_romaji": "Golden Siblings Zenpen",
+        "date_published": "2019-07-26",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_10": {
+    "volume_number": 10,
+    "volume_title": "Re:Zero Tanpenshuu Volume 10",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Extra",
+        "title_en": "Witch's After Tea Party / One Wild Night Extra",
+        "title_jp": "魔女のアフターティーパーティー／One Wild Night Extra",
+        "title_romaji": "Majo no Afutātīpātī/One Wild Night Extra",
+        "date_published": "2024-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint___Riot_in_Flanders__Sequel_",
+        "title_en": "The Golden Lion and the Sword Saint / Riot in Flanders (Sequel)",
+        "title_jp": "金獅子と剣聖／フランダース騒乱（後日談）",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran (Gojitsu-dan)",
+        "date_published": "2024-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_4",
+        "title_en": "The Golden Lion and the Sword Saint, Riot in Flanders 4",
+        "title_jp": "金獅子と剣聖、フランダース騒乱4",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran 4",
+        "date_published": "2018-10-26",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_5",
+        "title_en": "The Golden Lion and the Sword Saint, Riot in Flanders 5",
+        "title_jp": "金獅子と剣聖、フランダース騒乱5",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran 5",
+        "date_published": "2018-11-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_1",
+        "title_en": "The Golden Lion and the Sword Saint, Riot in Flanders 1",
+        "title_jp": "金獅子と剣聖、フランダース騒乱1",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran 1",
+        "date_published": "2018-07-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_2",
+        "title_en": "The Golden Lion and the Sword Saint, Riot in Flanders 2",
+        "title_jp": "金獅子と剣聖、フランダース騒乱2",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran 2",
+        "date_published": "2018-08-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_3",
+        "title_en": "The Golden Lion and the Sword Saint, Riot in Flanders 3",
+        "title_jp": "金獅子と剣聖、フランダース騒乱3",
+        "title_romaji": "Kinshishi to Kensei, Furandāsu Sōran 3",
+        "date_published": "2018-09-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Part_2",
+        "title_en": "Witch's After Tea Party / One Wild Night Part 2",
+        "title_jp": "魔女のアフターティーパーティー／One Wild Night（後編）",
+        "title_romaji": "Majo no Afutātīpātī / One Wild Night Kōhen",
+        "date_published": "2020-09-26",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Part_1",
+        "title_en": "Witch's After Tea Party / One Wild Night Part 1",
+        "title_jp": "魔女のアフターティーパーティー／One Wild Night（前編）",
+        "title_romaji": "Majo no Afutātīpātī / One Wild Night Zenpen",
+        "date_published": "2020-08-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_11": {
+    "volume_number": 11,
+    "volume_title": "Re:Zero Tanpenshuu Volume 11",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Elegant_Lesson_After",
+        "title_en": "Elegant Lesson After",
+        "title_jp": "Elegant Lesson あふたー",
+        "title_romaji": "Elegant Lesson Afutā",
+        "date_published": "2024-10-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Encylcopedia_Ex",
+        "title_en": "Joshua Juukulius's Careful Encylcopedia Ex",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重百科E",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō hyakka E",
+        "date_published": "2024-10-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Elegant_Lesson",
+        "title_en": "Elegant Lesson",
+        "title_jp": "Elegant Lesson",
+        "title_romaji": "Elegant Lesson",
+        "date_published": "2021-08-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō hyakka",
+        "date_published": "2018-09-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Fourth_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重四百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō yon hyakka",
+        "date_published": "2019-06-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_2",
+        "title_en": "Once Upon a Time in Lugunica Part 2",
+        "title_jp": "Once Upon a Time in Lugunica（後編）",
+        "title_romaji": "Once upon a time in Lugunica Kōhen",
+        "date_published": "2020-05-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_5",
+        "title_en": "Petra's Emilia Camp Struggle Page 5",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page5",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page 5",
+        "date_published": "2019-06-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_2",
+        "title_en": "Petra's Emilia Camp Struggle Page 2",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page2",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page2",
+        "date_published": "2018-09-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_1",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "title_jp": "オットー・スーウェンの内政奮闘記",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki",
+        "date_published": "2018-09-25",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_3",
+        "title_en": "Petra's Emilia Camp Struggle Page 3",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page3",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page3",
+        "date_published": "2018-12-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Second_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Second Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重二百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō ni hyakka",
+        "date_published": "2018-12-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_4",
+        "title_en": "Petra's Emilia Camp Struggle Page 4",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page4",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page4",
+        "date_published": "2019-03-27",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_2",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "title_jp": "オットー・スーウェンの内政奮闘記2行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 2 Gyo Me",
+        "date_published": "2018-12-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Mimi_Pearlbaton_s_Chomp_of_Love_and_Passion",
+        "title_en": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "title_jp": "ミミ・パールバトンのアイとジョーネツのガブリ",
+        "title_romaji": "Mimi pārubaton no ai to jōnetsu no aji",
+        "date_published": "2018-03-24",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_4",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "title_jp": "オットー・スーウェンの内政奮闘記4行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 4 Gyo Me",
+        "date_published": "2019-06-25",
+        "arc_number": 6,
+        "arc_title": "Hall of Memories"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_1",
+        "title_en": "Once Upon a Time in Lugunica Part 1",
+        "title_jp": "Once upon a time in Lugunica（前編）",
+        "title_romaji": "Once Upon a Time in Lugunica Zenpen",
+        "date_published": "2020-04-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_3",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "title_jp": "オットー・スーウェンの内政奮闘記3行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 3 Gyo Me",
+        "date_published": "2019-03-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Third_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Third Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重三百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō san hyakka",
+        "date_published": "2019-03-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Priscilla_s_Cheers_for_Me__Drunk_Father_Part",
+        "title_en": "Priscilla's Cheers for Me, Drunk Father Part",
+        "title_jp": "プリシラの妾万歳、酒浸り親父編",
+        "title_romaji": "Purishira no Warawa Banzai, Sakebitari Oyaji-hen",
+        "date_published": "2018-03-24",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_1",
+        "title_en": "Petra's Emilia Camp Struggle Page 1",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page1",
+        "title_romaji": "Petora no Emiria jin'ei funtō-ki/Page1",
+        "date_published": "2018-03-24",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      }
+    ]
+  },
+  "TA_12": {
+    "volume_number": 12,
+    "volume_title": "Re:Zero Tanpenshuu Volume 12",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_After",
+        "title_en": "Once Upon a Time in Lugunica II After",
+        "title_jp": "Once Upon a Time in LUGUNICA Ⅱ After",
+        "title_romaji": "Once Upon a Time in Lugunica II After",
+        "date_published": "2025-04-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "First_Mission_After",
+        "title_en": "First Mission After",
+        "title_jp": "First Mission After",
+        "title_romaji": "First Mission After",
+        "date_published": "2025-04-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "First_Mission_Part_1",
+        "title_en": "First Mission Part 1",
+        "title_jp": "First Mission（後編）",
+        "title_romaji": "First Mission Zenpen",
+        "date_published": "2024-11-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_3",
+        "title_en": "Once Upon a Time in Lugunica II Part 3",
+        "title_jp": "Once upon a time in Lugunica Ⅱ（後編）",
+        "title_romaji": "Once upon a time in Lugunica II Kōhen",
+        "date_published": "2024-09-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_1",
+        "title_en": "Once Upon a Time in Lugunica II Part 1",
+        "title_jp": "Once Upon a Time in Lugunica Ⅱ（後編）",
+        "title_romaji": "Once upon a time in Lugunica II Zenpen",
+        "date_published": "2024-07-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_2",
+        "title_en": "Once Upon a Time in Lugunica II Part 2",
+        "title_jp": "Once Upon a Time in Lugunica Ⅱ（中編）",
+        "title_romaji": "Once upon a time in Lugunica II Chūhen",
+        "date_published": "2024-08-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "First_Mission_Part_2",
+        "title_en": "First Mission Part 2",
+        "title_jp": "First Mission（中編）",
+        "title_romaji": "First Mission Chūhen",
+        "date_published": "2024-12-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "First_Mission_Part_3",
+        "title_en": "First Mission Part 3",
+        "title_jp": "First Mission（後編）",
+        "title_romaji": "First Mission Kōhen",
+        "date_published": "2025-01-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Guardians_of_the_Crimson_Flame",
+        "title_en": "Guardians of the Crimson Flame",
+        "title_jp": "紅炎の守護者",
+        "title_romaji": "Kōen no Shugosha",
+        "date_published": "2025-03-27",
+        "arc_number": 4,
+        "arc_title": "Everlasting Contract"
+      }
+    ]
+  },
+  "TA_13": {
+    "volume_number": 13,
+    "volume_title": "Re:Zero Tanpenshuu Volume 13",
+    "volume_type": "Tanpenshuu",
+    "stories": [
+      {
+        "slug": "king-selection-first-contact-after",
+        "title_en": "KING SELECTION: First Contact After",
+        "title_jp": "KING SELECTION First Contact After",
+        "title_romaji": "KING SELECTION First Contact After",
+        "date_published": "2025-10-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "once-upon-a-time-in-astrea-after",
+        "title_en": "Once Upon a Time in Astrea After",
+        "title_jp": "Once Upon a Time in Astrea After",
+        "title_romaji": "Once Upon a Time in Astrea After",
+        "date_published": "2025-10-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "king-selection-first-contact-part-2",
+        "title_en": "KING SELECTION: First Contact Part 2",
+        "title_jp": "KING SELECTION First Contact（後編）",
+        "title_romaji": "KING SELECTION First Contact Kōhen",
+        "date_published": "2025-07-26",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "king-selection-first-contact-part-1",
+        "title_en": "KING SELECTION: First Contact Part 1",
+        "title_jp": "KING SELECTION First Contact（前編）",
+        "title_romaji": "KING SELECTION First Contact Zenpen",
+        "date_published": "2025-06-27",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Once_Upon_a_Time_in_Astrea",
+        "title_en": "Once Upon a Time in Astrea",
+        "title_jp": "Once Upon a Time in ASTREA",
+        "title_romaji": "Once Upon a Time in Astrea",
+        "date_published": "2025-04-25",
+        "arc_number": 0,
+        "arc_title": "Prequels"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Ailment",
+        "title_en": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の霍乱編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no kakuran hen",
+        "date_published": "2021-06-25",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Whether_Oni_or_Snakes_Live_There",
+        "title_en": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "title_jp": "暫定レムの疑心暗鬼／鬼が住むか蛇が住むか編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni ga sumu ka hebi ga sumu kahen",
+        "date_published": "2022-09-22",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___There_Are_No_Oni_Around_the_World",
+        "title_en": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "title_jp": "暫定レムの疑心暗鬼／渡る世間に鬼はなし編",
+        "title_romaji": "Zantei Remu no gishin'anki / wataru seken ni oni hanashihen",
+        "date_published": "2022-03-25",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___A_Metal_Bat_for_an_Oni",
+        "title_en": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "title_jp": "暫定レムの疑心暗鬼／鬼に金棒編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni ni kanabouhen",
+        "date_published": "2021-12-24",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Third_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記3",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki 3",
+        "date_published": "2020-12-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Like_Holding_the_Oni_by_the_Neck",
+        "title_en": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の首を取ったよう編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no kubi o totta yōhen",
+        "date_published": "2022-12-23",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Laundry__While_the_Oni_Are_Away",
+        "title_en": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の居ぬ間に洗濯編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no inu ma ni sentakuhen",
+        "date_published": "2022-06-24",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Empty_Words",
+        "title_en": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の空念仏編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no soranenbutsu hen",
+        "date_published": "2021-03-25",
+        "arc_number": 7,
+        "arc_title": "The Land of Wolves"
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Even_Oni_Shed_Tears",
+        "title_en": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の目にも涙編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no me ni mo namidahen",
+        "date_published": "2023-06-23",
+        "arc_number": 8,
+        "arc_title": "Vincent Vollachia"
+      },
+      {
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Shadows_of_Conspiracy_Part",
+        "title_en": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "title_jp": "プリシラ様の妾万歳！陰謀の影編",
+        "title_romaji": "Purishira-sama no Warawa Banzai! Inbou no Kage-hen",
+        "date_published": "2020-06-25",
+        "arc_number": 6,
+        "arc_title": "Hall of Memories"
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Second_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記2",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki 2",
+        "date_published": "2020-09-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_First_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記①",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki ①",
+        "date_published": "2020-06-25",
+        "arc_number": 5,
+        "arc_title": "Stars What Make History"
+      }
+    ]
+  },
+  "SS_1": {
+    "volume_number": 1,
+    "volume_title": "Re:Zero Light Novel Volume 1",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Emilia_s_Capital_Touring_Chronicle",
+        "title_en": "Emilia's Capital Touring Chronicle",
+        "title_jp": "エミリアの王都観光記",
+        "title_romaji": "Emiria no Outo Kankōki",
+        "date_published": "2014-01-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Ram_s_Flirting_Refusal",
+        "title_en": "Ram's Flirting Refusal",
+        "title_jp": "ラムのナンパお断り",
+        "title_romaji": "Ramu no Nanpa Okotowari",
+        "date_published": "2014-01-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Rem_and_Subaru_Meet",
+        "title_en": "Rem and Subaru Meet",
+        "title_jp": "レム、スバルと出会う",
+        "title_romaji": "Remu, Subaru to Deau",
+        "date_published": "2014-01-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_s_Job",
+        "title_en": "Felt-chan's Job",
+        "title_jp": "フェルトちゃんのお仕事",
+        "title_romaji": "Feruto-chan no oshigoto",
+        "date_published": "2014-01-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_2": {
+    "volume_number": 2,
+    "volume_title": "Re:Zero Light Novel Volume 2",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Emilia_s_Starry_Sky_Classroom",
+        "title_en": "Emilia's Starry Sky Classroom",
+        "title_jp": "エミリアの星空教室",
+        "title_romaji": "Emiria no Hoshizora Kyōshitsu",
+        "date_published": "2014-02-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Ram_and_the_Night_Study_Group",
+        "title_en": "Ram and the Night Study Group",
+        "title_jp": "ラムと夜の勉強会",
+        "title_romaji": "Ramu to Yorunobenkyōkai",
+        "date_published": "2014-02-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Rem_s_Latte_Art",
+        "title_en": "Rem's Latte Art",
+        "title_jp": "レムのラテアート",
+        "title_romaji": "Remu no Rateāto",
+        "date_published": "2014-02-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_s_Imprisonment_Life",
+        "title_en": "Felt-chan's Imprisonment Life",
+        "title_jp": "フェルトちゃんの監禁生活",
+        "title_romaji": "Feruto-chan no kankin seikatsu",
+        "date_published": "2014-02-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_3": {
+    "volume_number": 3,
+    "volume_title": "Re:Zero Light Novel Volume 3",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Emilia_s_First_Date",
+        "title_en": "Emilia's First Date",
+        "title_jp": "エミリアの初デート",
+        "title_romaji": "Emiria no Hatsu Dēto",
+        "date_published": "2014-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Ram_s_Older_Sister_Heart_is_Complicated",
+        "title_en": "Ram's Older Sister Heart is Complicated",
+        "title_jp": "ラムの姉心は複雑",
+        "title_romaji": "Ramu no Ane Kokoro Wa Fukuzatsu",
+        "date_published": "2014-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Best_Day_of_Rem_s_Life",
+        "title_en": "The Best Day of Rem's Life",
+        "title_jp": "レムの人生最良の日",
+        "title_romaji": "Remu no Jinsei Sairyō no hi",
+        "date_published": "2014-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_Saw",
+        "title_en": "Felt-chan Saw",
+        "title_jp": "フェルトちゃんは見た！",
+        "title_romaji": "Feruto-chan wa mita!",
+        "date_published": "2014-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_Rises_to_the_Center_Stage",
+        "title_en": "Felt-chan Rises to the Center Stage",
+        "title_jp": "フェルトちゃん表舞台へ上がる",
+        "title_romaji": "Feruto-chan-hyō butai e agaru",
+        "date_published": "2014-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_4": {
+    "volume_number": 4,
+    "volume_title": "Re:Zero Light Novel Volume 4",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Priscilla_s_Cheers_for_Me__Entertainment_Part",
+        "title_en": "Priscilla's Cheers for Me, Entertainment Part",
+        "title_jp": "プリシラの妾万歳、余興編",
+        "title_romaji": "Purishira no warawa banzai, yokyō-hen",
+        "date_published": "2014-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Prosperity_Record",
+        "title_en": "Anastasia's Prosperity Record",
+        "title_jp": "アナスタシアの細腕繁盛記",
+        "title_romaji": "Anasutashia no hosoude hanjō-ki",
+        "date_published": "2014-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening",
+        "title_en": "Stories of the Great Crusch-sama Opening",
+        "title_jp": "クルシュ様偉人伝開幕☆",
+        "title_romaji": "Kurushu-sama ijin-den kaimaku",
+        "date_published": "2014-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Felt-chan_Gathers_Thugs",
+        "title_en": "Felt-chan Gathers Thugs",
+        "title_jp": "フェルトちゃん、チンピラを拾う",
+        "title_romaji": "Feruto-chan, chinpira o hirou",
+        "date_published": "2014-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_5": {
+    "volume_number": 5,
+    "volume_title": "Re:Zero Light Novel Volume 5",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Oath_Chapter",
+        "title_en": "Stories of the Great Crusch-sama Opening, Oath Chapter",
+        "title_jp": "クルシュ様偉人伝序幕、誓いの章☆",
+        "title_romaji": "Kurushu-sama ijin-den jomaku, chikai no shō",
+        "date_published": "2014-10-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Moving_Picture_Scroll",
+        "title_en": "Anastasia's Moving Picture Scroll",
+        "title_jp": "アナスタシアの引っ越し絵巻",
+        "title_romaji": "Anasutashia no hikkoshi emaki",
+        "date_published": "2014-10-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Rem_s_Maiden_Heart_is_Super_Complex",
+        "title_en": "Rem's Maiden Heart is Super Complex",
+        "title_jp": "レムの乙女心は超複雑",
+        "title_romaji": "Remu no Otomegokoro ha Chō Fukuzatsu",
+        "date_published": "2014-10-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Lone_Wolf_of_the_Slums_Felt-chan_s_Noisy_Days",
+        "title_en": "Lone Wolf of the Slums Felt-chan's Noisy Days",
+        "title_jp": "スラムの一匹狼、フェルトちゃんの騒々しい日常",
+        "title_romaji": "Suramu no ippikiōkami, Feruto-chan no sōzōshī nichijō",
+        "date_published": "2014-10-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_6": {
+    "volume_number": 6,
+    "volume_title": "Re:Zero Light Novel Volume 6",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Anastasia_s_Kararagi_Merchant_Path",
+        "title_en": "Anastasia's Kararagi Merchant Path",
+        "title_jp": "アナスタシアのカララギ商人道",
+        "title_romaji": "Anasutashia no kararagi-shō jindō",
+        "date_published": "2015-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Blue_s_Studies",
+        "title_en": "Stories of the Great Crusch-sama Opening, Blue's Studies",
+        "title_jp": "クルシュ様偉人伝序幕、《青》のお勉強",
+        "title_romaji": "Kurushu-sama ijin-den jomaku,“ao” no o benkyō",
+        "date_published": "2015-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Re_Zero_Visual_Complete_Vol_1_Emilia",
+        "title_en": "Re:Zero Visual Complete Vol.1 Emilia",
+        "title_jp": "リゼロビジュアルコンプリート Vol.1 Emilia",
+        "title_romaji": "Re:Zero Bijuaru Konpurīto Vol.1 Emilia",
+        "date_published": "2014-01-27",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Re_Zero_Visual_Complete_Vol_2_Ram",
+        "title_en": "Re:Zero Visual Complete Vol.2 Ram",
+        "title_jp": "リゼロビジュアルコンプリート Vol.2 Ram",
+        "title_romaji": "Re:Zero Bijuaru Konpurīto Vol.2 Ram",
+        "date_published": "2014-02-27",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Re_Zero_Visual_Complete_Vol_3_Rem",
+        "title_en": "Re:Zero Visual Complete Vol.3 Rem",
+        "title_jp": "リゼロビジュアルコンプリート Vol.3 Rem",
+        "title_romaji": "Re:Zero Bijuaru Konpurīto Vol.3 Rem",
+        "date_published": "2014-03-27",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_7": {
+    "volume_number": 7,
+    "volume_title": "Re:Zero Light Novel Volume 7",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Librarian_Beatrice_s_Log_Restart",
+        "title_en": "Librarian Beatrice's Log Restart",
+        "title_jp": "司書ベアトリスの業務日誌・再開",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・saikai",
+        "date_published": "2015-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Sunny_Day",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Sunny Day",
+        "title_jp": "大精霊パックのにゃんにゃん日和",
+        "title_romaji": "Dai seirei Pakku no nyan nyan hiyori",
+        "date_published": "2015-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_8": {
+    "volume_number": 8,
+    "volume_title": "Re:Zero Light Novel Volume 8",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Tricks",
+        "title_en": "The Great Spirit Puck's Nyan Nyan Tricks",
+        "title_jp": "大精霊パックのにゃんにゃん悪巧み",
+        "title_romaji": "Dai seirei Pakku no nyan nyan warudakumi",
+        "date_published": "2016-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Librarian_Beatrice_s_Log_Page_Three",
+        "title_en": "Librarian Beatrice's Log Page Three",
+        "title_jp": "司書ベアトリスの業務日誌・三枚目",
+        "title_romaji": "Shisho Beatorisu no gyōmu nisshi・sanmaime",
+        "date_published": "2016-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_9": {
+    "volume_number": 9,
+    "volume_title": "Re:Zero Light Novel Volume 9",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Emilia_and_Ram_s_Very_Bumpy_Master-Servant_Relationship",
+        "title_en": "Emilia and Ram's Very Bumpy Master-Servant Relationship",
+        "title_jp": "エミリアとラムの主従凸凸凹凹",
+        "title_romaji": "Emiria to Ramu no shujū totsu outotsu kubo",
+        "date_published": "2016-09-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Beatrice_and_Rem_s_Service_is_Tough",
+        "title_en": "Beatrice and Rem's Service is Tough",
+        "title_jp": "ベアトリスとレムのご奉仕は大変",
+        "title_romaji": "Beatorisu to Remu no gohoushi wa taihen",
+        "date_published": "2016-09-23",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_10": {
+    "volume_number": 10,
+    "volume_title": "Re:Zero Light Novel Volume 10",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days",
+        "title_en": "Frederica and Petra's Maid-san Days",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズ",
+        "title_romaji": "Furederika to Petora no, meido-san deizu",
+        "date_published": "2016-10-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Complicated_Love_Circumstances_",
+        "title_en": "Garfiel & Ram's Very Complicated Love Circumstances ",
+        "title_jp": "ガーフィールとラムの、拗れ拗れの恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire no koi jijo",
+        "date_published": "2016-10-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_11": {
+    "volume_number": 11,
+    "volume_title": "Re:Zero Light Novel Volume 11",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_II",
+        "title_en": "Frederica and Petra's Maid-san Days II",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズII",
+        "title_romaji": "Furederika to Petora no, meido-san deizu II",
+        "date_published": "2016-12-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_Love_Circumstances",
+        "title_en": "Garfiel & Ram's Very Very Complicated Love Circumstances",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れの恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no koi jijo",
+        "date_published": "2016-12-23",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_12": {
+    "volume_number": 12,
+    "volume_title": "Re:Zero Light Novel Volume 12",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_III",
+        "title_en": "Frederica and Petra's Maid-san Days III",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズIII",
+        "title_romaji": "Furederika to Petora no, meido-san deizu III",
+        "date_published": "2017-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_and_Twisted_Love_Circumstances",
+        "title_en": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れのひねくれ恋事情",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no hinekure koi jijo",
+        "date_published": "2017-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō",
+        "date_published": "2017-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_13": {
+    "volume_number": 13,
+    "volume_title": "Re:Zero Light Novel Volume 13",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_IV",
+        "title_en": "Frederica and Petra's Maid-san Days IV",
+        "title_jp": "フレデリカとペトラの、メイドさんデイズIV",
+        "title_romaji": "Furederika to Petora no, meido-san deizu IV",
+        "date_published": "2017-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_and_Twisted_Love_Circumstances_ZERO",
+        "title_en": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances ZERO",
+        "title_jp": "ガーフィールとラムの、拗れ拗れ拗れのひねくれ恋事情ZERO",
+        "title_romaji": "Gaariffu to Ramu no, kojire kojire kojire no hinekure koi jijo zero",
+        "date_published": "2017-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_2",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 2",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL2",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 2",
+        "date_published": "2017-06-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_14": {
+    "volume_number": 14,
+    "volume_title": "Re:Zero Light Novel Volume 14",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_3",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 3",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL3",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 3",
+        "date_published": "2017-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Elior_Forest_Team__Waiting_for_the_Thaw",
+        "title_en": "Elior Forest Team, Waiting for the Thaw",
+        "title_jp": "エリオール大森林チーム、雪解けの季節を待って",
+        "title_romaji": "Erior dai shinrin chimu, yukidoke no kisetsu o matte",
+        "date_published": "2017-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Kremaldy_Forest_Team__Days_Forever_Lost",
+        "title_en": "Kremaldy Forest Team, Days Forever Lost",
+        "title_jp": "クレマルディの森チーム、二度とは帰らない日々",
+        "title_romaji": "Kuremarudi no mori chiimu, nidoto wa kaeranai hibi",
+        "date_published": "2017-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_15": {
+    "volume_number": 15,
+    "volume_title": "Re:Zero Light Novel Volume 15",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_4",
+        "title_en": "Elsa and Meili: Assassin Sisters Diary KILL 4",
+        "title_jp": "エルザとメィリィ、裏稼業姉妹暗躍日報KILL4",
+        "title_romaji": "Eruza to Meiri, ura kagyō shimai anyaku nippō KILL 4",
+        "date_published": "2017-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Emilia_Camp_s_Great_Evaluation_Meeting",
+        "title_en": "The Emilia Camp's Great Evaluation Meeting",
+        "title_jp": "エミリア陣営大反省会",
+        "title_romaji": "Emiria Jinei Dai Hanseikai",
+        "date_published": "2017-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Witch_s_After_Tea_Party",
+        "title_en": "Witch's After Tea Party",
+        "title_jp": "魔女のアフターティーパーティー",
+        "title_romaji": "Majo no Afutātīpātī",
+        "date_published": "2017-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_16": {
+    "volume_number": 16,
+    "volume_title": "Re:Zero Light Novel Volume 16",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Priscilla_s_Cheers_for_Me__Drunk_Father_Part",
+        "title_en": "Priscilla's Cheers for Me, Drunk Father Part",
+        "title_jp": "プリシラの妾万歳、酒浸り親父編",
+        "title_romaji": "Purishira no Warawa Banzai, Sakebitari Oyaji-hen",
+        "date_published": "2018-03-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Mimi_Pearlbaton_s_Chomp_of_Love_and_Passion",
+        "title_en": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "title_jp": "ミミ・パールバトンのアイとジョーネツのガブリ",
+        "title_romaji": "Mimi pārubaton no ai to jōnetsu no aji",
+        "date_published": "2018-03-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_1",
+        "title_en": "Petra's Emilia Camp Struggle Page 1",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page1",
+        "title_romaji": "Petora no Emiria jin'ei funtō-ki/Page1",
+        "date_published": "2018-03-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_17": {
+    "volume_number": 17,
+    "volume_title": "Re:Zero Light Novel Volume 17",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_1",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "title_jp": "オットー・スーウェンの内政奮闘記",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki",
+        "date_published": "2018-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō hyakka",
+        "date_published": "2018-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_2",
+        "title_en": "Petra's Emilia Camp Struggle Page 2",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page2",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page2",
+        "date_published": "2018-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_18": {
+    "volume_number": 18,
+    "volume_title": "Re:Zero Light Novel Volume 18",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_2",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "title_jp": "オットー・スーウェンの内政奮闘記2行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 2 Gyo Me",
+        "date_published": "2018-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_3",
+        "title_en": "Petra's Emilia Camp Struggle Page 3",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page3",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page3",
+        "date_published": "2018-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Second_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Second Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重二百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō ni hyakka",
+        "date_published": "2018-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_19": {
+    "volume_number": 19,
+    "volume_title": "Re:Zero Light Novel Volume 19",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_3",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "title_jp": "オットー・スーウェンの内政奮闘記3行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 3 Gyo Me",
+        "date_published": "2019-03-27",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_4",
+        "title_en": "Petra's Emilia Camp Struggle Page 4",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page4",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page4",
+        "date_published": "2019-03-27",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Third_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Third Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重三百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō san hyakka",
+        "date_published": "2019-03-27",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_20": {
+    "volume_number": 20,
+    "volume_title": "Re:Zero Light Novel Volume 20",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_4",
+        "title_en": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "title_jp": "オットー・スーウェンの内政奮闘記4行目",
+        "title_romaji": "Ottō sūwen no naisei funtō-ki 4 Gyo Me",
+        "date_published": "2019-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_5",
+        "title_en": "Petra's Emilia Camp Struggle Page 5",
+        "title_jp": "ペトラのエミリア陣営奮闘記／Page5",
+        "title_romaji": "Petra no Emiria jin'ei funtō-ki/Page 5",
+        "date_published": "2019-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Joshua_Juukulius_s_Careful_Fourth_Encyclopedia",
+        "title_en": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "title_jp": "ヨシュア・ユークリウスの油断大敵慎重四百科",
+        "title_romaji": "Yoshua Yuukuriusu no yudantaiteki shinchō yon hyakka",
+        "date_published": "2019-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_21": {
+    "volume_number": 21,
+    "volume_title": "Re:Zero Light Novel Volume 21",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal",
+        "title_jp": "水門都市残留組、プリステラ復興日誌",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi",
+        "date_published": "2019-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose",
+        "title_en": "Beatrice's Everyone is Bothersome, I Suppose",
+        "title_jp": "ベアトリスのみんな困ったもんかしら",
+        "title_romaji": "Beatorisu no minna komatta mon kashira",
+        "date_published": "2019-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_I",
+        "title_en": "Julius Juukulius's Promise-Keeping Notebook I",
+        "title_jp": "ユリウス・ユークリウスの有言実行備忘録",
+        "title_romaji": "Yuriusu yūkuriusu no yūgenjikkō bibōroku",
+        "date_published": "2019-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_22": {
+    "volume_number": 22,
+    "volume_title": "Re:Zero Light Novel Volume 22",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_3",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 3",
+        "title_jp": "水門都市残留組、プリステラ復興日誌／3冊目",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi/3 satsume",
+        "date_published": "2020-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose__In_Fact_",
+        "title_en": "Beatrice's Everyone is Bothersome, I Suppose! In Fact!",
+        "title_jp": "ベアトリスのみんな困ったもんかしら!　なのよ！",
+        "title_romaji": "Beatorisu no minna komatta mon kashira! Nanoyo!",
+        "date_published": "2020-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_III",
+        "title_en": "Julius Juukulius's Promise-Keeping Notebook III",
+        "title_jp": "ユリウス・ユークリウスの有言実行備忘録 III",
+        "title_romaji": "Yuriusu yūkuriusu no yūgenjikkō bibōroku III",
+        "date_published": "2020-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_23": {
+    "volume_number": 23,
+    "volume_title": "Re:Zero Light Novel Volume 23",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_4",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 4",
+        "title_jp": "水門都市残留組、プリステラ復興日誌／4冊目",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi/4 satsume",
+        "date_published": "2020-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_First_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記①",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki ①",
+        "date_published": "2020-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Shadows_of_Conspiracy_Part",
+        "title_en": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "title_jp": "プリシラ様の妾万歳！陰謀の影編",
+        "title_romaji": "Purishira-sama no Warawa Banzai! Inbou no Kage-hen",
+        "date_published": "2020-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_24": {
+    "volume_number": 24,
+    "volume_title": "Re:Zero Light Novel Volume 24",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_5",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 5",
+        "title_jp": "水門都市残留組、プリステラ復興日誌／5冊目",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi/5 satsume",
+        "date_published": "2020-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Second_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記2",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki 2",
+        "date_published": "2020-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Declaration_of_War_Part",
+        "title_en": "Priscilla-sama's Cheers for Me, Declaration of War Part",
+        "title_jp": "プリシラ様の妾万歳！宣戦布告編",
+        "title_romaji": "Purishira-sama no Warawa Banzai! Sensen fukoku-hen",
+        "date_published": "2020-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_25": {
+    "volume_number": 25,
+    "volume_title": "Re:Zero Light Novel Volume 25",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_6",
+        "title_en": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 6",
+        "title_jp": "水門都市残留組、プリステラ復興日誌／6冊目",
+        "title_romaji": "Suimon toshi zanryū-gumi, purisutera fukkō nisshi/6 satsume",
+        "date_published": "2020-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Third_Chronicle",
+        "title_en": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "title_jp": "金獅子と剣聖 獅子奮迅記3",
+        "title_romaji": "Kinshishi to kensei shishifunjin-ki 3",
+        "date_published": "2020-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Presentiments_of_Chaos_Part",
+        "title_en": "Priscilla-sama's Cheers for Me, Presentiments of Chaos Part",
+        "title_jp": "プリシラ様の妾万歳！動乱の予感編",
+        "title_romaji": "Purishira-sama no Warawa Banzai! Dōran no yokan-hen",
+        "date_published": "2020-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_26": {
+    "volume_number": 26,
+    "volume_title": "Re:Zero Light Novel Volume 26",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_1",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 1",
+        "title_jp": "狼の国／弱者死すべし慈悲はない①",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ①",
+        "date_published": "2021-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Empty_Words",
+        "title_en": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の空念仏編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no soranenbutsu hen",
+        "date_published": "2021-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_1",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 1",
+        "title_jp": "親竜の国／迷子捜索記録①",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ①",
+        "date_published": "2021-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_27": {
+    "volume_number": 27,
+    "volume_title": "Re:Zero Light Novel Volume 27",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_2",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 2",
+        "title_jp": "狼の国／弱者死すべし慈悲はない②",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ②",
+        "date_published": "2021-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Ailment",
+        "title_en": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の霍乱編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no kakuran hen",
+        "date_published": "2021-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_2",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 2",
+        "title_jp": "親竜の国／迷子捜索記録②",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ②",
+        "date_published": "2021-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_28": {
+    "volume_number": 28,
+    "volume_title": "Re:Zero Light Novel Volume 28",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_3",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 3",
+        "title_jp": "狼の国／弱者死すべし慈悲はない3",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai 3",
+        "date_published": "2021-12-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___A_Metal_Bat_for_an_Oni",
+        "title_en": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "title_jp": "暫定レムの疑心暗鬼／鬼に金棒編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni ni kanabouhen",
+        "date_published": "2021-12-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_3",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 3",
+        "title_jp": "親竜の国／迷子捜索記録③",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ③",
+        "date_published": "2021-12-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_29": {
+    "volume_number": 29,
+    "volume_title": "Re:Zero Light Novel Volume 29",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_4",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 4",
+        "title_jp": "狼の国／弱者死すべし慈悲はない④",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ④",
+        "date_published": "2022-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___There_Are_No_Oni_Around_the_World",
+        "title_en": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "title_jp": "暫定レムの疑心暗鬼／渡る世間に鬼はなし編",
+        "title_romaji": "Zantei Remu no gishin'anki / wataru seken ni oni hanashihen",
+        "date_published": "2022-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_4",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 4",
+        "title_jp": "親竜の国／迷子捜索記録④",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ④",
+        "date_published": "2022-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_30": {
+    "volume_number": 30,
+    "volume_title": "Re:Zero Light Novel Volume 30",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_5",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 5",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑤",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑤",
+        "date_published": "2022-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Laundry__While_the_Oni_Are_Away",
+        "title_en": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の居ぬ間に洗濯編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no inu ma ni sentakuhen",
+        "date_published": "2022-06-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_5",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 5",
+        "title_jp": "親竜の国／迷子捜索記録⑤",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ⑤",
+        "date_published": "2022-06-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_31": {
+    "volume_number": 31,
+    "volume_title": "Re:Zero Light Novel Volume 31",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_6",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 6",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑥",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑥",
+        "date_published": "2022-09-22",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Whether_Oni_or_Snakes_Live_There",
+        "title_en": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "title_jp": "暫定レムの疑心暗鬼／鬼が住むか蛇が住むか編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni ga sumu ka hebi ga sumu kahen",
+        "date_published": "2022-09-22",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_6",
+        "title_en": "The Dragon Nation / Missing Child Search Chronicle 6",
+        "title_jp": "親竜の国／迷子捜索記録⑥",
+        "title_romaji": "Shinryuu no Kuni / Maigo Sousaku Kiroku ⑥",
+        "date_published": "2022-09-22",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_32": {
+    "volume_number": 32,
+    "volume_title": "Re:Zero Light Novel Volume 32",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_7",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 7",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑦",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑦",
+        "date_published": "2022-12-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Like_Holding_the_Oni_by_the_Neck",
+        "title_en": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の首を取ったよう編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no kubi o totta yōhen",
+        "date_published": "2022-12-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_1",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 1",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku",
+        "date_published": "2022-12-23",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_33": {
+    "volume_number": 33,
+    "volume_title": "Re:Zero Light Novel Volume 33",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_8",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 8",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑧",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑧",
+        "date_published": "2023-03-29",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Divine_Generals",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Divine Generals",
+        "title_jp": "狼の国／弱者死すべし慈悲はないZERO九神将",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ZERO Kyūshinshō",
+        "date_published": "2023-03-29",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_2",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 2",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録②",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku ②",
+        "date_published": "2023-03-29",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_34": {
+    "volume_number": 34,
+    "volume_title": "Re:Zero Light Novel Volume 34",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_9",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 9",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑨",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑨",
+        "date_published": "2023-06-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Provisional_Rem_s_Paranoia___Even_Oni_Shed_Tears",
+        "title_en": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "title_jp": "暫定レムの疑心暗鬼／鬼の目にも涙編",
+        "title_romaji": "Zantei Remu no gishin'anki / oni no me ni mo namidahen",
+        "date_published": "2023-06-23",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_3",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 3",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録③",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku ③",
+        "date_published": "2023-06-23",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_35": {
+    "volume_number": 35,
+    "volume_title": "Re:Zero Light Novel Volume 35",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_10",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 10",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑩",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑩",
+        "date_published": "2023-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_1",
+        "title_en": "Anastasia's Companion Searching Chronicle 1",
+        "title_jp": "アナスタシアの朋友探訪記①",
+        "title_romaji": "Anasutashia no Hōyū Tanbō-ki ①",
+        "date_published": "2023-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_4",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 4",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録④",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku ④",
+        "date_published": "2023-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_36": {
+    "volume_number": 36,
+    "volume_title": "Re:Zero Light Novel Volume 36",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_11",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 11",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑪",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑪",
+        "date_published": "2023-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_2",
+        "title_en": "Anastasia's Companion Searching Chronicle 2",
+        "title_jp": "アナスタシアの朋友探訪記②",
+        "title_romaji": "Anasutashia no Hōyū Tanbō-ki ②",
+        "date_published": "2023-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_5",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 5",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録⑤",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku ⑤",
+        "date_published": "2023-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_37": {
+    "volume_number": 37,
+    "volume_title": "Re:Zero Light Novel Volume 37",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_12",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 12",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑫",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑫",
+        "date_published": "2024-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_3",
+        "title_en": "Anastasia's Companion Searching Chronicle 3",
+        "title_jp": "アナスタシアの朋友探訪記③",
+        "title_romaji": "Anasutashia no Hōyū Tanbō-ki ③",
+        "date_published": "2024-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_6",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 6",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録⑥",
+        "title_romaji": "Shinryuu no Kuni / Meirī no Majū kenbunroku ⑥",
+        "date_published": "2024-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_38": {
+    "volume_number": 38,
+    "volume_title": "Re:Zero Light Novel Volume 38",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_13",
+        "title_en": "The Land of Wolves / Death unto the Weak, No Mercy 13",
+        "title_jp": "狼の国／弱者死すべし慈悲はない⑫",
+        "title_romaji": "Ōkami no kuni / jakusha-shi subeshi jihi wanai ⑬",
+        "date_published": "2024-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_4",
+        "title_en": "Anastasia's Companion Searching Chronicle 4",
+        "title_jp": "アナスタシアの朋友探訪記④",
+        "title_romaji": "Anasutashia no Hōyū Tanbō-ki ④",
+        "date_published": "2024-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_7",
+        "title_en": "The Dragon Nation / Meili's Witchbeast Observations 7",
+        "title_jp": "親竜の国／メィリイの魔獣見聞録⑦",
+        "title_romaji": "Shinryū no Kuni / Meirī no Majū kenbunroku ⑦",
+        "date_published": "2024-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_39": {
+    "volume_number": 39,
+    "volume_title": "Re:Zero Light Novel Volume 39",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_1",
+        "title_en": "The Land of Nascent Wolves / Undead Busters 1",
+        "title_jp": "新生狼の国／屍人バスターズ①",
+        "title_romaji": "Ōkami no Kuni / Shibito Basutāzu ①",
+        "date_published": "2024-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Kararagi_Shinigami_Incident_1",
+        "title_en": "Kararagi Shinigami Incident 1",
+        "title_jp": "カララギ死神事変①",
+        "title_romaji": "Kararagi Shinigami Jihen ①",
+        "date_published": "2024-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "No_Stella_No_Life_1",
+        "title_en": "No Stella No Life 1",
+        "title_jp": "NO STELLA NO LIFE①",
+        "title_romaji": "NO STELLA NO LIFE ①",
+        "date_published": "2024-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_40": {
+    "volume_number": 40,
+    "volume_title": "Re:Zero Light Novel Volume 40",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "No_Stella_No_Life_2",
+        "title_en": "No Stella No Life 2",
+        "title_jp": "NO STELLA NO LIFE②",
+        "title_romaji": "NO STELLA NO LIFE ②",
+        "date_published": "2025-03-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_2",
+        "title_en": "The Land of Nascent Wolves / Undead Busters 2",
+        "title_jp": "新生狼の国／屍人バスターズ②",
+        "title_romaji": "Ōkami no Kuni / Shibito Basutāzu ②",
+        "date_published": "2025-03-24",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "Kararagi_Shinigami_Incident_2",
+        "title_en": "Kararagi Shinigami Incident 2",
+        "title_jp": "カララギ死神事変②",
+        "title_romaji": "Kararagi Shinigami Jihen ②",
+        "date_published": "2025-03-24",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_41": {
+    "volume_number": 41,
+    "volume_title": "Re:Zero Light Novel Volume 41",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "Kararagi_Shinigami_Incident_3",
+        "title_en": "Kararagi Shinigami Incident 3",
+        "title_jp": "カララギ死神事変③",
+        "title_romaji": "Kararagi Shinigami Jihen ③",
+        "date_published": "2025-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "No_Stella_No_Life_3",
+        "title_en": "No Stella No Life 3",
+        "title_jp": "NO STELLA NO LIFE③",
+        "title_romaji": "NO STELLA NO LIFE ③",
+        "date_published": "2025-06-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_3",
+        "title_en": "The Land of Nascent Wolves / Undead Busters 3",
+        "title_jp": "新生狼の国／屍人バスターズ③",
+        "title_romaji": "Ōkami no Kuni / Shibito Basutāzu ③",
+        "date_published": "2025-06-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_42": {
+    "volume_number": 42,
+    "volume_title": "Re:Zero Light Novel Volume 42",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "the-land-of-nascent-wolves-undead-busters-4",
+        "title_en": "The Land of Nascent Wolves / Undead Busters 4",
+        "title_jp": "新生狼の国／屍人バスターズ④",
+        "title_romaji": "Ōkami no Kuni / Shibito Basutāzu ④",
+        "date_published": "2025-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "kararagi-shinigami-incident-4",
+        "title_en": "Kararagi Shinigami Incident 4",
+        "title_jp": "カララギ死神事変④",
+        "title_romaji": "Kararagi Shinigami Jihen ④",
+        "date_published": "2025-09-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "no-stella-no-life-4",
+        "title_en": "No Stella No Life 4",
+        "title_jp": "NO STELLA NO LIFE④",
+        "title_romaji": "NO STELLA NO LIFE ④",
+        "date_published": "2025-09-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_43": {
+    "volume_number": 43,
+    "volume_title": "Re:Zero Light Novel Volume 43",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "the-land-of-nascent-wolves-undead-busters-5",
+        "title_en": "The Land of Nascent Wolves / Undead Busters 5",
+        "title_jp": "新生狼の国／屍人バスターズ⑤",
+        "title_romaji": "Ōkami no Kuni / Shibito Basutāzu ⑤",
+        "date_published": "2025-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "kararagi-shinigami-incident-5",
+        "title_en": "Kararagi Shinigami Incident 5",
+        "title_jp": "カララギ死神事変⑤",
+        "title_romaji": "Kararagi Shinigami Jihen ⑤",
+        "date_published": "2025-12-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "no-stella-no-life-5",
+        "title_en": "No Stella No Life 5",
+        "title_jp": "NO STELLA NO LIFE⑤",
+        "title_romaji": "NO STELLA NO LIFE ⑤",
+        "date_published": "2025-12-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_44": {
+    "volume_number": 44,
+    "volume_title": "Re:Zero Light Novel Volume 44",
+    "volume_type": "Short Story",
+    "stories": [
+      {
+        "slug": "the-land-of-nascent-wolves-the-magnificence-of-the-eminent-emperor-of-vollachia",
+        "title_en": "The Land of Nascent Wolves / The Magnificence of the Eminent Emperor of Vollachia",
+        "title_jp": "新生狼の国／華麗なるヴォラキア皇帝のお仕事",
+        "title_romaji": "Ōkami no Kuni / Kareinaru Vorakia Kōtei no Oshigoto",
+        "date_published": "2026-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "yae-tenzen-s-crimson-sakura-state-of-affairs",
+        "title_en": "Yae Tenzen's Crimson Sakura State of Affairs",
+        "title_jp": "ヤエ・テンゼンの紅桜日和",
+        "title_romaji": "Yae Tenzen no Benisakura Biyori",
+        "date_published": "2026-03-25",
+        "arc_number": null,
+        "arc_title": null
+      },
+      {
+        "slug": "kararagi-shinigami-incident-6",
+        "title_en": "Kararagi Shinigami Incident 6",
+        "title_jp": "カララギ死神事変⑥",
+        "title_romaji": "Kararagi Shinigami Jihen ⑥",
+        "date_published": "2026-03-25",
+        "arc_number": null,
+        "arc_title": null
+      }
+    ]
+  },
+  "SS_45": {
+    "volume_number": 45,
+    "volume_title": "Re:Zero Light Novel Volume 45",
+    "volume_type": "Short Story",
+    "stories": []
+  }
+}

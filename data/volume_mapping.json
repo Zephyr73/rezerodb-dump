@@ -1,0 +1,6051 @@
+{
+  "1": {
+    "volume_number": 1,
+    "volume_title": "Re:Zero Light Novel Volume 1",
+    "arc_number": 1,
+    "arc_title": "A Tumultuous First Day",
+    "chapters": [
+      {
+        "short_name": "Prologue",
+        "full_title": "Prologue: The Residual Heat of the Beginning",
+        "order": 1000
+      },
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: Unusable Ridged 10",
+        "order": 1001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: ‘Don’t get carried away,’ said God",
+        "order": 1002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: First Encounter with Magic",
+        "order": 1003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: Compensation For a Lap Pillow",
+        "order": 1004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Your Name",
+        "order": 1005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: The End of the Beginning",
+        "order": 1006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: An Incomprehensible Reunion",
+        "order": 1007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: The Taste of Bitter Alcohol",
+        "order": 1008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: Trump Card",
+        "order": 1009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: The Consequence for Loose Lips",
+        "order": 1010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: A Struggle too Late",
+        "order": 1011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Reunion with the Witch",
+        "order": 1012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: Ending and Beginning",
+        "order": 1013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Fourth Time’s a Charm",
+        "order": 1014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Because He is the Sword Saint",
+        "order": 1015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: Negotiation In The Slums",
+        "order": 1016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: Negotiation In The Loot House",
+        "order": 1017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: Battle in the Loot House",
+        "order": 1018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: A Spirit Art User’s Battle",
+        "order": 1019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: The Gang’s All Here",
+        "order": 1020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: The Power of the Sword Saint",
+        "order": 1021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: Starting Life in Another World from Zero",
+        "order": 1022
+      },
+      {
+        "short_name": "Interlude",
+        "full_title": "Interlude: The Moon is Watching",
+        "order": 1022.5
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Emilia's Capital Touring Chronicle",
+        "full_title": "Emilia's Capital Touring Chronicle",
+        "slug": "Emilia_s_Capital_Touring_Chronicle"
+      },
+      {
+        "short_name": "Ram's Flirting Refusal",
+        "full_title": "Ram's Flirting Refusal",
+        "slug": "Ram_s_Flirting_Refusal"
+      },
+      {
+        "short_name": "Rem and Subaru Meet",
+        "full_title": "Rem and Subaru Meet",
+        "slug": "Rem_and_Subaru_Meet"
+      },
+      {
+        "short_name": "Felt-chan's Job",
+        "full_title": "Felt-chan's Job",
+        "slug": "Felt-chan_s_Job"
+      },
+      {
+        "short_name": "The Awkward Duo",
+        "full_title": "The Awkward Duo",
+        "slug": "The_Awkward_Duo"
+      },
+      {
+        "short_name": "Behind the Scenes of Life in Another World from Zero",
+        "full_title": "Behind the Scenes of Life in Another World from Zero",
+        "slug": "Behind_the_Scenes_of_Life_in_Another_World_from_Zero"
+      },
+      {
+        "short_name": "Lone Wolf of the Slums Felt-chan's Noisy Days",
+        "full_title": "Lone Wolf of the Slums Felt-chan's Noisy Days",
+        "slug": "Lone_Wolf_of_the_Slums_Felt-chan_s_Noisy_Days"
+      }
+    ]
+  },
+  "2": {
+    "volume_number": 2,
+    "volume_title": "Re:Zero Light Novel Volume 2",
+    "arc_number": 2,
+    "arc_title": "The Chaotic Week",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: The Unfamiliar Ceiling, The Endless Hallway",
+        "order": 2001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: The Keeper of the Forbidden Library and the Twin Maids",
+        "order": 2002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: I Can’t Be a Bride",
+        "order": 2003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: Boot Camp in Another World",
+        "order": 2004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Awareness of Emotions",
+        "order": 2005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: The Return of the Lord",
+        "order": 2006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: The Harmonious Get-Together at Roswaal Manor",
+        "order": 2007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: The Situation of the Country and That Girl’s Circumstances",
+        "order": 2008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: The Fruits of Dying Thrice",
+        "order": 2009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: A Two-Faced Negotiation",
+        "order": 2010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: The Harmonious Post-Meal Get-Together",
+        "order": 2011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: The Compatible Yet Incompatible Duo",
+        "order": 2012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: The Promised Morning is Far Away",
+        "order": 2013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Declaration of Rebellion",
+        "order": 2014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: The Second Misjudgement and a Betrayal of Expectations",
+        "order": 2015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: The Confusion of the Second Loop",
+        "order": 2016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: The Sound of a Chain",
+        "order": 2017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: The Third Reunion",
+        "order": 2018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: The Results of Reading and Writing",
+        "order": 2019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": null,
+        "order": 2020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": null,
+        "order": 2021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": null,
+        "order": 2022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": null,
+        "order": 2023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": null,
+        "order": 2024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": null,
+        "order": 2025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": null,
+        "order": 2026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": null,
+        "order": 2027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": null,
+        "order": 2028
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Emilia's Starry Sky Classroom",
+        "full_title": "Emilia's Starry Sky Classroom",
+        "slug": "Emilia_s_Starry_Sky_Classroom"
+      },
+      {
+        "short_name": "Ram and the Night Study Group",
+        "full_title": "Ram and the Night Study Group",
+        "slug": "Ram_and_the_Night_Study_Group"
+      },
+      {
+        "short_name": "Rem's Latte Art",
+        "full_title": "Rem's Latte Art",
+        "slug": "Rem_s_Latte_Art"
+      },
+      {
+        "short_name": "Felt-chan's Imprisonment Life",
+        "full_title": "Felt-chan's Imprisonment Life",
+        "slug": "Felt-chan_s_Imprisonment_Life"
+      },
+      {
+        "short_name": "Natsuki Subaru's Splendid Steward Life",
+        "full_title": "Natsuki Subaru's Splendid Steward Life",
+        "slug": "Natsuki_Subaru_s_Splendid_Steward_Life"
+      },
+      {
+        "short_name": "Roswaal Mansion Girls Party (Bathing Room Edition)",
+        "full_title": "Roswaal Mansion Girls Party (Bathing Room Edition)",
+        "slug": "Roswaal_Mansion_Girls_Party__Bathing_Room_Edition_"
+      },
+      {
+        "short_name": "Roswaal Mansion Girls Party (Dressing Room Edition)",
+        "full_title": "Roswaal Mansion Girls Party (Dressing Room Edition)",
+        "slug": "Roswaal_Mansion_Girls_Party__Dressing_Room_Edition_"
+      }
+    ]
+  },
+  "3": {
+    "volume_number": 3,
+    "volume_title": "Re:Zero Light Novel Volume 3",
+    "arc_number": 2,
+    "arc_title": "The Chaotic Week",
+    "chapters": [
+      {
+        "short_name": "Chapter 29",
+        "full_title": null,
+        "order": 2029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": null,
+        "order": 2030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": null,
+        "order": 2031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": null,
+        "order": 2032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": null,
+        "order": 2033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": null,
+        "order": 2034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": null,
+        "order": 2035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": null,
+        "order": 2036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": null,
+        "order": 2037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": null,
+        "order": 2038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": null,
+        "order": 2039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": null,
+        "order": 2040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": null,
+        "order": 2041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": null,
+        "order": 2042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": null,
+        "order": 2043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": null,
+        "order": 2044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": null,
+        "order": 2045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": null,
+        "order": 2046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": null,
+        "order": 2047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": null,
+        "order": 2048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": null,
+        "order": 2049
+      },
+      {
+        "short_name": "Interlude",
+        "full_title": null,
+        "order": 2049.5
+      },
+      {
+        "short_name": "Extra 1 Part 1",
+        "full_title": null,
+        "order": 2049.6
+      },
+      {
+        "short_name": "Extra 1 Part 2",
+        "full_title": null,
+        "order": 2049.7
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Sword Demon Love Story: The Bride's Father",
+        "full_title": "Sword Demon Love Story: The Bride's Father",
+        "slug": "Sword_Demon_Love_Story__The_Bride_s_Father"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "full_title": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "slug": "Sword_Demon_Love_Story__Earth_Dragon_Capital_Flanders"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "full_title": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "slug": "Sword_Demon_Love_Story__The_Other_Side_of_the_Honeymoon"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 2",
+        "full_title": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 2",
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 1",
+        "full_title": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 1",
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Wedding Day Part 1",
+        "full_title": "Sword Demon Love Story: Wedding Day Part 1",
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Wedding Day Part 2",
+        "full_title": "Sword Demon Love Story: Wedding Day Part 2",
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Their Later Tale Part 2",
+        "full_title": "Sword Demon Love Story: Their Later Tale Part 2",
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Their Later Tale Part 1",
+        "full_title": "Sword Demon Love Story: Their Later Tale Part 1",
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_1"
+      }
+    ]
+  },
+  "4": {
+    "volume_number": 4,
+    "volume_title": "Re:Zero Light Novel Volume 4",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": null,
+        "order": 3001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": null,
+        "order": 3002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": null,
+        "order": 3003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": null,
+        "order": 3004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": null,
+        "order": 3005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": null,
+        "order": 3006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": null,
+        "order": 3007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": null,
+        "order": 3008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": null,
+        "order": 3009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": null,
+        "order": 3010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": null,
+        "order": 3011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": null,
+        "order": 3012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": null,
+        "order": 3013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": null,
+        "order": 3014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": null,
+        "order": 3015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": null,
+        "order": 3016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": null,
+        "order": 3017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": null,
+        "order": 3018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": null,
+        "order": 3019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": null,
+        "order": 3020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": null,
+        "order": 3021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": null,
+        "order": 3022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": null,
+        "order": 3023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": null,
+        "order": 3024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": null,
+        "order": 3025
+      },
+      {
+        "short_name": "Interlude 1",
+        "full_title": null,
+        "order": 3025.5
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": null,
+        "order": 3026
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Priscilla's Cheers for Me, Entertainment Part",
+        "full_title": "Priscilla's Cheers for Me, Entertainment Part",
+        "slug": "Priscilla_s_Cheers_for_Me__Entertainment_Part"
+      },
+      {
+        "short_name": "Anastasia's Prosperity Record",
+        "full_title": "Anastasia's Prosperity Record",
+        "slug": "Anastasia_s_Prosperity_Record"
+      },
+      {
+        "short_name": "Stories of the Great Crusch-sama Opening",
+        "full_title": "Stories of the Great Crusch-sama Opening",
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening"
+      },
+      {
+        "short_name": "Felt-chan Gathers Thugs",
+        "full_title": "Felt-chan Gathers Thugs",
+        "slug": "Felt-chan_Gathers_Thugs"
+      }
+    ]
+  },
+  "5": {
+    "volume_number": 5,
+    "volume_title": "Re:Zero Light Novel Volume 5",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 27",
+        "full_title": null,
+        "order": 3027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": null,
+        "order": 3028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": null,
+        "order": 3029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": null,
+        "order": 3030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": null,
+        "order": 3031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": null,
+        "order": 3032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": null,
+        "order": 3033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": null,
+        "order": 3034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": null,
+        "order": 3035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": null,
+        "order": 3036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": null,
+        "order": 3037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": null,
+        "order": 3038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": null,
+        "order": 3039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": null,
+        "order": 3040
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Stories of the Great Crusch-sama Opening, Oath Chapter",
+        "full_title": "Stories of the Great Crusch-sama Opening, Oath Chapter",
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Oath_Chapter"
+      },
+      {
+        "short_name": "Anastasia's Moving Picture Scroll",
+        "full_title": "Anastasia's Moving Picture Scroll",
+        "slug": "Anastasia_s_Moving_Picture_Scroll"
+      },
+      {
+        "short_name": "Rem's Maiden Heart is Super Complex",
+        "full_title": "Rem's Maiden Heart is Super Complex",
+        "slug": "Rem_s_Maiden_Heart_is_Super_Complex"
+      },
+      {
+        "short_name": "Lone Wolf of the Slums Felt-chan's Noisy Days",
+        "full_title": "Lone Wolf of the Slums Felt-chan's Noisy Days",
+        "slug": "Lone_Wolf_of_the_Slums_Felt-chan_s_Noisy_Days"
+      },
+      {
+        "short_name": "A Heroic Tale Starting from Zero Episode 1",
+        "full_title": "A Heroic Tale Starting from Zero Episode 1",
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_1"
+      },
+      {
+        "short_name": "A Heroic Tale Starting from Zero Episode 2",
+        "full_title": "A Heroic Tale Starting from Zero Episode 2",
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_2"
+      },
+      {
+        "short_name": "A Heroic Tale Starting from Zero Episode 3",
+        "full_title": "A Heroic Tale Starting from Zero Episode 3",
+        "slug": "A_Heroic_Tale_Starting_from_Zero_Episode_3"
+      },
+      {
+        "short_name": "The Head Maid's Unrestful Holiday",
+        "full_title": "The Head Maid's Unrestful Holiday",
+        "slug": "The_Head_Maid_s_Unrestful_Holiday"
+      },
+      {
+        "short_name": "The Day I Gave Up on Being a Following Star",
+        "full_title": "The Day I Gave Up on Being a Following Star",
+        "slug": "The_Day_I_Gave_Up_on_Being_a_Following_Star"
+      },
+      {
+        "short_name": "Emilia in Wonderland",
+        "full_title": "Emilia in Wonderland",
+        "slug": "Emilia_in_Wonderland"
+      },
+      {
+        "short_name": "Anastasia's Rising in Life Memorial Day",
+        "full_title": "Anastasia's Rising in Life Memorial Day",
+        "slug": "Anastasia_s_Rising_in_Life_Memorial_Day"
+      },
+      {
+        "short_name": "Stories of the Great Crusch-sama Opening, Ferris' Sudden Emergence",
+        "full_title": "Stories of the Great Crusch-sama Opening, Ferris' Sudden Emergence",
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Ferris__Sudden_Emergence"
+      }
+    ]
+  },
+  "6": {
+    "volume_number": 6,
+    "volume_title": "Re:Zero Light Novel Volume 6",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 41",
+        "full_title": null,
+        "order": 3041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": null,
+        "order": 3042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": null,
+        "order": 3043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": null,
+        "order": 3044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": null,
+        "order": 3045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": null,
+        "order": 3046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": null,
+        "order": 3047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": null,
+        "order": 3048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": null,
+        "order": 3049
+      },
+      {
+        "short_name": "Chapter 50",
+        "full_title": null,
+        "order": 3050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": null,
+        "order": 3051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": null,
+        "order": 3052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": null,
+        "order": 3053
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Anastasia's Kararagi Merchant Path",
+        "full_title": "Anastasia's Kararagi Merchant Path",
+        "slug": "Anastasia_s_Kararagi_Merchant_Path"
+      },
+      {
+        "short_name": "Stories of the Great Crusch-sama Opening, Blue's Studies",
+        "full_title": "Stories of the Great Crusch-sama Opening, Blue's Studies",
+        "slug": "Stories_of_the_Great_Crusch-sama_Opening__Blue_s_Studies"
+      },
+      {
+        "short_name": "Re:Zero Visual Complete Vol.1 Emilia",
+        "full_title": "Re:Zero Visual Complete Vol.1 Emilia",
+        "slug": "Re_Zero_Visual_Complete_Vol_1_Emilia"
+      },
+      {
+        "short_name": "Re:Zero Visual Complete Vol.2 Ram",
+        "full_title": "Re:Zero Visual Complete Vol.2 Ram",
+        "slug": "Re_Zero_Visual_Complete_Vol_2_Ram"
+      },
+      {
+        "short_name": "Re:Zero Visual Complete Vol.3 Rem",
+        "full_title": "Re:Zero Visual Complete Vol.3 Rem",
+        "slug": "Re_Zero_Visual_Complete_Vol_3_Rem"
+      },
+      {
+        "short_name": "Felt-chan Forms a Hooligan Squad",
+        "full_title": "Felt-chan Forms a Hooligan Squad",
+        "slug": "Felt-chan_Forms_a_Hooligan_Squad"
+      },
+      {
+        "short_name": "The Valkyrie of the Karsten Duchy Part 1",
+        "full_title": "The Valkyrie of the Karsten Duchy Part 1",
+        "slug": "The_Valkyrie_of_the_Karsten_Duchy_Part_1"
+      },
+      {
+        "short_name": "The Valkyrie of the Karsten Duchy Part 2",
+        "full_title": "The Valkyrie of the Karsten Duchy Part 2",
+        "slug": "The_Valkyrie_of_the_Karsten_Duchy_Part_2"
+      },
+      {
+        "short_name": "Anastasia's Most Important Travelogue",
+        "full_title": "Anastasia's Most Important Travelogue",
+        "slug": "Anastasia_s_Most_Important_Travelogue"
+      },
+      {
+        "short_name": "Stories of the Great Crusch-sama Extra: Days Without her Follower",
+        "full_title": "Stories of the Great Crusch-sama Extra: Days Without her Follower",
+        "slug": "Stories_of_the_Great_Crusch-sama_Extra__Days_Without_her_Follower"
+      }
+    ]
+  },
+  "7": {
+    "volume_number": 7,
+    "volume_title": "Re:Zero Light Novel Volume 7",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 54",
+        "full_title": null,
+        "order": 3054
+      },
+      {
+        "short_name": "Chapter 55",
+        "full_title": null,
+        "order": 3055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": null,
+        "order": 3056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": null,
+        "order": 3057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": null,
+        "order": 3058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": null,
+        "order": 3059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": null,
+        "order": 3060
+      },
+      {
+        "short_name": "Chapter 61",
+        "full_title": null,
+        "order": 3061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": null,
+        "order": 3062
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Librarian Beatrice's Log Restart",
+        "full_title": "Librarian Beatrice's Log Restart",
+        "slug": "Librarian_Beatrice_s_Log_Restart"
+      },
+      {
+        "short_name": "The Great Spirit Puck's Nyan Nyan Sunny Day",
+        "full_title": "The Great Spirit Puck's Nyan Nyan Sunny Day",
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Sunny_Day"
+      },
+      {
+        "short_name": "Librarian Beatrice's Log Page Two",
+        "full_title": "Librarian Beatrice's Log Page Two",
+        "slug": "Librarian_Beatrice_s_Log_Page_Two"
+      },
+      {
+        "short_name": "The Great Spirit Puck's Nyan Nyan Nyan Sunny Day",
+        "full_title": "The Great Spirit Puck's Nyan Nyan Nyan Sunny Day",
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Nyan_Sunny_Day"
+      },
+      {
+        "short_name": "Sword Demon Love Song (EX Volume 2)",
+        "full_title": "Sword Demon Love Song (EX Volume 2)",
+        "slug": "Sword_Demon_Love_Song__EX_Volume_2_"
+      }
+    ]
+  },
+  "8": {
+    "volume_number": 8,
+    "volume_title": "Re:Zero Light Novel Volume 8",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 63",
+        "full_title": null,
+        "order": 3063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": null,
+        "order": 3064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": null,
+        "order": 3065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": null,
+        "order": 3066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": null,
+        "order": 3067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": null,
+        "order": 3068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": null,
+        "order": 3069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": null,
+        "order": 3070
+      },
+      {
+        "short_name": "Chapter 71",
+        "full_title": null,
+        "order": 3071
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": null,
+        "order": 3072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": null,
+        "order": 3073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": null,
+        "order": 3074
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Great Spirit Puck's Nyan Nyan Tricks",
+        "full_title": "The Great Spirit Puck's Nyan Nyan Tricks",
+        "slug": "The_Great_Spirit_Puck_s_Nyan_Nyan_Tricks"
+      },
+      {
+        "short_name": "Librarian Beatrice's Log Page Three",
+        "full_title": "Librarian Beatrice's Log Page Three",
+        "slug": "Librarian_Beatrice_s_Log_Page_Three"
+      },
+      {
+        "short_name": "A Love Song for EMT",
+        "full_title": "A Love Song for EMT",
+        "slug": "A_Love_Song_for_EMT"
+      },
+      {
+        "short_name": "Ram is Order",
+        "full_title": "Ram is Order",
+        "slug": "Ram_is_Order"
+      },
+      {
+        "short_name": "Operation Kokkuri",
+        "full_title": "Operation Kokkuri",
+        "slug": "Operation_Kokkuri"
+      },
+      {
+        "short_name": "Librarian Beatrice's Reluctant Promise",
+        "full_title": "Librarian Beatrice's Reluctant Promise",
+        "slug": "Librarian_Beatrice_s_Reluctant_Promise"
+      },
+      {
+        "short_name": "Some Like it Cold",
+        "full_title": "Some Like it Cold",
+        "slug": "Some_Like_it_Cold"
+      },
+      {
+        "short_name": "Alcohol Panic",
+        "full_title": "Alcohol Panic",
+        "slug": "Alcohol_Panic"
+      },
+      {
+        "short_name": "Emilia and Ram's Bumpy Master-Servant Relationship",
+        "full_title": "Emilia and Ram's Bumpy Master-Servant Relationship",
+        "slug": "Emilia_and_Ram_s_Bumpy_Master-Servant_Relationship"
+      },
+      {
+        "short_name": "Beatrice and Rem's Cleaning is Tough",
+        "full_title": "Beatrice and Rem's Cleaning is Tough",
+        "slug": "Beatrice_and_Rem_s_Cleaning_is_Tough"
+      }
+    ]
+  },
+  "9": {
+    "volume_number": 9,
+    "volume_title": "Re:Zero Light Novel Volume 9",
+    "arc_number": 3,
+    "arc_title": "Return to the Royal Capital",
+    "chapters": [
+      {
+        "short_name": "Chapter 75",
+        "full_title": null,
+        "order": 3075
+      },
+      {
+        "short_name": "Chapter 76",
+        "full_title": null,
+        "order": 3076
+      },
+      {
+        "short_name": "Chapter 77",
+        "full_title": null,
+        "order": 3077
+      },
+      {
+        "short_name": "Chapter 78",
+        "full_title": null,
+        "order": 3078
+      },
+      {
+        "short_name": "Chapter 79",
+        "full_title": null,
+        "order": 3079
+      },
+      {
+        "short_name": "Chapter 80",
+        "full_title": null,
+        "order": 3080
+      },
+      {
+        "short_name": "Chapter 81",
+        "full_title": null,
+        "order": 3081
+      },
+      {
+        "short_name": "Chapter 82",
+        "full_title": null,
+        "order": 3082
+      },
+      {
+        "short_name": "Chapter 83",
+        "full_title": null,
+        "order": 3083
+      },
+      {
+        "short_name": "Chapter 84",
+        "full_title": null,
+        "order": 3084
+      },
+      {
+        "short_name": "Extra",
+        "full_title": null,
+        "order": 3084
+      },
+      {
+        "short_name": "Interlude 4",
+        "full_title": "Interlude III – To Each Their Oath",
+        "order": 3084
+      },
+      {
+        "short_name": "Interlude 2",
+        "full_title": "Interlude I – The Dragon Carriage",
+        "order": 3084.1
+      },
+      {
+        "short_name": "Interlude 3",
+        "full_title": "Interlude II – Let’s Eat",
+        "order": 3084.3
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Emilia and Ram's Very Bumpy Master-Servant Relationship",
+        "full_title": "Emilia and Ram's Very Bumpy Master-Servant Relationship",
+        "slug": "Emilia_and_Ram_s_Very_Bumpy_Master-Servant_Relationship"
+      },
+      {
+        "short_name": "Beatrice and Rem's Service is Tough",
+        "full_title": "Beatrice and Rem's Service is Tough",
+        "slug": "Beatrice_and_Rem_s_Service_is_Tough"
+      },
+      {
+        "short_name": "Re:Zero Another Memory Snow",
+        "full_title": "Re:Zero Another Memory Snow",
+        "slug": "Re_Zero_Another_Memory_Snow"
+      },
+      {
+        "short_name": "Re:Zero Prequel: Bonds of Ice",
+        "full_title": "Re:Zero Prequel: Bonds of Ice",
+        "slug": "Re_Zero_Prequel__Bonds_of_Ice"
+      },
+      {
+        "short_name": "Re:Zero Bonds of Ice: Before Memories",
+        "full_title": "Re:Zero Bonds of Ice: Before Memories",
+        "slug": "Re_Zero_Bonds_of_Ice__Before_Memories"
+      },
+      {
+        "short_name": "Re:Zero Prequel: The Oni Sisters of the Hidden Village",
+        "full_title": "Re:Zero Prequel: The Oni Sisters of the Hidden Village",
+        "slug": "Re_Zero_Prequel__The_Oni_Sisters_of_the_Hidden_Village"
+      },
+      {
+        "short_name": "Re:Zero Prequel: Camp Formation Stories",
+        "full_title": "Re:Zero Prequel: Camp Formation Stories",
+        "slug": "Re_Zero_Prequel__Camp_Formation_Stories"
+      },
+      {
+        "short_name": "Re:IF (LN Rem IF)",
+        "full_title": "Re:IF (LN Rem IF)",
+        "slug": "Re_IF__LN_Rem_IF_"
+      },
+      {
+        "short_name": "Memory Snow Prequel: Liar Days",
+        "full_title": "Memory Snow Prequel: Liar Days",
+        "slug": "Memory_Snow_Prequel__Liar_Days"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "full_title": "Sword Demon Love Story: Earth Dragon Capital Flanders",
+        "slug": "Sword_Demon_Love_Story__Earth_Dragon_Capital_Flanders"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Bride's Father",
+        "full_title": "Sword Demon Love Story: The Bride's Father",
+        "slug": "Sword_Demon_Love_Story__The_Bride_s_Father"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "full_title": "Sword Demon Love Story: The Other Side of the Honeymoon",
+        "slug": "Sword_Demon_Love_Story__The_Other_Side_of_the_Honeymoon"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 1",
+        "full_title": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 1",
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 2",
+        "full_title": "Sword Demon Love Story: The Silver Flower Dance of Picoutatte Part 2",
+        "slug": "Sword_Demon_Love_Story__The_Silver_Flower_Dance_of_Picoutatte_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Their Later Tale Part 1",
+        "full_title": "Sword Demon Love Story: Their Later Tale Part 1",
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Their Later Tale Part 2",
+        "full_title": "Sword Demon Love Story: Their Later Tale Part 2",
+        "slug": "Sword_Demon_Love_Story__Their_Later_Tale_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Wedding Day Part 1",
+        "full_title": "Sword Demon Love Story: Wedding Day Part 1",
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Love Story: Wedding Day Part 2",
+        "full_title": "Sword Demon Love Story: Wedding Day Part 2",
+        "slug": "Sword_Demon_Love_Story__Wedding_Day_Part_2"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 1",
+        "full_title": "Sword Demon Battle Ballad: Act 1",
+        "slug": "Sword_Demon_Battle_Ballad__Act_1"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 2",
+        "full_title": "Sword Demon Battle Ballad: Act 2",
+        "slug": "Sword_Demon_Battle_Ballad__Act_2"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 3",
+        "full_title": "Sword Demon Battle Ballad: Act 3",
+        "slug": "Sword_Demon_Battle_Ballad__Act_3"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 4",
+        "full_title": "Sword Demon Battle Ballad: Act 4",
+        "slug": "Sword_Demon_Battle_Ballad__Act_4"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 5",
+        "full_title": "Sword Demon Battle Ballad: Act 5",
+        "slug": "Sword_Demon_Battle_Ballad__Act_5"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 6",
+        "full_title": "Sword Demon Battle Ballad: Act 6",
+        "slug": "Sword_Demon_Battle_Ballad__Act_6"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 7",
+        "full_title": "Sword Demon Battle Ballad: Act 7",
+        "slug": "Sword_Demon_Battle_Ballad__Act_7"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Act 8",
+        "full_title": "Sword Demon Battle Ballad: Act 8",
+        "slug": "Sword_Demon_Battle_Ballad__Act_8"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Curtain's Close",
+        "full_title": "Sword Demon Battle Ballad: Curtain's Close",
+        "slug": "Sword_Demon_Battle_Ballad__Curtain_s_Close"
+      },
+      {
+        "short_name": "Thinking of You on the Night Before the Decisive Battle",
+        "full_title": "Thinking of You on the Night Before the Decisive Battle",
+        "slug": "thinking-of-you-on-the-night-before-the-decisive-battle"
+      }
+    ]
+  },
+  "10": {
+    "volume_number": 10,
+    "volume_title": "Re:Zero Light Novel Volume 10",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Fragment",
+        "full_title": "Fragment – Natsuki Rem",
+        "order": 3084.2
+      },
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: In the Place we Have Returned",
+        "order": 4001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Jeers and Thanks",
+        "order": 4002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: Reunion and Disagreement",
+        "order": 4003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: The Next Place",
+        "order": 4004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Team Emilia",
+        "order": 4005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: On The Road to Sanctuary",
+        "order": 4006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: The Test Site",
+        "order": 4007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: A Long-Awaited Reunion",
+        "order": 4008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: The Cemetery",
+        "order": 4009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: Thirst for Knowledge Incarnate",
+        "order": 4010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: Sloth to Wrath by Pride",
+        "order": 4011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: A Souvenir From the Tea Party",
+        "order": 4012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: Roswaal’s Intent",
+        "order": 4013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Questions and Answers",
+        "order": 4014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Qualifications and Trails",
+        "order": 4015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: Morning in the Natsuki Household",
+        "order": 4016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: Love Story",
+        "order": 4017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: Kin",
+        "order": 4018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: Homework",
+        "order": 4019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: Test Results",
+        "order": 4020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: With Resolve Renewed",
+        "order": 4021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: Weakness",
+        "order": 4022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: Step of the Way",
+        "order": 4023
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Frederica and Petra's Maid-san Days",
+        "full_title": "Frederica and Petra's Maid-san Days",
+        "slug": "Frederica_and_Petra_s_Maid-san_Days"
+      },
+      {
+        "short_name": "Garfiel & Ram's Very Complicated Love Circumstances ",
+        "full_title": "Garfiel & Ram's Very Complicated Love Circumstances ",
+        "slug": "Garfiel___Ram_s_Very_Complicated_Love_Circumstances_"
+      },
+      {
+        "short_name": "Emily-san's Maid Way",
+        "full_title": "Emily-san's Maid Way",
+        "slug": "Emily-san_s_Maid_Way"
+      },
+      {
+        "short_name": "The First Mayonnaise Disturbance",
+        "full_title": "The First Mayonnaise Disturbance",
+        "slug": "The_First_Mayonnaise_Disturbance"
+      }
+    ]
+  },
+  "11": {
+    "volume_number": 11,
+    "volume_title": "Re:Zero Light Novel Volume 11",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: He waited",
+        "order": 4024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: Forest of Ice",
+        "order": 4025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: Packing of Shit",
+        "order": 4026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: Whispers",
+        "order": 4027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: Talk Over Tea",
+        "order": 4028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: Omnivore Male",
+        "order": 4029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: Unease on the Road Home",
+        "order": 4030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: Maid Maid Maid",
+        "order": 4031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: 1/4",
+        "order": 4032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: A Pathway Escaped of Wind",
+        "order": 4033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: World Ending",
+        "order": 4034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: The Girl’s Gospel",
+        "order": 4035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: At The End of Confusion",
+        "order": 4036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: First Urge to Murder",
+        "order": 4037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: Caterpillar",
+        "order": 4038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: Fhrend",
+        "order": 4039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: Collaborator",
+        "order": 4040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: Tiger",
+        "order": 4041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: Value of a Life",
+        "order": 4042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: And Then Everyone Was-",
+        "order": 4043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: Verboten",
+        "order": 4044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: Condition For the Tea Party",
+        "order": 4045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: Locusts",
+        "order": 4046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: Partner of Poor Affinity",
+        "order": 4047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: Compensation For the Tea Party",
+        "order": 4048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: loveloveloveloveloveyouuuuuu",
+        "order": 4049
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Elegant Lesson After",
+        "full_title": "Elegant Lesson After",
+        "slug": "Elegant_Lesson_After"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Encylcopedia Ex",
+        "full_title": "Joshua Juukulius's Careful Encylcopedia Ex",
+        "slug": "Joshua_Juukulius_s_Careful_Encylcopedia_Ex"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica Part 1",
+        "full_title": "Once Upon a Time in Lugunica Part 1",
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_1"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica Part 2",
+        "full_title": "Once Upon a Time in Lugunica Part 2",
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_2"
+      },
+      {
+        "short_name": "Elegant Lesson",
+        "full_title": "Elegant Lesson",
+        "slug": "Elegant_Lesson"
+      },
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_1"
+      },
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_2"
+      },
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_3"
+      },
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_4"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Encyclopedia"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Second Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Second Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Second_Encyclopedia"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Third Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Third Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Third_Encyclopedia"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Fourth_Encyclopedia"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 1",
+        "full_title": "Petra's Emilia Camp Struggle Page 1",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_1"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 2",
+        "full_title": "Petra's Emilia Camp Struggle Page 2",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_2"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 3",
+        "full_title": "Petra's Emilia Camp Struggle Page 3",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_3"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 4",
+        "full_title": "Petra's Emilia Camp Struggle Page 4",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_4"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 5",
+        "full_title": "Petra's Emilia Camp Struggle Page 5",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_5"
+      },
+      {
+        "short_name": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "full_title": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "slug": "Mimi_Pearlbaton_s_Chomp_of_Love_and_Passion"
+      },
+      {
+        "short_name": "Priscilla's Cheers for Me, Drunk Father Part",
+        "full_title": "Priscilla's Cheers for Me, Drunk Father Part",
+        "slug": "Priscilla_s_Cheers_for_Me__Drunk_Father_Part"
+      }
+    ]
+  },
+  "12": {
+    "volume_number": 12,
+    "volume_title": "Re:Zero Light Novel Volume 12",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: Distant Road",
+        "order": 4050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: lovelovelovelovelovelovelovelovelovelovelovelovemeee",
+        "order": 4051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: Slight Changes",
+        "order": 4052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: Overlapping Inquiries",
+        "order": 4053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: Hell I Do Know",
+        "order": 4054
+      },
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: Girl in the Crystal",
+        "order": 4055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: The Reason for Sanctuary’s Existence",
+        "order": 4056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: The Immortal Experiment",
+        "order": 4057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: Nanna",
+        "order": 4058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: Sweet Pastry, Sweetless Story",
+        "order": 4059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": "Chapter 60: Tale of the End of the End",
+        "order": 4060
+      },
+      {
+        "short_name": "Chapter 61",
+        "full_title": "Chapter 61: Scream From Four Hundred Years Past",
+        "order": 4061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": "Chapter 62: Slaughter at Roswaal Mansion",
+        "order": 4062
+      },
+      {
+        "short_name": "Chapter 63",
+        "full_title": "Chapter 63: Empathetic Death",
+        "order": 4063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": "Chapter 64: World Crumbling",
+        "order": 4064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": "Chapter 65: Passion in the Snow",
+        "order": 4065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": "Chapter 66: Crimson Snowscape",
+        "order": 4066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": "Chapter 67: Warlock",
+        "order": 4067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": "Chapter 68: Taste of Death",
+        "order": 4068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": "Chapter 69: liar",
+        "order": 4069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": "Chapter 70: What Comes After Hell",
+        "order": 4070
+      },
+      {
+        "short_name": "Chapter 71",
+        "full_title": "Chapter 71: Ending List",
+        "order": 4071
+      },
+      {
+        "short_name": "Interlude 1",
+        "full_title": "Intermission: Tea Party",
+        "order": 4071.5
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": "Chapter 72: Bad End 1, 5, 11",
+        "order": 4072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": "Chapter 73: Weakness’ Hideaway",
+        "order": 4073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": "Chapter 74: Witch’s Plot and Proposal",
+        "order": 4074
+      },
+      {
+        "short_name": "Chapter 75",
+        "full_title": "Chapter 75: They",
+        "order": 4075
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Frederica and Petra's Maid-san Days III",
+        "full_title": "Frederica and Petra's Maid-san Days III",
+        "slug": "Frederica_and_Petra_s_Maid-san_Days_III"
+      },
+      {
+        "short_name": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances",
+        "full_title": "Garfiel & Ram's Very Very Complicated and Twisted Love Circumstances",
+        "slug": "Garfiel___Ram_s_Very_Very_Complicated_and_Twisted_Love_Circumstances"
+      },
+      {
+        "short_name": "Elsa and Meili: Assassin Sisters Diary",
+        "full_title": "Elsa and Meili: Assassin Sisters Diary",
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary"
+      }
+    ]
+  },
+  "13": {
+    "volume_number": 13,
+    "volume_title": "Re:Zero Light Novel Volume 13",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Chapter 76",
+        "full_title": "Chapter 76: ≠ Satella",
+        "order": 4076
+      },
+      {
+        "short_name": "Chapter 77",
+        "full_title": "Chapter 77: A Lonely…",
+        "order": 4077
+      },
+      {
+        "short_name": "Chapter 78",
+        "full_title": "Chapter 78: These Sounds of Shed Tears",
+        "order": 4078
+      },
+      {
+        "short_name": "Chapter 79",
+        "full_title": "Chapter 79: End of the Dream",
+        "order": 4079
+      },
+      {
+        "short_name": "Interlude 2",
+        "full_title": "Intermission: The Guest of Honour Has Left",
+        "order": 4079.5
+      },
+      {
+        "short_name": "Chapter 80",
+        "full_title": "Chapter 80: Rough Tongue",
+        "order": 4080
+      },
+      {
+        "short_name": "Chapter 81",
+        "full_title": "Chapter 81: Glimmer of Hope",
+        "order": 4081
+      },
+      {
+        "short_name": "Chapter 82",
+        "full_title": "Chapter 82: A Con-versation",
+        "order": 4082
+      },
+      {
+        "short_name": "Chapter 83",
+        "full_title": "Chapter 83: Mutual Confessions",
+        "order": 4083
+      },
+      {
+        "short_name": "Chapter 84",
+        "full_title": "Chapter 84: Denied x Denied x Denied",
+        "order": 4084
+      },
+      {
+        "short_name": "Chapter 85",
+        "full_title": "Chapter 85: Using Words, Using Feelings, Using Fists",
+        "order": 4085
+      },
+      {
+        "short_name": "Chapter 86",
+        "full_title": "Chapter 86: With Disregard to Chances of Success",
+        "order": 4086
+      },
+      {
+        "short_name": "Chapter 87",
+        "full_title": "Chapter 87: Oni Out, Clowns In",
+        "order": 4087
+      },
+      {
+        "short_name": "Chapter 88",
+        "full_title": "Chapter 88: Garfiel’s Intentions",
+        "order": 4088
+      },
+      {
+        "short_name": "Chapter 89",
+        "full_title": "Chapter 89: Memories of Snow",
+        "order": 4089
+      },
+      {
+        "short_name": "Chapter 90",
+        "full_title": "Chapter 90: –I’m Sorry",
+        "order": 4090
+      },
+      {
+        "short_name": "Chapter 91",
+        "full_title": "Chapter 91: False Sleep",
+        "order": 4091
+      },
+      {
+        "short_name": "Chapter 92",
+        "full_title": "Chapter 92: A Lie",
+        "order": 4092
+      },
+      {
+        "short_name": "Chapter 93",
+        "full_title": "Chapter 93: Mutual Proposals",
+        "order": 4093
+      },
+      {
+        "short_name": "Chapter 94",
+        "full_title": "Chapter 94: Left Behind",
+        "order": 4094
+      },
+      {
+        "short_name": "Chapter 95",
+        "full_title": "Chapter 95: sigma",
+        "order": 4095
+      },
+      {
+        "short_name": "Chapter 96",
+        "full_title": "Chapter 96: Red Drawn at the Lips",
+        "order": 4096
+      },
+      {
+        "short_name": "Chapter 97",
+        "full_title": "Chapter 97: Before the Dawn",
+        "order": 4097
+      },
+      {
+        "short_name": "Chapter 98",
+        "full_title": "Chapter 98: A Bed Lost of Warmth",
+        "order": 4098
+      },
+      {
+        "short_name": "Chapter 99",
+        "full_title": "Chapter 99: Alone in a Confined Space",
+        "order": 4099
+      },
+      {
+        "short_name": "Chapter 100",
+        "full_title": "Chapter 100: Memories Buried in Dust",
+        "order": 4100
+      },
+      {
+        "short_name": "Chapter 101",
+        "full_title": "Chapter 101: Theta Chapter 1",
+        "order": 4101
+      },
+      {
+        "short_name": "Chapter 102",
+        "full_title": "Chapter 102: Recollections Absent in Memory",
+        "order": 4102
+      },
+      {
+        "short_name": "Chapter 103",
+        "full_title": "Chapter 103: Start of Sanctuary, Start of Destruction",
+        "order": 4103
+      },
+      {
+        "short_name": "Chapter 104",
+        "full_title": "Chapter 104: Theta Chapter 2",
+        "order": 4104
+      },
+      {
+        "short_name": "Chapter 105",
+        "full_title": "Chapter 105: The Merchant’s Trap",
+        "order": 4105
+      },
+      {
+        "short_name": "Chapter 106",
+        "full_title": "Chapter 106: Otto Suwen",
+        "order": 4106
+      },
+      {
+        "short_name": "Chapter 107",
+        "full_title": "Chapter 107: With the Final Trap,",
+        "order": 4107
+      },
+      {
+        "short_name": "Chapter 108",
+        "full_title": "Chapter 108: A Man of Only Good Timing",
+        "order": 4108
+      },
+      {
+        "short_name": "Chapter 109",
+        "full_title": "Chapter 109: Misstep",
+        "order": 4109
+      },
+      {
+        "short_name": "Chapter 110",
+        "full_title": "Chapter 110: Reason to Believe",
+        "order": 4110
+      },
+      {
+        "short_name": "Chapter 111",
+        "full_title": "Chapter 111: Garfiel’s Barrier",
+        "order": 4111
+      },
+      {
+        "short_name": "Chapter 112",
+        "full_title": "Chapter 112: The Instinct to Reject Weakness",
+        "order": 4112
+      },
+      {
+        "short_name": "Chapter 113",
+        "full_title": "Chapter 113: Jewels never Come From The Solitary Quene",
+        "order": 4113
+      },
+      {
+        "short_name": "Chapter 114",
+        "full_title": "Chapter 114: Lies into Wishes",
+        "order": 4114
+      },
+      {
+        "short_name": "Chapter 115",
+        "full_title": "Chapter 115: You Are Never A Match For The Girl From Your Youth",
+        "order": 4115
+      },
+      {
+        "short_name": "Chapter 116",
+        "full_title": "Chapter 116: With Grandmother, With Mother, With Sister; As Grandson, As Son, As Brother",
+        "order": 4116
+      },
+      {
+        "short_name": "Chapter 117",
+        "full_title": "Chapter 117: Love Letters",
+        "order": 4117
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "KING SELECTION: First Contact After",
+        "full_title": "KING SELECTION: First Contact After",
+        "slug": "king-selection-first-contact-after"
+      },
+      {
+        "short_name": "Once Upon a Time in Astrea After",
+        "full_title": "Once Upon a Time in Astrea After",
+        "slug": "once-upon-a-time-in-astrea-after"
+      },
+      {
+        "short_name": "KING SELECTION: First Contact Part 1",
+        "full_title": "KING SELECTION: First Contact Part 1",
+        "slug": "king-selection-first-contact-part-1"
+      },
+      {
+        "short_name": "KING SELECTION: First Contact Part 2",
+        "full_title": "KING SELECTION: First Contact Part 2",
+        "slug": "king-selection-first-contact-part-2"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_First_Chronicle"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Second_Chronicle"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Third_Chronicle"
+      },
+      {
+        "short_name": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "full_title": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Shadows_of_Conspiracy_Part"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "full_title": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "slug": "Provisional_Rem_s_Paranoia___A_Metal_Bat_for_an_Oni"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "full_title": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Ailment"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "full_title": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Empty_Words"
+      },
+      {
+        "short_name": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "full_title": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "slug": "Provisional_Rem_s_Paranoia___Even_Oni_Shed_Tears"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "full_title": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "slug": "Provisional_Rem_s_Paranoia___Laundry__While_the_Oni_Are_Away"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "full_title": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "slug": "Provisional_Rem_s_Paranoia___Like_Holding_the_Oni_by_the_Neck"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "full_title": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "slug": "Provisional_Rem_s_Paranoia___There_Are_No_Oni_Around_the_World"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "full_title": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "slug": "Provisional_Rem_s_Paranoia___Whether_Oni_or_Snakes_Live_There"
+      },
+      {
+        "short_name": "Once Upon a Time in Astrea",
+        "full_title": "Once Upon a Time in Astrea",
+        "slug": "Once_Upon_a_Time_in_Astrea"
+      }
+    ]
+  },
+  "14": {
+    "volume_number": 14,
+    "volume_title": "Re:Zero Light Novel Volume 14",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Chapter 118",
+        "full_title": "Chapter 118: The Day Alpha Orionis Smiled",
+        "order": 4118
+      },
+      {
+        "short_name": "Chapter 119",
+        "full_title": "Chapter 119: Back Then, Even Now, Love Unchanging",
+        "order": 4119
+      },
+      {
+        "short_name": "Chapter 120",
+        "full_title": "Chapter 120: Elior Forest, Glaciated Evermore",
+        "order": 4120
+      },
+      {
+        "short_name": "Chapter 121",
+        "full_title": "Chapter 121: Help Him",
+        "order": 4121
+      },
+      {
+        "short_name": "Chapter 122",
+        "full_title": "Chapter 122: Booming Reunion",
+        "order": 4122
+      },
+      {
+        "short_name": "Chapter 123A",
+        "full_title": "Chapter 123A: Guthunder vs The Shield of Sanctuary",
+        "order": 4123
+      },
+      {
+        "short_name": "Chapter 123B",
+        "full_title": "Chapter 123B: Happiness Reflected on the Water",
+        "order": 4124
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Elsa and Meili: Assassin Sisters Diary KILL 3",
+        "full_title": "Elsa and Meili: Assassin Sisters Diary KILL 3",
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_3"
+      },
+      {
+        "short_name": "Elior Forest Team, Waiting for the Thaw",
+        "full_title": "Elior Forest Team, Waiting for the Thaw",
+        "slug": "Elior_Forest_Team__Waiting_for_the_Thaw"
+      },
+      {
+        "short_name": "Kremaldy Forest Team, Days Forever Lost",
+        "full_title": "Kremaldy Forest Team, Days Forever Lost",
+        "slug": "Kremaldy_Forest_Team__Days_Forever_Lost"
+      }
+    ]
+  },
+  "15": {
+    "volume_number": 15,
+    "volume_title": "Re:Zero Light Novel Volume 15",
+    "arc_number": 4,
+    "arc_title": "Everlasting Contract",
+    "chapters": [
+      {
+        "short_name": "Chapter 124",
+        "full_title": "Chapter 124: Listen Up, Stupid",
+        "order": 4125
+      },
+      {
+        "short_name": "Chapter 125",
+        "full_title": "Chapter 125: The Roswaal Mansion Battle",
+        "order": 4126
+      },
+      {
+        "short_name": "Chapter 126",
+        "full_title": "Chapter 126: Attack of Guililaw, Ebony King of the Woodlands!",
+        "order": 4127
+      },
+      {
+        "short_name": "Chapter 127",
+        "full_title": "Chapter 127: The Final Day of Roswaal Mansion",
+        "order": 4128
+      },
+      {
+        "short_name": "Chapter 128",
+        "full_title": "Chapter 128: Love You to Your Blood and Guts",
+        "order": 4129
+      },
+      {
+        "short_name": "Chapter 129",
+        "full_title": "Chapter 129: -Choose Me",
+        "order": 4130
+      },
+      {
+        "short_name": "Chapter 124B",
+        "full_title": "Chapter 124B: You Reflected in the Mirror",
+        "order": 4131
+      },
+      {
+        "short_name": "Chapter 125B",
+        "full_title": "Chapter 125B: Starting as Revenge",
+        "order": 4132
+      },
+      {
+        "short_name": "Chapter 126B",
+        "full_title": "Chapter 126B: We’ll Next Meet at a Tea Party",
+        "order": 4133
+      },
+      {
+        "short_name": "Chapter 127B",
+        "full_title": "Chapter 127B: Never Quit",
+        "order": 4134
+      },
+      {
+        "short_name": "Chapter 130",
+        "full_title": "Chapter 130: Faces in the Snow",
+        "order": 4135
+      },
+      {
+        "short_name": "Interlude 3",
+        "full_title": "Interlude: To Each Their Concession",
+        "order": 4136
+      },
+      {
+        "short_name": "Interlude 3",
+        "full_title": "Interlude: Emilia Faction • Warlock • Spirit • Spiritualist",
+        "order": 4137
+      },
+      {
+        "short_name": "蛇足",
+        "full_title": "Appendix: Advent",
+        "order": 4138
+      },
+      {
+        "short_name": "Extra 1",
+        "full_title": "One Day II - Chapter 1: The Relationship of These Sisters",
+        "order": 4139
+      },
+      {
+        "short_name": "Extra 2",
+        "full_title": "One Day II - Chapter 2: Young Souls and Watcher",
+        "order": 4140
+      },
+      {
+        "short_name": "Extra 3",
+        "full_title": "One Day II - Chapter 3: Pretty Girl, Pretty Lady, Pretty Granny",
+        "order": 4141
+      },
+      {
+        "short_name": "Extra 4",
+        "full_title": "One Day II - Chapter 4: Birth of the Emilia Faction Internal Affairs Minister",
+        "order": 4142
+      },
+      {
+        "short_name": "Extra 5",
+        "full_title": "One Day II - Chapter 5: Annerose’s Trap & Brother-Sister Relations",
+        "order": 4143
+      },
+      {
+        "short_name": "Extra 6",
+        "full_title": "One Day II - Chapter 6: Just One More Left",
+        "order": 4144
+      },
+      {
+        "short_name": "Extra 〆",
+        "full_title": "One Day II - Final Chapter: A Nonsense Dance, Under the Moonlight",
+        "order": 4145
+      },
+      {
+        "short_name": "Special Part 1",
+        "full_title": "Special Part One: Intersecting Hopes",
+        "order": 4146
+      },
+      {
+        "short_name": "Special Part 2",
+        "full_title": "Special Part Two: The Day Before the Election",
+        "order": 4147
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Elsa and Meili: Assassin Sisters Diary KILL 4",
+        "full_title": "Elsa and Meili: Assassin Sisters Diary KILL 4",
+        "slug": "Elsa_and_Meili__Assassin_Sisters_Diary_KILL_4"
+      },
+      {
+        "short_name": "The Emilia Camp's Great Evaluation Meeting",
+        "full_title": "The Emilia Camp's Great Evaluation Meeting",
+        "slug": "The_Emilia_Camp_s_Great_Evaluation_Meeting"
+      },
+      {
+        "short_name": "Witch's After Tea Party",
+        "full_title": "Witch's After Tea Party",
+        "slug": "Witch_s_After_Tea_Party"
+      },
+      {
+        "short_name": "Re:Zero Prequel: Loving the Days Gone By",
+        "full_title": "Re:Zero Prequel: Loving the Days Gone By",
+        "slug": "Re_Zero_Prequel__Loving_the_Days_Gone_By"
+      },
+      {
+        "short_name": "Re:Zero Prequel: Apocalypse Girls",
+        "full_title": "Re:Zero Prequel: Apocalypse Girls",
+        "slug": "Re_Zero_Prequel__Apocalypse_Girls"
+      },
+      {
+        "short_name": "My Fair Bad Lady",
+        "full_title": "My Fair Bad Lady",
+        "slug": "My_Fair_Bad_Lady"
+      },
+      {
+        "short_name": "The World Petra Saw",
+        "full_title": "The World Petra Saw",
+        "slug": "The_World_Petra_Saw"
+      },
+      {
+        "short_name": "The Loving World Petra Saw",
+        "full_title": "The Loving World Petra Saw",
+        "slug": "The_Loving_World_Petra_Saw"
+      },
+      {
+        "short_name": "Rem's Very Ordinary Happy Day",
+        "full_title": "Rem's Very Ordinary Happy Day",
+        "slug": "Rem_s_Very_Ordinary_Happy_Day"
+      },
+      {
+        "short_name": "Kararagi Girl Meets Cats Part 1",
+        "full_title": "Kararagi Girl Meets Cats Part 1",
+        "slug": "Kararagi_Girl_Meets_Cats_Part_1"
+      },
+      {
+        "short_name": "Kararagi Girl Meets Cats Part 2",
+        "full_title": "Kararagi Girl Meets Cats Part 2",
+        "slug": "Kararagi_Girl_Meets_Cats_Part_2"
+      },
+      {
+        "short_name": "Sunlight on the Water",
+        "full_title": "Sunlight on the Water",
+        "slug": "Sunlight_on_the_Water"
+      },
+      {
+        "short_name": "Witch's After Tea Party / Omega in Wonderland Part 1",
+        "full_title": "Witch's After Tea Party / Omega in Wonderland Part 1",
+        "slug": "Witch_s_After_Tea_Party___Omega_in_Wonderland_Part_1"
+      },
+      {
+        "short_name": "Witch's After Tea Party / Omega in Wonderland Part 2",
+        "full_title": "Witch's After Tea Party / Omega in Wonderland Part 2",
+        "slug": "Witch_s_After_Tea_Party___Omega_in_Wonderland_Part_2"
+      },
+      {
+        "short_name": "Witch's After Tea Party / Omega in Wonderland Part 3",
+        "full_title": "Witch's After Tea Party / Omega in Wonderland Part 3",
+        "slug": "Witch_s_After_Tea_Party___Omega_in_Wonderland_Part_3"
+      },
+      {
+        "short_name": "Red Snowfall on the Orcos Domain Part 1",
+        "full_title": "Red Snowfall on the Orcos Domain Part 1",
+        "slug": "Red_Snowfall_on_the_Orcos_Domain_Part_1"
+      },
+      {
+        "short_name": "Red Snowfall on the Orcos Domain Part 2",
+        "full_title": "Red Snowfall on the Orcos Domain Part 2",
+        "slug": "Red_Snowfall_on_the_Orcos_Domain_Part_2"
+      },
+      {
+        "short_name": "Re:IF Kasaneru (LN Greed IF)",
+        "full_title": "Re:IF Kasaneru (LN Greed IF)",
+        "slug": "Re_IF_Kasaneru__LN_Greed_IF_"
+      },
+      {
+        "short_name": "Elegant Lesson",
+        "full_title": "Elegant Lesson",
+        "slug": "Elegant_Lesson"
+      },
+      {
+        "short_name": "Elegant Lesson After",
+        "full_title": "Elegant Lesson After",
+        "slug": "Elegant_Lesson_After"
+      },
+      {
+        "short_name": "Emilia's Happy Diary",
+        "full_title": "Emilia's Happy Diary",
+        "slug": "Emilia_s_Happy_Diary"
+      },
+      {
+        "short_name": "An Ordinary Day",
+        "full_title": "An Ordinary Day",
+        "slug": "An_Ordinary_Day"
+      },
+      {
+        "short_name": "Malice Before The Theatre",
+        "full_title": "Malice Before The Theatre",
+        "slug": "Malice_Before_The_Theatre"
+      },
+      {
+        "short_name": "Twinkle Twinkle Little Star",
+        "full_title": "Twinkle Twinkle Little Star",
+        "slug": "Twinkle_Twinkle_Little_Star"
+      },
+      {
+        "short_name": "KING SELECTION: First Contact Part 1",
+        "full_title": "KING SELECTION: First Contact Part 1",
+        "slug": "king-selection-first-contact-part-1"
+      },
+      {
+        "short_name": "KING SELECTION: First Contact Part 2",
+        "full_title": "KING SELECTION: First Contact Part 2",
+        "slug": "king-selection-first-contact-part-2"
+      }
+    ]
+  },
+  "16": {
+    "volume_number": 16,
+    "volume_title": "Re:Zero Light Novel Volume 16",
+    "arc_number": 5,
+    "arc_title": "Stars What Make History",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: It Always Starts With A Visitor",
+        "order": 5001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Pedigree of the Poseur",
+        "order": 5002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: To Each Their Perspective",
+        "order": 5003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: On The Road",
+        "order": 5004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: The Water Gate City Pristella",
+        "order": 5005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: Two Spirit Knights, Two Greedy Merchants, and One Selfless Angel",
+        "order": 5006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: The Sinful Man Sets Sail",
+        "order": 5007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: Traveling With Seasickness",
+        "order": 5008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: The Value of A Songstress",
+        "order": 5009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: The Way of the City of Water",
+        "order": 5010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: A Surprising Reunion, A Fated Reunion, and an Unintended Reunion",
+        "order": 5011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Crushing Atmosphere of the Tea Room",
+        "order": 5012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: Peaceful Dinner",
+        "order": 5013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: The Sword Demon Under the Moon",
+        "order": 5014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: A Deafening Silence",
+        "order": 5015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: Uninvited Guests",
+        "order": 5016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: That Ever Present Armor",
+        "order": 5017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: A Time for Song and Dance",
+        "order": 5018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: Theatre of Malice",
+        "order": 5019
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Priscilla's Cheers for Me, Drunk Father Part",
+        "full_title": "Priscilla's Cheers for Me, Drunk Father Part",
+        "slug": "Priscilla_s_Cheers_for_Me__Drunk_Father_Part"
+      },
+      {
+        "short_name": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "full_title": "Mimi Pearlbaton's Chomp of Love and Passion",
+        "slug": "Mimi_Pearlbaton_s_Chomp_of_Love_and_Passion"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 1",
+        "full_title": "Petra's Emilia Camp Struggle Page 1",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_1"
+      },
+      {
+        "short_name": "Re:Zero Ex: Virtuousness Before the Theater",
+        "full_title": "Re:Zero Ex: Virtuousness Before the Theater",
+        "slug": "Re_Zero_Ex__Virtuousness_Before_the_Theater"
+      }
+    ]
+  },
+  "17": {
+    "volume_number": 17,
+    "volume_title": "Re:Zero Light Novel Volume 17",
+    "arc_number": 5,
+    "arc_title": "Stars What Make History",
+    "chapters": [
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: Shared Empathy",
+        "order": 5020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: Optimal Solution",
+        "order": 5021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: A Casual Response",
+        "order": 5022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: Disrupted Situation",
+        "order": 5023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: Resolution of Ice and Fire",
+        "order": 5024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: Leo’s Theatre",
+        "order": 5025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: Spear of Love",
+        "order": 5026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: Noise",
+        "order": 5027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: A Strategy Meeting Covered in Wounds",
+        "order": 5028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: Gorgeous Tiger",
+        "order": 5029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: Tiger and Cat Under the Moon",
+        "order": 5030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: The Cost of A Mistake",
+        "order": 5031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: The City Hall Raiders’ Conference",
+        "order": 5032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: Stratagem on the City Hall",
+        "order": 5033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: Chaotic Duel",
+        "order": 5034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: Ambushes and Surprises",
+        "order": 5035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: The Beginning and Conclusion of Love",
+        "order": 5036
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 1",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_1"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Encyclopedia"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 2",
+        "full_title": "Petra's Emilia Camp Struggle Page 2",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_2"
+      }
+    ]
+  },
+  "18": {
+    "volume_number": 18,
+    "volume_title": "Re:Zero Light Novel Volume 18",
+    "arc_number": 5,
+    "arc_title": "Stars What Make History",
+    "chapters": [
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: Regroup",
+        "order": 5037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: The Witch Cult’s Proposals",
+        "order": 5038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: Knightliness And The Tardy Man",
+        "order": 5039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: Corrosion of Wrath",
+        "order": 5040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: Heroic Reveries",
+        "order": 5041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: The Newest Hero and The Most Ancient Hero",
+        "order": 5042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: Before The Rendezvous",
+        "order": 5043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: Nothing Left Unsaid",
+        "order": 5044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: An Inescapable Curse",
+        "order": 5045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: A State of Mind",
+        "order": 5046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: Recapturing the City Outpost",
+        "order": 5047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: The Person You Will One Day Fall In Love With",
+        "order": 5048
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 2",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_2"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 3",
+        "full_title": "Petra's Emilia Camp Struggle Page 3",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_3"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Second Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Second Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Second_Encyclopedia"
+      },
+      {
+        "short_name": "Felt-chan's Royal Selection Life from Zero",
+        "full_title": "Felt-chan's Royal Selection Life from Zero",
+        "slug": "Felt-chan_s_Royal_Selection_Life_from_Zero"
+      },
+      {
+        "short_name": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 1",
+        "full_title": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 1",
+        "slug": "Royal_Selection_Life_from_Zero__The_Golden_Lion_and_the_Sword_Saint_Part_1"
+      },
+      {
+        "short_name": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 2",
+        "full_title": "Royal Selection Life from Zero: The Golden Lion and the Sword Saint Part 2",
+        "slug": "Royal_Selection_Life_from_Zero__The_Golden_Lion_and_the_Sword_Saint_Part_2"
+      },
+      {
+        "short_name": "Pride and Prejudice and Zombies Part 1",
+        "full_title": "Pride and Prejudice and Zombies Part 1",
+        "slug": "Pride_and_Prejudice_and_Zombies_Part_1"
+      },
+      {
+        "short_name": "Pride and Prejudice and Zombies Part 2",
+        "full_title": "Pride and Prejudice and Zombies Part 2",
+        "slug": "Pride_and_Prejudice_and_Zombies_Part_2"
+      },
+      {
+        "short_name": "Otto's Peddling Record of Joy and Sorrow",
+        "full_title": "Otto's Peddling Record of Joy and Sorrow",
+        "slug": "Otto_s_Peddling_Record_of_Joy_and_Sorrow"
+      },
+      {
+        "short_name": "A Foolish Teatime in April",
+        "full_title": "A Foolish Teatime in April",
+        "slug": "A_Foolish_Teatime_in_April"
+      }
+    ]
+  },
+  "19": {
+    "volume_number": 19,
+    "volume_title": "Re:Zero Light Novel Volume 19",
+    "arc_number": 5,
+    "arc_title": "Stars What Make History",
+    "chapters": [
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: Thus Opens the Crusade Against Greed",
+        "order": 5049
+      },
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: The Shackles of Love",
+        "order": 5050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: Malice in Trickery",
+        "order": 5051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: The Stars and Sin Archbishops",
+        "order": 5052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: A City of Strife",
+        "order": 5053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: The Combat Power of Non-Combatants",
+        "order": 5054
+      },
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: The War God’s Challenger",
+        "order": 5055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: Signing of A Divorce",
+        "order": 5056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: Where the Heart Lies",
+        "order": 5057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: ――Faith",
+        "order": 5058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: Regulus Corneas",
+        "order": 5059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": "Chapter 60: One Ending, One Battle",
+        "order": 5060
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 3",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_3"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 4",
+        "full_title": "Petra's Emilia Camp Struggle Page 4",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_4"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Third Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Third Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Third_Encyclopedia"
+      }
+    ]
+  },
+  "20": {
+    "volume_number": 20,
+    "volume_title": "Re:Zero Light Novel Volume 20",
+    "arc_number": 5,
+    "arc_title": "Stars What Make History",
+    "chapters": [
+      {
+        "short_name": "Chapter 61",
+        "full_title": "Chapter 61: Victim of The Territory",
+        "order": 5061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": "Chapter 62: Commend of The Warrior",
+        "order": 5062
+      },
+      {
+        "short_name": "Chapter 63",
+        "full_title": "Chapter 63: The Passion of Liliana Masquerade",
+        "order": 5063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": "Chapter 64: The Despondence of Liliana Masquerade",
+        "order": 5064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": "Chapter 65: The Regret of Liliana Masquerade",
+        "order": 5065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": "Chapter 66: The Stage of Liliana Masquerade",
+        "order": 5066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": "Chapter 67: Liliana Masquerade",
+        "order": 5067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": "Chapter 68: Name Eating Gourmet",
+        "order": 5068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": "Chapter 69: A Repulsive Dinner Banquet",
+        "order": 5069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": "Chapter 70: Eclipsing",
+        "order": 5070
+      },
+      {
+        "short_name": "Chapter 71",
+        "full_title": "Chapter 71: Sword Demon VS Former Sword Saint",
+        "order": 5071
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": "Chapter 72: Sword Saint VS Previous Generation Sword Saint",
+        "order": 5072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": "Chapter 73: Thearesia van Astrea",
+        "order": 5073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": "Chapter 74: Fruits of the Battle For Pristella 1",
+        "order": 5074
+      },
+      {
+        "short_name": "Chapter 75",
+        "full_title": "Chapter 75: Fruits of the Battle For Pristella 2",
+        "order": 5075
+      },
+      {
+        "short_name": "Chapter 76",
+        "full_title": "Chapter 76: Fruits of the Battle For Pristella 3",
+        "order": 5076
+      },
+      {
+        "short_name": "Chapter 77",
+        "full_title": "Chapter 77: A Nameless Knight",
+        "order": 5077
+      },
+      {
+        "short_name": "Chapter 78",
+        "full_title": "Chapter 78: The Remaining Ripples in the Watergate City",
+        "order": 5078
+      },
+      {
+        "short_name": "Chapter 79",
+        "full_title": "Chapter 79: The Sage’s Watchtower",
+        "order": 5079
+      },
+      {
+        "short_name": "Chapter 80",
+        "full_title": "Chapter 80: Leaving Behind Ripples on the Water’s Surface",
+        "order": 5080
+      },
+      {
+        "short_name": "Chapter 81",
+        "full_title": "Chapter 81: Those Who Fill the Vessel of Greed",
+        "order": 5081
+      },
+      {
+        "short_name": "Interlude 1",
+        "full_title": "Interlude I: The Couple’s Requirements",
+        "order": 5081.1
+      },
+      {
+        "short_name": "Interlude 2",
+        "full_title": "Interlude II: Unfulfilled Talent",
+        "order": 5081.2
+      },
+      {
+        "short_name": "Interlude 3",
+        "full_title": "Interlude III: Name of Warmth",
+        "order": 5081.3
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "full_title": "Otto Suwen's Internal Affairs Struggle Line 4",
+        "slug": "Otto_Suwen_s_Internal_Affairs_Struggle_Line_4"
+      },
+      {
+        "short_name": "Petra's Emilia Camp Struggle Page 5",
+        "full_title": "Petra's Emilia Camp Struggle Page 5",
+        "slug": "Petra_s_Emilia_Camp_Struggle_Page_5"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "full_title": "Joshua Juukulius's Careful Fourth Encyclopedia",
+        "slug": "Joshua_Juukulius_s_Careful_Fourth_Encyclopedia"
+      },
+      {
+        "short_name": "Royal Selection Prequel: The Successor of Blue Part 1",
+        "full_title": "Royal Selection Prequel: The Successor of Blue Part 1",
+        "slug": "Royal_Selection_Prequel__The_Successor_of_Blue_Part_1"
+      },
+      {
+        "short_name": "Royal Selection Prequel: The Successor of Blue Part 2",
+        "full_title": "Royal Selection Prequel: The Successor of Blue Part 2",
+        "slug": "Royal_Selection_Prequel__The_Successor_of_Blue_Part_2"
+      },
+      {
+        "short_name": "Kararagi Girl & Cat's Eye Part 1",
+        "full_title": "Kararagi Girl & Cat's Eye Part 1",
+        "slug": "Kararagi_Girl___Cat_s_Eye_Part_1"
+      },
+      {
+        "short_name": "Kararagi Girl & Cat's Eye Part 2",
+        "full_title": "Kararagi Girl & Cat's Eye Part 2",
+        "slug": "Kararagi_Girl___Cat_s_Eye_Part_2"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Earth Spider Episode Part 1",
+        "full_title": "The Three Idiots Set Out! Earth Spider Episode Part 1",
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_1"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Earth Spider Episode Part 2",
+        "full_title": "The Three Idiots Set Out! Earth Spider Episode Part 2",
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_2"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Earth Spider Episode Part 3",
+        "full_title": "The Three Idiots Set Out! Earth Spider Episode Part 3",
+        "slug": "The_Three_Idiots_Set_Out__Earth_Spider_Episode_Part_3"
+      }
+    ]
+  },
+  "21": {
+    "volume_number": 21,
+    "volume_title": "Re:Zero Light Novel Volume 21",
+    "arc_number": 6,
+    "arc_title": "Hall of Memories",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: The Dragon Carriage’s Way Back",
+        "order": 6001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: His Way of Providing a Warm Welcome",
+        "order": 6002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: A Little Girl’s Cell",
+        "order": 6003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: The Reason to Bring You Out",
+        "order": 6004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: To Each Their Unease",
+        "order": 6005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: The Juukulius Inscription",
+        "order": 6006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: Aim for the Sand Sea",
+        "order": 6007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: Baptism of The Sand Dunes",
+        "order": 6008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: Break Through Sand Time",
+        "order": 6009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: As if a Flash",
+        "order": 6010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: The Audible Tearful Voice",
+        "order": 6011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Baptism of the Watchtower",
+        "order": 6012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: Ridicule of the Sands",
+        "order": 6013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Faith Built upon the Sand",
+        "order": 6014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Scattered to the Sand",
+        "order": 6015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: Chewed Remains",
+        "order": 6016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: The King of the Sand Sea",
+        "order": 6017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: The Keeper of the Sand Tower",
+        "order": 6018
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal"
+      },
+      {
+        "short_name": "Beatrice's Everyone is Bothersome, I Suppose",
+        "full_title": "Beatrice's Everyone is Bothersome, I Suppose",
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose"
+      },
+      {
+        "short_name": "Julius Juukulius's Promise-Keeping Notebook I",
+        "full_title": "Julius Juukulius's Promise-Keeping Notebook I",
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_I"
+      },
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 2",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 2",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_2"
+      },
+      {
+        "short_name": "Beatrice's Everyone is Bothersome, I Suppose!",
+        "full_title": "Beatrice's Everyone is Bothersome, I Suppose!",
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose_"
+      },
+      {
+        "short_name": "Julius Juukulius's Promise-Keeping Notebook II",
+        "full_title": "Julius Juukulius's Promise-Keeping Notebook II",
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_II"
+      },
+      {
+        "short_name": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 1",
+        "full_title": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 1",
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_1"
+      },
+      {
+        "short_name": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 2",
+        "full_title": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 2",
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_2"
+      },
+      {
+        "short_name": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 3",
+        "full_title": "Royal Selection Prequel, Imperial Diplomacy of Bloodshed Part 3",
+        "slug": "Royal_Selection_Prequel__Imperial_Diplomacy_of_Bloodshed_Part_3"
+      },
+      {
+        "short_name": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 1",
+        "full_title": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 1",
+        "slug": "Royal_Selection_Prequel__The_Silver_Flower_Dance_of_the_Sword_Saint_and_the_Lightning_Part_1"
+      },
+      {
+        "short_name": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 2",
+        "full_title": "Royal Selection Prequel, The Silver Flower Dance of the Sword Saint and the Lightning Part 2",
+        "slug": "Royal_Selection_Prequel__The_Silver_Flower_Dance_of_the_Sword_Saint_and_the_Lightning_Part_2"
+      }
+    ]
+  },
+  "22": {
+    "volume_number": 22,
+    "volume_title": "Re:Zero Light Novel Volume 22",
+    "arc_number": 6,
+    "arc_title": "Hall of Memories",
+    "chapters": [
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: The Sage’s Whereabouts",
+        "order": 6019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: Shaula ≠ Sage = Flugel",
+        "order": 6020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: The Monolith Challenge",
+        "order": 6021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: The Asterism of The White Starry Sky",
+        "order": 6022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: The Third Floor Library, Taygeta Review",
+        "order": 6023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: The Wicked Examiner",
+        "order": 6024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: The Man who waits on the Second Floor, Electra",
+        "order": 6025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: Stick Swinger",
+        "order": 6026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: Electra’s Wall",
+        "order": 6027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: Julius Juukulius",
+        "order": 6028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: Loser",
+        "order": 6029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: The Second Floor’s Capture Strategy Post-Mortem",
+        "order": 6030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: An Encouragement of Cooperation in the Tower",
+        "order": 6031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: Just Who",
+        "order": 6032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: ■■■・■■■",
+        "order": 6033
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 3",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 3",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_3"
+      },
+      {
+        "short_name": "Beatrice's Everyone is Bothersome, I Suppose! In Fact!",
+        "full_title": "Beatrice's Everyone is Bothersome, I Suppose! In Fact!",
+        "slug": "Beatrice_s_Everyone_is_Bothersome__I_Suppose__In_Fact_"
+      },
+      {
+        "short_name": "Julius Juukulius's Promise-Keeping Notebook III",
+        "full_title": "Julius Juukulius's Promise-Keeping Notebook III",
+        "slug": "Julius_Juukulius_s_Promise-Keeping_Notebook_III"
+      }
+    ]
+  },
+  "23": {
+    "volume_number": 23,
+    "volume_title": "Re:Zero Light Novel Volume 23",
+    "arc_number": 6,
+    "arc_title": "Hall of Memories",
+    "chapters": [
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: Coming out of the Convenience Store, There Was a Wondrous World",
+        "order": 6034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: Thin Ice Relations",
+        "order": 6035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: A Place of Relief",
+        "order": 6036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: A Papier-Mâché’s Dream",
+        "order": 6037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: Who Are You",
+        "order": 6038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: Ruins",
+        "order": 6039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: Abandoned by the Stars",
+        "order": 6040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: The Scent of Peace",
+        "order": 6041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: The Tower of the Dead",
+        "order": 6042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: The Tower of the Living",
+        "order": 6043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: Medal of Blood",
+        "order": 6044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: Embrace of The Guilty",
+        "order": 6045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: Meili Portroute",
+        "order": 6046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: I Won’t Forgive",
+        "order": 6047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: Murder Becomes a Habit",
+        "order": 6048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: To You, The Worthless Excuse",
+        "order": 6049
+      },
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: To You, The Absolutely Worthless Excuse",
+        "order": 6050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: Tower of The Living PART 2",
+        "order": 6051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: God, Please Forgive Me",
+        "order": 6052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: A Voice Chimed",
+        "order": 6053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: Re: Starting Life in a Different World from Zero",
+        "order": 6054
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 4",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 4",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_4"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity First Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_First_Chronicle"
+      },
+      {
+        "short_name": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "full_title": "Priscilla-sama's Cheers for Me, Shadows of Conspiracy Part",
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Shadows_of_Conspiracy_Part"
+      },
+      {
+        "short_name": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 1",
+        "full_title": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 1",
+        "slug": "The_Oni_Sisters_of_the_Hidden_Village_Ex__Blessing_Day_Part_1"
+      },
+      {
+        "short_name": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 2",
+        "full_title": "The Oni Sisters of the Hidden Village Ex: Blessing Day Part 2",
+        "slug": "The_Oni_Sisters_of_the_Hidden_Village_Ex__Blessing_Day_Part_2"
+      },
+      {
+        "short_name": "Witch's After Tea Party / Requirements to be a Witch",
+        "full_title": "Witch's After Tea Party / Requirements to be a Witch",
+        "slug": "Witch_s_After_Tea_Party___Requirements_to_be_a_Witch"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 1",
+        "full_title": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 1",
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_1"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 2",
+        "full_title": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 2",
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_2"
+      },
+      {
+        "short_name": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 3",
+        "full_title": "The Three Idiots Set Out! Cursed Goddess Statue Episode Part 3",
+        "slug": "The_Three_Idiots_Set_Out__Cursed_Goddess_Statue_Episode_Part_3"
+      },
+      {
+        "short_name": "Witch's After Tea Party / Witches' Evaluation Meeting",
+        "full_title": "Witch's After Tea Party / Witches' Evaluation Meeting",
+        "slug": "Witch_s_After_Tea_Party___Witches__Evaluation_Meeting"
+      }
+    ]
+  },
+  "24": {
+    "volume_number": 24,
+    "volume_title": "Re:Zero Light Novel Volume 24",
+    "arc_number": 6,
+    "arc_title": "Hall of Memories",
+    "chapters": [
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: You Who Awaits The Snowmelt",
+        "order": 6055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: Talking About What Awaits",
+        "order": 6056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: Let’s Disregard It For Now",
+        "order": 6057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: That is That, This is This",
+        "order": 6058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: What Smiles in the White World",
+        "order": 6059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": "Chapter 60: A Single Spot of Sunshine",
+        "order": 6060
+      },
+      {
+        "short_name": "Chapter 61",
+        "full_title": "Chapter 61: ――Stand Up",
+        "order": 6061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": "Chapter 62: Tremors of Collapse",
+        "order": 6062
+      },
+      {
+        "short_name": "Chapter 63",
+        "full_title": "Chapter 63: Five Obstacles",
+        "order": 6063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": "Chapter 64: The Second Obstacle",
+        "order": 6064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": "Chapter 65: The Second, The Fifth, Followed By",
+        "order": 6065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": "Chapter 66: Second Chance toward the Denouement",
+        "order": 6066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": "Chapter 67: Little King",
+        "order": 6067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": "Chapter 68: The Woman of Scorpius",
+        "order": 6068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": "Chapter 69: The Absurd Iron Hammer of the Sword",
+        "order": 6069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": "Chapter 70: The Earnest Star",
+        "order": 6070
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 5",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 5",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_5"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity Second Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Second_Chronicle"
+      },
+      {
+        "short_name": "Priscilla-sama's Cheers for Me, Declaration of War Part",
+        "full_title": "Priscilla-sama's Cheers for Me, Declaration of War Part",
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Declaration_of_War_Part"
+      }
+    ]
+  },
+  "25": {
+    "volume_number": 25,
+    "volume_title": "Re:Zero Light Novel Volume 25",
+    "arc_number": 6,
+    "arc_title": "Hall of Memories",
+    "chapters": [
+      {
+        "short_name": "Chapter 71",
+        "full_title": "Chapter 71: Count One",
+        "order": 6071
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": "Chapter 72: ■■ ■",
+        "order": 6072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": "Chapter 73: \"Natsuki Subaru\" ",
+        "order": 6073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": "Chapter 74: Natsuki Subaru",
+        "order": 6074
+      },
+      {
+        "short_name": "Chapter 75",
+        "full_title": "Chapter 75: Louis Arneb",
+        "order": 6075
+      },
+      {
+        "short_name": "Chapter 76",
+        "full_title": "Chapter 76: The Hell Bearing the Name of Oneself",
+        "order": 6076
+      },
+      {
+        "short_name": "Chapter 77",
+        "full_title": "Chapter 77: The Beacon of Counterattack",
+        "order": 6077
+      },
+      {
+        "short_name": "Chapter 78",
+        "full_title": "Chapter 78: Four Corners",
+        "order": 6078
+      },
+      {
+        "short_name": "Chapter 79",
+        "full_title": "Chapter 79: READY STEADY GO",
+        "order": 6079
+      },
+      {
+        "short_name": "Chapter 80",
+        "full_title": "Chapter 80: Death of the Mind",
+        "order": 6080
+      },
+      {
+        "short_name": "Chapter 81",
+        "full_title": "Chapter 81: Pleased to Meet You",
+        "order": 6081
+      },
+      {
+        "short_name": "Chapter 82",
+        "full_title": "Chapter 82: Shackle Accompanying Battle",
+        "order": 6082
+      },
+      {
+        "short_name": "Chapter 83",
+        "full_title": "Chapter 83: Ram",
+        "order": 6083
+      },
+      {
+        "short_name": "Chapter 84",
+        "full_title": "Chapter 84: Heave-Ho! Heave-Ho!",
+        "order": 6084
+      },
+      {
+        "short_name": "Chapter 85",
+        "full_title": "Chapter 85: Good Loser",
+        "order": 6085
+      },
+      {
+        "short_name": "Chapter 86",
+        "full_title": "Chapter 86: Conversing Of What Yesterday Held",
+        "order": 6086
+      },
+      {
+        "short_name": "Chapter 87",
+        "full_title": "Chapter 87: Distant Regard",
+        "order": 6087
+      },
+      {
+        "short_name": "Chapter 88",
+        "full_title": "Chapter 88: I ask thy Will ",
+        "order": 6088
+      },
+      {
+        "short_name": "Chapter 89",
+        "full_title": "Chapter 89: Shaula",
+        "order": 6089
+      },
+      {
+        "short_name": "Chapter 90",
+        "full_title": "Chapter 90: Hero",
+        "order": 6090
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 6",
+        "full_title": "Those Remaining in the Watergate City, Priestella Reconstruction Journal / Number 6",
+        "slug": "Those_Remaining_in_the_Watergate_City__Priestella_Reconstruction_Journal___Number_6"
+      },
+      {
+        "short_name": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "full_title": "The Golden Lion and The Sword Saint: The Lion's Ferocity Third Chronicle",
+        "slug": "The_Golden_Lion_and_The_Sword_Saint__The_Lion_s_Ferocity_Third_Chronicle"
+      },
+      {
+        "short_name": "Priscilla-sama's Cheers for Me, Presentiments of Chaos Part",
+        "full_title": "Priscilla-sama's Cheers for Me, Presentiments of Chaos Part",
+        "slug": "Priscilla-sama_s_Cheers_for_Me__Presentiments_of_Chaos_Part"
+      }
+    ]
+  },
+  "26": {
+    "volume_number": 26,
+    "volume_title": "Re:Zero Light Novel Volume 26",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: Baptism",
+        "order": 7001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Animal Tracking",
+        "order": 7002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: VS Rem",
+        "order": 7003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: A Brave Choice",
+        "order": 7004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Being a Man is Tough",
+        "order": 7005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: A Land Faraway in the South",
+        "order": 7006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: Being a Man was Tough",
+        "order": 7007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: Name",
+        "order": 7008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: The Way of the Empire",
+        "order": 7009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: The People of Shudraq",
+        "order": 7010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: The Lifeblood Ritual",
+        "order": 7011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: The Vollachian Empire",
+        "order": 7012
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 1",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 1",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_1"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "full_title": "Provisional Rem's Paranoia / An Oni's Empty Words",
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Empty_Words"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 1",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 1",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_1"
+      }
+    ]
+  },
+  "27": {
+    "volume_number": 27,
+    "volume_title": "Re:Zero Light Novel Volume 27",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: As a Mortal",
+        "order": 7013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Unbridgeable Values",
+        "order": 7014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Those I want to Protect",
+        "order": 7015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: The Situation in the Empire",
+        "order": 7016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: Looming Evil",
+        "order": 7017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: Battle in the Fortress City of Guaral",
+        "order": 7018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: A Vexing Reunion",
+        "order": 7019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: Emperor / Merchant / Natsuki Subaru",
+        "order": 7020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: Zikr Osman",
+        "order": 7021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: The Bloodless Siege Plan",
+        "order": 7022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: Musician Natsumi Schwartz",
+        "order": 7023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: Arrogance",
+        "order": 7024
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 2",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 2",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_2"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "full_title": "Provisional Rem's Paranoia / An Oni's Ailment",
+        "slug": "Provisional_Rem_s_Paranoia___An_Oni_s_Ailment"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 2",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 2",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_2"
+      },
+      {
+        "short_name": "Crimson Afterglow Part 1",
+        "full_title": "Crimson Afterglow Part 1",
+        "slug": "Crimson_Afterglow_Part_1"
+      },
+      {
+        "short_name": "Crimson Afterglow Part 2",
+        "full_title": "Crimson Afterglow Part 2",
+        "slug": "Crimson_Afterglow_Part_2"
+      },
+      {
+        "short_name": "Crimson Afterglow Part 3",
+        "full_title": "Crimson Afterglow Part 3",
+        "slug": "Crimson_Afterglow_Part_3"
+      },
+      {
+        "short_name": "The Sword Wolf of the Scintillating Flame Part 1",
+        "full_title": "The Sword Wolf of the Scintillating Flame Part 1",
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_1"
+      },
+      {
+        "short_name": "The Sword Wolf of the Scintillating Flame Part 2",
+        "full_title": "The Sword Wolf of the Scintillating Flame Part 2",
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_2"
+      },
+      {
+        "short_name": "The Sword Wolf of the Scintillating Flame Part 2.5",
+        "full_title": "The Sword Wolf of the Scintillating Flame Part 2.5",
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_2_5"
+      },
+      {
+        "short_name": "The Sword Wolf of the Scintillating Flame Part 3",
+        "full_title": "The Sword Wolf of the Scintillating Flame Part 3",
+        "slug": "The_Sword_Wolf_of_the_Scintillating_Flame_Part_3"
+      },
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Arakiya",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Arakiya",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Arakiya"
+      },
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Vincent",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Vincent",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Vincent"
+      },
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Priscilla",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Priscilla",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Priscilla"
+      }
+    ]
+  },
+  "28": {
+    "volume_number": 28,
+    "volume_title": "Re:Zero Light Novel Volume 28",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: A Reunion Akin to Scorching Blood",
+        "order": 7025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: A Dancing Roundtable Conference",
+        "order": 7026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: The Haves and the Have-Nots",
+        "order": 7027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: Victory Conditions",
+        "order": 7028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: To Each Their Stance",
+        "order": 7029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: Self-Proclaimed Hero Natsuki Subaru",
+        "order": 7030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: A Talk Between Compatriots",
+        "order": 7031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: The Path Onwards",
+        "order": 7032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: Now, Onto the Journey towards the Demon City",
+        "order": 7033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: A Quarrel in the Carriage",
+        "order": 7034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: A Night for Talking",
+        "order": 7035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: Chaotic Demon City",
+        "order": 7036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: The Lord of the Crimson Lapis Castle",
+        "order": 7037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: A Reward Eight Years in the Making",
+        "order": 7038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: Vicious",
+        "order": 7039
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 3",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 3",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_3"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "full_title": "Provisional Rem's Paranoia / A Metal Bat for an Oni",
+        "slug": "Provisional_Rem_s_Paranoia___A_Metal_Bat_for_an_Oni"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 3",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 3",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_3"
+      }
+    ]
+  },
+  "29": {
+    "volume_number": 29,
+    "volume_title": "Re:Zero Light Novel Volume 29",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: Natchuki Subawu",
+        "order": 7040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: A Chat Over Tea",
+        "order": 7041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: Beast of Ambition",
+        "order": 7042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: Hidden Behind Your Eyelids",
+        "order": 7043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: Shrinking Vision",
+        "order": 7044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: Konkon",
+        "order": 7045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: Childish Recklessness",
+        "order": 7046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: Unperishing ■■",
+        "order": 7047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: Purposes Entangling in the Demon City",
+        "order": 7048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: The Stars Aligned",
+        "order": 7049
+      },
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: A Hole With a Great View",
+        "order": 7050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: The Demon City’s Mistress",
+        "order": 7051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: Love Can’t Be Bequeathed",
+        "order": 7052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: What Lies Beyond the Eleventh Second",
+        "order": 7053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: The Utopia of Chaosflame",
+        "order": 7054
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 4",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 4",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_4"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "full_title": "Provisional Rem's Paranoia / There Are No Oni Around the World",
+        "slug": "Provisional_Rem_s_Paranoia___There_Are_No_Oni_Around_the_World"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 4",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 4",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_4"
+      },
+      {
+        "short_name": "Sword Identity Part 1",
+        "full_title": "Sword Identity Part 1",
+        "slug": "Sword_Identity_Part_1"
+      },
+      {
+        "short_name": "Sword Identity Part 2",
+        "full_title": "Sword Identity Part 2",
+        "slug": "Sword_Identity_Part_2"
+      },
+      {
+        "short_name": "Sword Identity Part 2.5",
+        "full_title": "Sword Identity Part 2.5",
+        "slug": "Sword_Identity_Part_2_5"
+      },
+      {
+        "short_name": "Sword Identity Part 3",
+        "full_title": "Sword Identity Part 3",
+        "slug": "Sword_Identity_Part_3"
+      },
+      {
+        "short_name": "Lugunican Papers Part 1",
+        "full_title": "Lugunican Papers Part 1",
+        "slug": "Lugunican_Papers_Part_1"
+      },
+      {
+        "short_name": "Lugunican Papers Part 2",
+        "full_title": "Lugunican Papers Part 2",
+        "slug": "Lugunican_Papers_Part_2"
+      },
+      {
+        "short_name": "Lugunican Papers Part 3",
+        "full_title": "Lugunican Papers Part 3",
+        "slug": "Lugunican_Papers_Part_3"
+      },
+      {
+        "short_name": "Lugunican Papers Extra",
+        "full_title": "Lugunican Papers Extra",
+        "slug": "Lugunican_Papers_Extra"
+      },
+      {
+        "short_name": "The Scarlet League",
+        "full_title": "The Scarlet League",
+        "slug": "The_Scarlet_League"
+      }
+    ]
+  },
+  "30": {
+    "volume_number": 30,
+    "volume_title": "Re:Zero Light Novel Volume 30",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: The Cacophony of the Demon City",
+        "order": 7055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: The Great Disaster",
+        "order": 7056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: I Can’t Live Wiser",
+        "order": 7057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: Those With No Place to Turn To",
+        "order": 7058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: Taritta Shudraq",
+        "order": 7059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": "Chapter 60: The Planting of a Tumultuous Seedling",
+        "order": 7060
+      },
+      {
+        "short_name": "Chapter 54B",
+        "full_title": "Chapter 54B: Covering the Blue Sky",
+        "order": 7060.1
+      },
+      {
+        "short_name": "Chapter 55B",
+        "full_title": "Chapter 55B: The Cacophony of the Fortress City",
+        "order": 7060.2
+      },
+      {
+        "short_name": "Chapter 56B",
+        "full_title": "Chapter 56B: The Flying Dragon Cataclysm",
+        "order": 7060.3
+      },
+      {
+        "short_name": "Chapter 57B",
+        "full_title": "Chapter 57B: I Don’t Mind Being Called a Moron",
+        "order": 7060.4
+      },
+      {
+        "short_name": "Chapter 58B",
+        "full_title": "Chapter 58B: Those Who Have No Place to Turn To",
+        "order": 7060.5
+      },
+      {
+        "short_name": "Chapter 59B",
+        "full_title": "Chapter 59B: Flop O’Connell",
+        "order": 7060.6
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 5",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 5",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_5"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "full_title": "Provisional Rem's Paranoia / Laundry, While the Oni Are Away",
+        "slug": "Provisional_Rem_s_Paranoia___Laundry__While_the_Oni_Are_Away"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 5",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 5",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_5"
+      }
+    ]
+  },
+  "31": {
+    "volume_number": 31,
+    "volume_title": "Re:Zero Light Novel Volume 31",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 61",
+        "full_title": "Chapter 61: Welcome, to the Gladiator Island!",
+        "order": 7061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": "Chapter 62: The Island’s Order",
+        "order": 7062
+      },
+      {
+        "short_name": "Chapter 63",
+        "full_title": "Chapter 63: Sparka",
+        "order": 7063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": "Chapter 64: Magic Words",
+        "order": 7064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": "Chapter 65: The School Food Fighter",
+        "order": 7065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": "Chapter 66: Hiain Yatz",
+        "order": 7066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": "Chapter 67: Hidden Behind the Molar",
+        "order": 7067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": "Chapter 68: Guidance of the Sword Wolf",
+        "order": 7068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": "Chapter 69: Arriving from the Imperial Capital",
+        "order": 7069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": "Chapter 70: One Thing",
+        "order": 7070
+      },
+      {
+        "short_name": "Chapter 71",
+        "full_title": "Chapter 71: Water",
+        "order": 7071
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": "Chapter 72: Ludicrous Rumors",
+        "order": 7072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": "Chapter 73: Weitz Rogen",
+        "order": 7073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": "Chapter 74: Idra Missanga",
+        "order": 7074
+      },
+      {
+        "short_name": "Chapter 75",
+        "full_title": "Chapter 75: I know",
+        "order": 7075
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 6",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 6",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_6"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "full_title": "Provisional Rem's Paranoia / Whether Oni or Snakes Live There",
+        "slug": "Provisional_Rem_s_Paranoia___Whether_Oni_or_Snakes_Live_There"
+      },
+      {
+        "short_name": "The Dragon Nation / Missing Child Search Chronicle 6",
+        "full_title": "The Dragon Nation / Missing Child Search Chronicle 6",
+        "slug": "The_Dragon_Nation___Missing_Child_Search_Chronicle_6"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 1",
+        "full_title": "Stand by me Pleiades Part 1",
+        "slug": "Stand_by_me_Pleiades_Part_1"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 2",
+        "full_title": "Stand by me Pleiades Part 2",
+        "slug": "Stand_by_me_Pleiades_Part_2"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 3",
+        "full_title": "Stand by me Pleiades Part 3",
+        "slug": "Stand_by_me_Pleiades_Part_3"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 4",
+        "full_title": "Stand by me Pleiades Part 4",
+        "slug": "Stand_by_me_Pleiades_Part_4"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 5",
+        "full_title": "Stand by me Pleiades Part 5",
+        "slug": "Stand_by_me_Pleiades_Part_5"
+      },
+      {
+        "short_name": "Stand by me Pleiades Part 6",
+        "full_title": "Stand by me Pleiades Part 6",
+        "slug": "Stand_by_me_Pleiades_Part_6"
+      },
+      {
+        "short_name": "Poltergeist Story",
+        "full_title": "Poltergeist Story",
+        "slug": "Poltergeist_Story"
+      },
+      {
+        "short_name": "Poltergeist Story Extra",
+        "full_title": "Poltergeist Story Extra",
+        "slug": "Poltergeist_Story_Extra"
+      },
+      {
+        "short_name": "Very Very Rough Justice",
+        "full_title": "Very Very Rough Justice",
+        "slug": "Very_Very_Rough_Justice"
+      }
+    ]
+  },
+  "32": {
+    "volume_number": 32,
+    "volume_title": "Re:Zero Light Novel Volume 32",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 76",
+        "full_title": "Chapter 76: Chance Meetings at the Imperial Capital",
+        "order": 7076
+      },
+      {
+        "short_name": "Chapter 77",
+        "full_title": "Chapter 77: Twist of Fate",
+        "order": 7077
+      },
+      {
+        "short_name": "Chapter 78",
+        "full_title": "Chapter 78: A Volatile Reunion",
+        "order": 7078
+      },
+      {
+        "short_name": "Chapter 79",
+        "full_title": "Chapter 79: A Roar of Scarlet Laughter",
+        "order": 7079
+      },
+      {
+        "short_name": "Chapter 80",
+        "full_title": "Chapter 80: Iris and the King of Thorns",
+        "order": 7080
+      },
+      {
+        "short_name": "Chapter 81",
+        "full_title": "Chapter 81: The Fierce Lady and the Clown",
+        "order": 7081
+      },
+      {
+        "short_name": "Chapter 82",
+        "full_title": "Chapter 82: The Rebels’ Intent",
+        "order": 7082
+      },
+      {
+        "short_name": "Chapter 83",
+        "full_title": "Chapter 83: Warfare and Warzones",
+        "order": 7083
+      },
+      {
+        "short_name": "Chapter 84",
+        "full_title": "Chapter 84: Tea Chamber",
+        "order": 7084
+      },
+      {
+        "short_name": "Chapter 85",
+        "full_title": "Chapter 85: Fhrend",
+        "order": 7085
+      },
+      {
+        "short_name": "Chapter 86",
+        "full_title": "Chapter 86: The Five Bastions",
+        "order": 7086
+      },
+      {
+        "short_name": "Chapter 87",
+        "full_title": "Chapter 87: Decisive Battle at the Bastion",
+        "order": 7087
+      },
+      {
+        "short_name": "Chapter 88",
+        "full_title": "Chapter 88: New Wind",
+        "order": 7088
+      },
+      {
+        "short_name": "Chapter 89",
+        "full_title": "Chapter 89: Kafma Irulux",
+        "order": 7089
+      },
+      {
+        "short_name": "Chapter 90",
+        "full_title": "Chapter 90: The Cradle Of Hell",
+        "order": 7090
+      },
+      {
+        "short_name": "Chapter 91",
+        "full_title": "Chapter 91: Racing Across The Battlefield",
+        "order": 7091
+      },
+      {
+        "short_name": "Chapter 92",
+        "full_title": "Chapter 92: Rekindling Old Ties",
+        "order": 7092
+      },
+      {
+        "short_name": "Chapter 93",
+        "full_title": "Chapter 93: The Stone Army",
+        "order": 7093
+      },
+      {
+        "short_name": "Chapter 94",
+        "full_title": "Chapter 94: Determination For The Sake Of Whom",
+        "order": 7094
+      },
+      {
+        "short_name": "Chapter 95",
+        "full_title": "Chapter 95: Enemies on all Bastions",
+        "order": 7095
+      },
+      {
+        "short_name": "Chapter 96",
+        "full_title": "Chapter 96: Painting with Deep Love",
+        "order": 7096
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 7",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 7",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_7"
+      },
+      {
+        "short_name": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "full_title": "Provisional Rem's Paranoia / Like Holding the Oni by the Neck",
+        "slug": "Provisional_Rem_s_Paranoia___Like_Holding_the_Oni_by_the_Neck"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 1",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 1",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_1"
+      }
+    ]
+  },
+  "33": {
+    "volume_number": 33,
+    "volume_title": "Re:Zero Light Novel Volume 33",
+    "arc_number": 7,
+    "arc_title": "The Land of Wolves",
+    "chapters": [
+      {
+        "short_name": "Chapter 97",
+        "full_title": "Chapter 97: Arriving from Beyond the West",
+        "order": 7097
+      },
+      {
+        "short_name": "Chapter 98",
+        "full_title": "Chapter 98: The Pleiades Battalion",
+        "order": 7098
+      },
+      {
+        "short_name": "Chapter 99",
+        "full_title": "Chapter 99: Those Who Rule the Sky",
+        "order": 7099
+      },
+      {
+        "short_name": "Chapter 100",
+        "full_title": "Chapter 100: A Myriad of Changes at the Bastions",
+        "order": 7100
+      },
+      {
+        "short_name": "Chapter 101",
+        "full_title": "Chapter 101: Love is a Flame",
+        "order": 7101
+      },
+      {
+        "short_name": "Chapter 102",
+        "full_title": "Chapter 102: Wall of Resolve",
+        "order": 7102
+      },
+      {
+        "short_name": "Chapter 103",
+        "full_title": "Chapter 103: Countdown of the Stars",
+        "order": 7103
+      },
+      {
+        "short_name": "Chapter 104",
+        "full_title": "Chapter 104: Bastions in Chaos (Part One)",
+        "order": 7104
+      },
+      {
+        "short_name": "Chapter 105",
+        "full_title": "Chapter 105: Bastions in Chaos (Part Two)",
+        "order": 7105
+      },
+      {
+        "short_name": "Chapter 106",
+        "full_title": "Chapter 106: Bastions in Chaos (Part Three)",
+        "order": 7106
+      },
+      {
+        "short_name": "Chapter 107",
+        "full_title": "Chapter 107: Chisha Gold",
+        "order": 7107
+      },
+      {
+        "short_name": "Chapter 108",
+        "full_title": "Chapter 108: The Forthcoming Great Disaster",
+        "order": 7108
+      },
+      {
+        "short_name": "Chapter 109",
+        "full_title": "Chapter 109: Sword Wolf of the Empire",
+        "order": 7109
+      },
+      {
+        "short_name": "Chapter 110",
+        "full_title": "Chapter 110: Congratulatory Words",
+        "order": 7110
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 8",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 8",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_8"
+      },
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Divine Generals",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy ZERO Divine Generals",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_ZERO_Divine_Generals"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 2",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 2",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_2"
+      }
+    ]
+  },
+  "34": {
+    "volume_number": 34,
+    "volume_title": "Re:Zero Light Novel Volume 34",
+    "arc_number": 8,
+    "arc_title": "Vincent Vollachia",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: Change of Victory Conditions",
+        "order": 8001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Grudges",
+        "order": 8002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: Three Reasons",
+        "order": 8003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: Warrior’s Instinct",
+        "order": 8004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Forgiveness",
+        "order": 8005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: Won’t Beg for Forgiveness",
+        "order": 8006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: Todd Fang",
+        "order": 8007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: Future Prospects",
+        "order": 8008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: Deciding to Love",
+        "order": 8009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: No One Can Be Alone",
+        "order": 8010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: Shut the Hell Up",
+        "order": 8011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Natsuki Subaru and Vincent Abellux",
+        "order": 8012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: To Each Their Wounds",
+        "order": 8013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: The Kingdom and the Empire",
+        "order": 8014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Admiration",
+        "order": 8015
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 9",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 9",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_9"
+      },
+      {
+        "short_name": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "full_title": "Provisional Rem’s Paranoia / Even Oni Shed Tears",
+        "slug": "Provisional_Rem_s_Paranoia___Even_Oni_Shed_Tears"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 3",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 3",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_3"
+      }
+    ]
+  },
+  "35": {
+    "volume_number": 35,
+    "volume_title": "Re:Zero Light Novel Volume 35",
+    "arc_number": 8,
+    "arc_title": "Vincent Vollachia",
+    "chapters": [
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: The Undead Cataclysm",
+        "order": 8016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: A Magical Approach",
+        "order": 8017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: Reunions Are but a Moment",
+        "order": 8018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: Valga Cromwell’s Stratagem",
+        "order": 8019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: The Two Lights",
+        "order": 8020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: A Destiny Unavoidable",
+        "order": 8021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: Want To Believe. Will Not Forgive.",
+        "order": 8022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: Louis",
+        "order": 8023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: To Walk in the Light",
+        "order": 8024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: The Wishes of Those Who Near Death",
+        "order": 8025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: The Poison Princess",
+        "order": 8026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: Berstetz Fondalfon",
+        "order": 8027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: Siblings of the Empire",
+        "order": 8028
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 10",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 10",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_10"
+      },
+      {
+        "short_name": "Anastasia's Companion Searching Chronicle 1",
+        "full_title": "Anastasia's Companion Searching Chronicle 1",
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_1"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 4",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 4",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_4"
+      },
+      {
+        "short_name": "Brotherhood of Pleiades Part 1",
+        "full_title": "Brotherhood of Pleiades Part 1",
+        "slug": "Brotherhood_of_Pleiades_Part_1"
+      },
+      {
+        "short_name": "Brotherhood of Pleiades Part 2",
+        "full_title": "Brotherhood of Pleiades Part 2",
+        "slug": "Brotherhood_of_Pleiades_Part_2"
+      },
+      {
+        "short_name": "Brotherhood of Pleiades Part 3",
+        "full_title": "Brotherhood of Pleiades Part 3",
+        "slug": "Brotherhood_of_Pleiades_Part_3"
+      },
+      {
+        "short_name": "Brotherhood of Pleiades Part 4",
+        "full_title": "Brotherhood of Pleiades Part 4",
+        "slug": "Brotherhood_of_Pleiades_Part_4"
+      },
+      {
+        "short_name": "Lugunican Hustle Part 1",
+        "full_title": "Lugunican Hustle Part 1",
+        "slug": "Lugunican_Hustle_Part_1"
+      },
+      {
+        "short_name": "Lugunican Hustle Part 2",
+        "full_title": "Lugunican Hustle Part 2",
+        "slug": "Lugunican_Hustle_Part_2"
+      },
+      {
+        "short_name": "Lugunican Hustle Extra",
+        "full_title": "Lugunican Hustle Extra",
+        "slug": "Lugunican_Hustle_Extra"
+      },
+      {
+        "short_name": "Golden Siblings Part 1",
+        "full_title": "Golden Siblings Part 1",
+        "slug": "Golden_Siblings_Part_1"
+      },
+      {
+        "short_name": "Golden Siblings Part 2",
+        "full_title": "Golden Siblings Part 2",
+        "slug": "Golden_Siblings_Part_2"
+      },
+      {
+        "short_name": "Golden Siblings Extra",
+        "full_title": "Golden Siblings Extra",
+        "slug": "Golden_Siblings_Extra"
+      }
+    ]
+  },
+  "36": {
+    "volume_number": 36,
+    "volume_title": "Re:Zero Light Novel Volume 36",
+    "arc_number": 8,
+    "arc_title": "Vincent Vollachia",
+    "chapters": [
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: Did Not Want to Love",
+        "order": 8029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: Bad News",
+        "order": 8030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: The Stone",
+        "order": 8031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: Selection of Members",
+        "order": 8032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: Verdict on Love",
+        "order": 8033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: Won’t Forgive You Until You Explain",
+        "order": 8034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: Life-Threatening Work",
+        "order": 8035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: Undead Capital Lupugana",
+        "order": 8036
+      },
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: Time for Foreshadowing",
+        "order": 8037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: Rowan Segmunt",
+        "order": 8038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: Laughter of the One Unbounded",
+        "order": 8039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: An Inconsequential Threat ",
+        "order": 8040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: Where Hell Resides",
+        "order": 8041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: The Grand Slave",
+        "order": 8042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: To Each Their Long-Cherished Desires",
+        "order": 8043
+      },
+      {
+        "short_name": "Interlude: Ubilk",
+        "full_title": "Interlude: Ubilk",
+        "order": 8043.5
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 11",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 11",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_11"
+      },
+      {
+        "short_name": "Anastasia's Companion Searching Chronicle 2",
+        "full_title": "Anastasia's Companion Searching Chronicle 2",
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_2"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 5",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 5",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_5"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint, Riot in Flanders 1",
+        "full_title": "The Golden Lion and the Sword Saint, Riot in Flanders 1",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_1"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint, Riot in Flanders 2",
+        "full_title": "The Golden Lion and the Sword Saint, Riot in Flanders 2",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_2"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint, Riot in Flanders 3",
+        "full_title": "The Golden Lion and the Sword Saint, Riot in Flanders 3",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_3"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint, Riot in Flanders 4",
+        "full_title": "The Golden Lion and the Sword Saint, Riot in Flanders 4",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_4"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint, Riot in Flanders 5",
+        "full_title": "The Golden Lion and the Sword Saint, Riot in Flanders 5",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint__Riot_in_Flanders_5"
+      },
+      {
+        "short_name": "The Golden Lion and the Sword Saint / Riot in Flanders (Sequel)",
+        "full_title": "The Golden Lion and the Sword Saint / Riot in Flanders (Sequel)",
+        "slug": "The_Golden_Lion_and_the_Sword_Saint___Riot_in_Flanders__Sequel_"
+      },
+      {
+        "short_name": "Witch's After Tea Party / One Wild Night Part 1",
+        "full_title": "Witch's After Tea Party / One Wild Night Part 1",
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Part_1"
+      },
+      {
+        "short_name": "Witch's After Tea Party / One Wild Night Part 2",
+        "full_title": "Witch's After Tea Party / One Wild Night Part 2",
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Part_2"
+      },
+      {
+        "short_name": "Witch's After Tea Party / One Wild Night Extra",
+        "full_title": "Witch's After Tea Party / One Wild Night Extra",
+        "slug": "Witch_s_After_Tea_Party___One_Wild_Night_Extra"
+      }
+    ]
+  },
+  "37": {
+    "volume_number": 37,
+    "volume_title": "Re:Zero Light Novel Volume 37",
+    "arc_number": 8,
+    "arc_title": "Vincent Vollachia",
+    "chapters": [
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: How to Respond to Faith",
+        "order": 8044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: How to Fell the Stars",
+        "order": 8045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: The Taste of Wind",
+        "order": 8046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: Tanza",
+        "order": 8047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: The Curse of Thorns",
+        "order": 8048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: The King of Thorns",
+        "order": 8049
+      },
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: Eugard Vollachia",
+        "order": 8050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: Tennozan",
+        "order": 8051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: Medium O’Connell",
+        "order": 8052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: The Magical Sharpshooter",
+        "order": 8053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: Soumatou",
+        "order": 8054
+      },
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: Madelyn Eschart",
+        "order": 8055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: Arakiya",
+        "order": 8056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: Cecilus Segmunt",
+        "order": 8057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: Proof of Existence",
+        "order": 8058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: Sphinx",
+        "order": 8059
+      },
+      {
+        "short_name": "Chapter 60",
+        "full_title": "Chapter 60: Witch",
+        "order": 8060
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 12",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 12",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_12"
+      },
+      {
+        "short_name": "Anastasia's Companion Searching Chronicle 3",
+        "full_title": "Anastasia's Companion Searching Chronicle 3",
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_3"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 6",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 6",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_6"
+      }
+    ]
+  },
+  "38": {
+    "volume_number": 38,
+    "volume_title": "Re:Zero Light Novel Volume 38",
+    "arc_number": 8,
+    "arc_title": "Vincent Vollachia",
+    "chapters": [
+      {
+        "short_name": "Chapter 61",
+        "full_title": "Chapter 61: Palladio Manesque",
+        "order": 8061
+      },
+      {
+        "short_name": "Chapter 62",
+        "full_title": "Chapter 62: The Power of Love",
+        "order": 8062
+      },
+      {
+        "short_name": "Chapter 63",
+        "full_title": "Chapter 63: Upon These Lips, I Savor This Miracle",
+        "order": 8063
+      },
+      {
+        "short_name": "Chapter 64",
+        "full_title": "Chapter 64: Parent and Child of the Empire",
+        "order": 8064
+      },
+      {
+        "short_name": "Chapter 65",
+        "full_title": "Chapter 65: Starfall Upon the Imperial Capital",
+        "order": 8065
+      },
+      {
+        "short_name": "Chapter 66",
+        "full_title": "Chapter 66: The Magic Crystal Cannon",
+        "order": 8066
+      },
+      {
+        "short_name": "Chapter 67",
+        "full_title": "Chapter 67: The Cards in One’s Hand",
+        "order": 8067
+      },
+      {
+        "short_name": "Chapter 68",
+        "full_title": "Chapter 68: The Man I Fell For",
+        "order": 8068
+      },
+      {
+        "short_name": "Chapter 69",
+        "full_title": "Chapter 69: I Forgive You",
+        "order": 8069
+      },
+      {
+        "short_name": "Chapter 70",
+        "full_title": "Chapter 70: The Final Stratagem",
+        "order": 8070
+      },
+      {
+        "short_name": "Chapter 71",
+        "full_title": "Chapter 71: Heroic Reveries",
+        "order": 8071
+      },
+      {
+        "short_name": "Chapter 72",
+        "full_title": "Chapter 72: The Sun Princess",
+        "order": 8072
+      },
+      {
+        "short_name": "Chapter 73",
+        "full_title": "Chapter 73: Fated Foes",
+        "order": 8073
+      },
+      {
+        "short_name": "Chapter 74",
+        "full_title": "Chapter 74: Love",
+        "order": 8074
+      },
+      {
+        "short_name": "Curtain's Close",
+        "full_title": "Curtain’s Close: Priscilla Barielle",
+        "order": 8075
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Wolves / Death unto the Weak, No Mercy 13",
+        "full_title": "The Land of Wolves / Death unto the Weak, No Mercy 13",
+        "slug": "The_Land_of_Wolves___Death_unto_the_Weak__No_Mercy_13"
+      },
+      {
+        "short_name": "Anastasia's Companion Searching Chronicle 4",
+        "full_title": "Anastasia's Companion Searching Chronicle 4",
+        "slug": "Anastasia_s_Companion_Searching_Chronicle_4"
+      },
+      {
+        "short_name": "The Dragon Nation / Meili's Witchbeast Observations 7",
+        "full_title": "The Dragon Nation / Meili's Witchbeast Observations 7",
+        "slug": "The_Dragon_Nation___Meili_s_Witchbeast_Observations_7"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica II Part 1",
+        "full_title": "Once Upon a Time in Lugunica II Part 1",
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_1"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica II Part 2",
+        "full_title": "Once Upon a Time in Lugunica II Part 2",
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_2"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica II Part 3",
+        "full_title": "Once Upon a Time in Lugunica II Part 3",
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_Part_3"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica Part 1",
+        "full_title": "Once Upon a Time in Lugunica Part 1",
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_1"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica Part 2",
+        "full_title": "Once Upon a Time in Lugunica Part 2",
+        "slug": "Once_Upon_a_Time_in_Lugunica_Part_2"
+      },
+      {
+        "short_name": "The Oni Sisters of the Hidden Village ~The Maids's Nocturne~",
+        "full_title": "The Oni Sisters of the Hidden Village ~The Maids's Nocturne~",
+        "slug": "The_Oni_Sisters_of_the_Hidden_Village__The_Maids_s_Nocturne_"
+      }
+    ]
+  },
+  "39": {
+    "volume_number": 39,
+    "volume_title": "Re:Zero Light Novel Volume 39",
+    "arc_number": 9,
+    "arc_title": "Light of a Nameless Star",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: O Prayers, Be As Clouds",
+        "order": 9001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Will Not Play the Villain",
+        "order": 9002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: To Each Their Mourning of You",
+        "order": 9003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: Dunderhead",
+        "order": 9004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: Nine Hundred and Thirty-One Hits",
+        "order": 9005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: Departure",
+        "order": 9006
+      },
+      {
+        "short_name": "Interlude: Katya Aurelie",
+        "full_title": "Interlude: Katya Aurélie",
+        "order": 9006.5
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: Reunion at Sand Wind",
+        "order": 9007
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: How to Regret",
+        "order": 9008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: High-Efficiency Sorcerous Induction Door",
+        "order": 9009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: Limit of Three Days",
+        "order": 9010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: You Are No Longer Among Us",
+        "order": 9011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Starlight Beyond the Realm of a Billion",
+        "order": 9012
+      },
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: The One Most Loved and the One Most Unloved",
+        "order": 9013
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Nascent Wolves / Undead Busters 1",
+        "full_title": "The Land of Nascent Wolves / Undead Busters 1",
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_1"
+      },
+      {
+        "short_name": "Kararagi Shinigami Incident 1",
+        "full_title": "Kararagi Shinigami Incident 1",
+        "slug": "Kararagi_Shinigami_Incident_1"
+      },
+      {
+        "short_name": "No Stella No Life 1",
+        "full_title": "No Stella No Life 1",
+        "slug": "No_Stella_No_Life_1"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: The One To Succeed Astrea",
+        "full_title": "Sword Demon Battle Ballad: The One To Succeed Astrea",
+        "slug": "Sword_Demon_Battle_Ballad__The_One_To_Succeed_Astrea"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: Finale of the Eight Arms",
+        "full_title": "Sword Demon Battle Ballad: Finale of the Eight Arms",
+        "slug": "Sword_Demon_Battle_Ballad__The_Eight_Arms_s_End"
+      },
+      {
+        "short_name": "First Mission Part 1",
+        "full_title": "First Mission Part 1",
+        "slug": "First_Mission_Part_1"
+      },
+      {
+        "short_name": "Sword Demon Battle Ballad: The Flower Field of That Day",
+        "full_title": "Sword Demon Battle Ballad: The Flower Field of That Day",
+        "slug": "Sword_Demon_Battle_Ballad__The_Flower_Field_of_That_Day"
+      },
+      {
+        "short_name": "Joshua Juukulius's Careful Encylcopedia Ex",
+        "full_title": "Joshua Juukulius's Careful Encylcopedia Ex",
+        "slug": "Joshua_Juukulius_s_Careful_Encylcopedia_Ex"
+      },
+      {
+        "short_name": "First Mission Part 2",
+        "full_title": "First Mission Part 2",
+        "slug": "First_Mission_Part_2"
+      },
+      {
+        "short_name": "First Mission Part 3",
+        "full_title": "First Mission Part 3",
+        "slug": "First_Mission_Part_3"
+      },
+      {
+        "short_name": "First Mission After",
+        "full_title": "First Mission After",
+        "slug": "First_Mission_After"
+      }
+    ]
+  },
+  "40": {
+    "volume_number": 40,
+    "volume_title": "Re:Zero Light Novel Volume 40",
+    "arc_number": 9,
+    "arc_title": "Light of a Nameless Star",
+    "chapters": [
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: The Strongest",
+        "order": 9014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: The Defeated",
+        "order": 9015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: The Complicit",
+        "order": 9016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: Please, Don't Forgive Me",
+        "order": 9017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: A Hundred Times More Troublesome",
+        "order": 9018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: Scuffle in the Shadows",
+        "order": 9019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: How to Use a Life",
+        "order": 9020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: Valga Cromwell",
+        "order": 9021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: How to End a Battle",
+        "order": 9022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: The Gang’s All Here",
+        "order": 9023
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "No Stella No Life 2",
+        "full_title": "No Stella No Life 2",
+        "slug": "No_Stella_No_Life_2"
+      },
+      {
+        "short_name": "The Land of Nascent Wolves / Undead Busters 2",
+        "full_title": "The Land of Nascent Wolves / Undead Busters 2",
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_2"
+      },
+      {
+        "short_name": "Kararagi Shinigami Incident 2",
+        "full_title": "Kararagi Shinigami Incident 2",
+        "slug": "Kararagi_Shinigami_Incident_2"
+      },
+      {
+        "short_name": "Guardians of the Crimson Flame",
+        "full_title": "Guardians of the Crimson Flame",
+        "slug": "Guardians_of_the_Crimson_Flame"
+      },
+      {
+        "short_name": "Once Upon a Time in Lugunica II After",
+        "full_title": "Once Upon a Time in Lugunica II After",
+        "slug": "Once_Upon_a_Time_in_Lugunica_II_After"
+      },
+      {
+        "short_name": "Once Upon a Time in Astrea",
+        "full_title": "Once Upon a Time in Astrea",
+        "slug": "Once_Upon_a_Time_in_Astrea"
+      }
+    ]
+  },
+  "41": {
+    "volume_number": 41,
+    "volume_title": "Re:Zero Light Novel Volume 41",
+    "arc_number": 9,
+    "arc_title": "Light of a Nameless Star",
+    "chapters": [
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: The Enemy of Mankind",
+        "order": 9024
+      },
+      {
+        "short_name": "Chapter 25",
+        "full_title": "Chapter 25: Emilia was Enraged",
+        "order": 9025
+      },
+      {
+        "short_name": "Chapter 26",
+        "full_title": "Chapter 26: Sword Demon VS Crimson Sakura",
+        "order": 9026
+      },
+      {
+        "short_name": "Chapter 27",
+        "full_title": "Chapter 27: Words of a Child",
+        "order": 9027
+      },
+      {
+        "short_name": "Chapter 28",
+        "full_title": "Chapter 28: A Stanza of Legend",
+        "order": 9028
+      },
+      {
+        "short_name": "Chapter 29",
+        "full_title": "Chapter 29: Foot of the Table",
+        "order": 9029
+      },
+      {
+        "short_name": "Chapter 30",
+        "full_title": "Chapter 30: Plan B",
+        "order": 9030
+      },
+      {
+        "short_name": "Chapter 31",
+        "full_title": "Chapter 31: One-Hundred Percent Effort",
+        "order": 9031
+      },
+      {
+        "short_name": "Chapter 32",
+        "full_title": "Chapter 32: The Man Named Clind",
+        "order": 9032
+      },
+      {
+        "short_name": "Chapter 33",
+        "full_title": "Chapter 33: The Girl Named Petra Leyte",
+        "order": 9033
+      },
+      {
+        "short_name": "Chapter 34",
+        "full_title": "Chapter 34: Attraction",
+        "order": 9034
+      },
+      {
+        "short_name": "Chapter 35",
+        "full_title": "Chapter 35: The Awakening Star",
+        "order": 9035
+      },
+      {
+        "short_name": "Chapter 36",
+        "full_title": "Chapter 36: Problem",
+        "order": 9036
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "Kararagi Shinigami Incident 3",
+        "full_title": "Kararagi Shinigami Incident 3",
+        "slug": "Kararagi_Shinigami_Incident_3"
+      },
+      {
+        "short_name": "No Stella No Life 3",
+        "full_title": "No Stella No Life 3",
+        "slug": "No_Stella_No_Life_3"
+      },
+      {
+        "short_name": "The Land of Nascent Wolves / Undead Busters 3",
+        "full_title": "The Land of Nascent Wolves / Undead Busters 3",
+        "slug": "The_Land_of_Nascent_Wolves___Undead_Busters_3"
+      },
+      {
+        "short_name": "Two Witches' What-Ifs",
+        "full_title": "Two Witches' What-Ifs",
+        "slug": "two-witches-what-ifs"
+      },
+      {
+        "short_name": "The Witch's After Tea Party / Witch Trials Part 1",
+        "full_title": "The Witch's After Tea Party / Witch Trials Part 1",
+        "slug": "the-witch-s-after-tea-party-witch-trials-part-1"
+      },
+      {
+        "short_name": "The Witch's After Tea Party / Witch Trials Part 2",
+        "full_title": "The Witch's After Tea Party / Witch Trials Part 2",
+        "slug": "the-witch-s-after-tea-party-witch-trials-part-2"
+      },
+      {
+        "short_name": "The Witch's After Tea Party / Witch Trials Part 3",
+        "full_title": "The Witch's After Tea Party / Witch Trials Part 3",
+        "slug": "the-witch-s-after-tea-party-witch-trials-part-3"
+      }
+    ]
+  },
+  "42": {
+    "volume_number": 42,
+    "volume_title": "Re:Zero Light Novel Volume 42",
+    "arc_number": 9,
+    "arc_title": "Light of a Nameless Star",
+    "chapters": [
+      {
+        "short_name": "Chapter 37",
+        "full_title": "Chapter 37: Mindset",
+        "order": 9037
+      },
+      {
+        "short_name": "Chapter 38",
+        "full_title": "Chapter 38: Scorched by the Sun",
+        "order": 9038
+      },
+      {
+        "short_name": "Chapter 39",
+        "full_title": "Chapter 39: The Final Line",
+        "order": 9039
+      },
+      {
+        "short_name": "Chapter 40",
+        "full_title": "Chapter 40: Flash Remnade",
+        "order": 9040
+      },
+      {
+        "short_name": "Chapter 41",
+        "full_title": "Chapter 41: Apprise the Usurper",
+        "order": 9041
+      },
+      {
+        "short_name": "Chapter 42",
+        "full_title": "Chapter 42: What Effort Doth Shatter the Heart",
+        "order": 9042
+      },
+      {
+        "short_name": "Chapter 43",
+        "full_title": "Chapter 43: True Name",
+        "order": 9043
+      },
+      {
+        "short_name": "Chapter 44",
+        "full_title": "Chapter 44: Collusion Beneath the Water’s Surface",
+        "order": 9044
+      },
+      {
+        "short_name": "Chapter 45",
+        "full_title": "Chapter 45: Clash of the Suprarational",
+        "order": 9045
+      },
+      {
+        "short_name": "Chapter 46",
+        "full_title": "Chapter 46: The Witch of Tristitia",
+        "order": 9046
+      },
+      {
+        "short_name": "Chapter 47",
+        "full_title": "Chapter 47: “Voice”",
+        "order": 9047
+      },
+      {
+        "short_name": "Chapter 48",
+        "full_title": "Chapter 48: The Ultimate Lifeform",
+        "order": 9048
+      },
+      {
+        "short_name": "Chapter 49",
+        "full_title": "Chapter 49: Magician",
+        "order": 9049
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Nascent Wolves / Undead Busters 4",
+        "full_title": "The Land of Nascent Wolves / Undead Busters 4",
+        "slug": "the-land-of-nascent-wolves-undead-busters-4"
+      },
+      {
+        "short_name": "Kararagi Shinigami Incident 4",
+        "full_title": "Kararagi Shinigami Incident 4",
+        "slug": "kararagi-shinigami-incident-4"
+      },
+      {
+        "short_name": "No Stella No Life 4",
+        "full_title": "No Stella No Life 4",
+        "slug": "no-stella-no-life-4"
+      },
+      {
+        "short_name": "Once Upon a Time in Astrea After",
+        "full_title": "Once Upon a Time in Astrea After",
+        "slug": "once-upon-a-time-in-astrea-after"
+      },
+      {
+        "short_name": "KING SELECTION: First Contact After",
+        "full_title": "KING SELECTION: First Contact After",
+        "slug": "king-selection-first-contact-after"
+      }
+    ]
+  },
+  "43": {
+    "volume_number": 43,
+    "volume_title": "Re:Zero Light Novel Volume 43",
+    "arc_number": 9,
+    "arc_title": "Light of a Nameless Star",
+    "chapters": [
+      {
+        "short_name": "Chapter 50",
+        "full_title": "Chapter 50: Decisive Battle on the Ice",
+        "order": 9050
+      },
+      {
+        "short_name": "Chapter 51",
+        "full_title": "Chapter 51: Yae Tenzen",
+        "order": 9051
+      },
+      {
+        "short_name": "Chapter 52",
+        "full_title": "Chapter 52: Aldebaran I",
+        "order": 9052
+      },
+      {
+        "short_name": "Chapter 53",
+        "full_title": "Chapter 53: Aldebaran II",
+        "order": 9053
+      },
+      {
+        "short_name": "Chapter 54",
+        "full_title": "Chapter 54: Warlock VS Witch",
+        "order": 9054
+      },
+      {
+        "short_name": "Chapter 55",
+        "full_title": "Chapter 55: Aggressor of the Territory",
+        "order": 9055
+      },
+      {
+        "short_name": "Chapter 56",
+        "full_title": "Chapter 56: Petra Leyte",
+        "order": 9056
+      },
+      {
+        "short_name": "Chapter 57",
+        "full_title": "Chapter 57: Final Act of Servitude",
+        "order": 9057
+      },
+      {
+        "short_name": "Chapter 58",
+        "full_title": "Chapter 58: The Sound of Chains",
+        "order": 9058
+      },
+      {
+        "short_name": "Chapter 59",
+        "full_title": "Chapter 59: ――No.",
+        "order": 9059
+      },
+      {
+        "short_name": "Interlude",
+        "full_title": "Interlude: Cheer",
+        "order": 9060
+      },
+      {
+        "short_name": "Curtains Close",
+        "full_title": "Curtain's Close: Reweave",
+        "order": 9061
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Nascent Wolves / Undead Busters 5",
+        "full_title": "The Land of Nascent Wolves / Undead Busters 5",
+        "slug": "the-land-of-nascent-wolves-undead-busters-5"
+      },
+      {
+        "short_name": "Kararagi Shinigami Incident 5",
+        "full_title": "Kararagi Shinigami Incident 5",
+        "slug": "kararagi-shinigami-incident-5"
+      },
+      {
+        "short_name": "No Stella No Life 5",
+        "full_title": "No Stella No Life 5",
+        "slug": "no-stella-no-life-5"
+      }
+    ]
+  },
+  "44": {
+    "volume_number": 44,
+    "volume_title": "Re:Zero Light Novel Volume 44",
+    "arc_number": 10,
+    "arc_title": "The Land of the Lion Kings",
+    "chapters": [
+      {
+        "short_name": "Chapter 1",
+        "full_title": "Chapter 1: Friends",
+        "order": 10001
+      },
+      {
+        "short_name": "Chapter 2",
+        "full_title": "Chapter 2: Sacrament of the Church",
+        "order": 10002
+      },
+      {
+        "short_name": "Chapter 3",
+        "full_title": "Chapter 3: An Omen of Light",
+        "order": 10003
+      },
+      {
+        "short_name": "Chapter 4",
+        "full_title": "Chapter 4: You’re Welcome",
+        "order": 10004
+      },
+      {
+        "short_name": "Chapter 5",
+        "full_title": "Chapter 5: The Details of a Detour",
+        "order": 10005
+      },
+      {
+        "short_name": "Chapter 6",
+        "full_title": "Chapter 6: Instantaneous Water Heater",
+        "order": 10006
+      },
+      {
+        "short_name": "Chapter 7",
+        "full_title": "Chapter 7: My Friend",
+        "order": 10007
+      },
+      {
+        "short_name": "Interlude",
+        "full_title": "Interlude: ――Why?",
+        "order": 10007.5
+      },
+      {
+        "short_name": "Chapter 8",
+        "full_title": "Chapter 8: The Consequences of a Choice",
+        "order": 10008
+      },
+      {
+        "short_name": "Chapter 9",
+        "full_title": "Chapter 9: Crybaby",
+        "order": 10009
+      },
+      {
+        "short_name": "Chapter 10",
+        "full_title": "Chapter 10: Faith Embedded",
+        "order": 10010
+      },
+      {
+        "short_name": "Chapter 11",
+        "full_title": "Chapter 11: The Reason the Dragon Gem Shines",
+        "order": 10011
+      },
+      {
+        "short_name": "Chapter 12",
+        "full_title": "Chapter 12: Groan",
+        "order": 10012
+      }
+    ],
+    "side_stories": [
+      {
+        "short_name": "The Land of Nascent Wolves / The Magnificence of the Eminent Emperor of Vollachia",
+        "full_title": "The Land of Nascent Wolves / The Magnificence of the Eminent Emperor of Vollachia",
+        "slug": "the-land-of-nascent-wolves-the-magnificence-of-the-eminent-emperor-of-vollachia"
+      },
+      {
+        "short_name": "Yae Tenzen's Crimson Sakura State of Affairs",
+        "full_title": "Yae Tenzen's Crimson Sakura State of Affairs",
+        "slug": "yae-tenzen-s-crimson-sakura-state-of-affairs"
+      },
+      {
+        "short_name": "Kararagi Shinigami Incident 6",
+        "full_title": "Kararagi Shinigami Incident 6",
+        "slug": "kararagi-shinigami-incident-6"
+      }
+    ]
+  },
+  "45": {
+    "volume_number": 45,
+    "volume_title": "Re:Zero Light Novel Volume 45",
+    "arc_number": 10,
+    "arc_title": "The Land of the Lion Kings",
+    "chapters": [
+      {
+        "short_name": "Chapter 13",
+        "full_title": "Chapter 13: Mustn't Stain with Blood",
+        "order": 10013
+      },
+      {
+        "short_name": "Chapter 14",
+        "full_title": "Chapter 14: Traitors",
+        "order": 10014
+      },
+      {
+        "short_name": "Chapter 15",
+        "full_title": "Chapter 15: Together Unto Hell",
+        "order": 10015
+      },
+      {
+        "short_name": "Chapter 16",
+        "full_title": "Chapter 16: Foul Play",
+        "order": 10016
+      },
+      {
+        "short_name": "Chapter 17",
+        "full_title": "Chapter 17: To Ashes",
+        "order": 10017
+      },
+      {
+        "short_name": "Chapter 18",
+        "full_title": "Chapter 18: The Dream I Saw",
+        "order": 10018
+      },
+      {
+        "short_name": "Chapter 19",
+        "full_title": "Chapter 19: An Enemy Far Too Great",
+        "order": 10019
+      },
+      {
+        "short_name": "Chapter 20",
+        "full_title": "Chapter 20: Sheep in the Mirror, Dog in the Mask",
+        "order": 10020
+      },
+      {
+        "short_name": "Chapter 21",
+        "full_title": "Chapter 21: Six Tongues",
+        "order": 10021
+      },
+      {
+        "short_name": "Chapter 22",
+        "full_title": "Chapter 22: Groundwork and Rejection",
+        "order": 10022
+      },
+      {
+        "short_name": "Chapter 23",
+        "full_title": "Chapter 23: Search for the Best Course of Action",
+        "order": 10023
+      },
+      {
+        "short_name": "Chapter 24",
+        "full_title": "Chapter 24: The Best Person",
+        "order": 10024
+      }
+    ],
+    "side_stories": []
+  }
+}
